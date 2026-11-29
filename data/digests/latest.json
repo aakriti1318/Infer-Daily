@@ -8,18 +8,7 @@
     "colab_runnable": false,
     "source_name": "NVIDIA Developer Blog",
     "source_url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/",
-    "date": "2026-11-28"
-  },
-  {
-    "id": "73a797c99187",
-    "tab": "learn",
-    "headline": "Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
-    "summary": "Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
-    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "Hacker News",
-    "source_url": "https://tesseracted.com/experiments-llm-os/",
-    "date": "2026-11-28"
+    "date": "2026-11-29"
   },
   {
     "id": "c87649611876",
@@ -30,7 +19,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-11-28"
+    "date": "2026-11-29"
   },
   {
     "id": "109261365670",
@@ -41,18 +30,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-11-28"
-  },
-  {
-    "id": "83a753b4160c",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
-    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2026-11-28"
+    "date": "2026-11-29"
   },
   {
     "id": "3762ff1d2e30",
@@ -63,7 +41,18 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.30.0",
-    "date": "2026-11-28"
+    "date": "2026-11-29"
+  },
+  {
+    "id": "dc584bc7e19d",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #68468: [Bugfix][DeepSeek v4.1] Align with `deepseek",
+    "summary": "**Questions to reviewers:** About special tokens moved to plain text: - `deepseek-recipe==0.2.0` models a rendered prompt as **plain text** plus the byte ranges of explicit special tokens. Encoding runs the plain text with the added vocabulary removed, **so ``, ``, ``, `` and `｜DSML｜`** in",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/68468",
+    "date": "2026-11-29"
   },
   {
     "id": "9668af85ed2e",
@@ -74,29 +63,18 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
-    "date": "2026-11-28"
+    "date": "2026-11-29"
   },
   {
-    "id": "7230690e6f1b",
+    "id": "83a753b4160c",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #70160: [Perf][Qwen4Exp] Add SM100 tcgen05 fused HC ",
-    "summary": "## Overview Add an SM100-family `tcgen05` CUDA kernel that fuses the Qwen4Exp hyperconnection down projection, the injection columns, and SiLU in one launch. It takes over from the `Linear` → split → `hc_silu` chain for eligible merged weights at `M > 48`; the CuTeDSL kernel",
+    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
+    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/70160",
-    "date": "2026-11-28"
-  },
-  {
-    "id": "4e346a761840",
-    "tab": "linkedin_idea",
-    "headline": "Deep Reinforcement Learning for Multi-UAV Data Harvesting Under Variable Te",
-    "summary": "Collecting data from wireless sensors can be challenging when limited communication infrastructure prevents them from offloading their measurements. In such settings, unmanned aerial vehicles (UAVs) can exploit their mobility to harvest data locally, while coordinated UAV teams can provide efficient and redundant coverage of remote",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2611.34818v1",
-    "date": "2026-11-28"
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
+    "date": "2026-11-29"
   },
   {
     "id": "9c73725bcaa9",
@@ -107,29 +85,18 @@
     "colab_runnable": false,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2611.34821v1",
-    "date": "2026-11-28"
+    "date": "2026-11-29"
   },
   {
-    "id": "aa95c4b9e7f1",
+    "id": "4e346a761840",
     "tab": "linkedin_idea",
-    "headline": "Focus Only on What's Important: Training-Free Focus Maps for Frozen Vision ",
-    "summary": "Vision transformers are strong but costly image encoders for video object segmentation. Training-free token merging cuts compute uniformly across the frame, including on tracked objects. We give a frozen DINOv3 ViT inside a trained Cutie head a training-free focus map: full resolution where the segmenter",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2611.34863v1",
-    "date": "2026-11-28"
-  },
-  {
-    "id": "df48ba91d19d",
-    "tab": "linkedin_idea",
-    "headline": "Mixture-of-Loops Transformer",
-    "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce Mixture-of-Loops Transformer (MoLT), whose Mixture-of-Loops Attention (MoLA)",
+    "headline": "Deep Reinforcement Learning for Multi-UAV Data Harvesting Under Variable Te",
+    "summary": "Collecting data from wireless sensors can be challenging when limited communication infrastructure prevents them from offloading their measurements. In such settings, unmanned aerial vehicles (UAVs) can exploit their mobility to harvest data locally, while coordinated UAV teams can provide efficient and redundant coverage of remote",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2611.34923v1",
-    "date": "2026-11-28"
+    "source_url": "https://arxiv.org/abs/2611.34818v1",
+    "date": "2026-11-29"
   },
   {
     "id": "56d15d67c52d",
@@ -140,17 +107,39 @@
     "colab_runnable": false,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2611.34825v1",
-    "date": "2026-11-28"
+    "date": "2026-11-29"
   },
   {
-    "id": "67b184cee959",
+    "id": "aa95c4b9e7f1",
     "tab": "linkedin_idea",
-    "headline": "Split-RL: Local Conflict Resolution in Reinforcement Learning",
-    "summary": "Reinforcement learning (RL) policies are often trained by mixing contradictory feedback that is localized in space and time. For example, a robot may prioritize speed in open areas versus precision in tight gaps. We introduce Split-RL, a Gradient Boosting Trees (GBT) algorithm that uses guidance",
+    "headline": "Focus Only on What's Important: Training-Free Focus Maps for Frozen Vision ",
+    "summary": "Vision transformers are strong but costly image encoders for video object segmentation. Training-free token merging cuts compute uniformly across the frame, including on tracked objects. We give a frozen DINOv3 ViT inside a trained Cutie head a training-free focus map: full resolution where the segmenter",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2611.34799v1",
-    "date": "2026-11-28"
+    "source_url": "https://arxiv.org/abs/2611.34863v1",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "df48ba91d19d",
+    "tab": "linkedin_idea",
+    "headline": "Mixture-of-Loops Transformer",
+    "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce Mixture-of-Loops Transformer (MoLT), whose Mixture-of-Loops Attention (MoLA)",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2611.34923v1",
+    "date": "2026-11-29"
+  },
+  {
+    "id": "ae848fbdf248",
+    "tab": "linkedin_idea",
+    "headline": "Adaptive Reliability Reserves for Residential Battery Fleets",
+    "summary": "In a Houston 2024 replay, replacing a fixed 20 percent battery reserve with a county-risk threshold raises observed five-hour backup coverage from 75.0 percent to 86.5 percent and adds USD 10.2 in modeled annualized margin per home (paired 95 percent interval: USD +1.7 to USD",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2611.34779v1",
+    "date": "2026-11-29"
   }
 ]
