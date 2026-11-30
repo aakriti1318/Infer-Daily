@@ -8,18 +8,29 @@
     "colab_runnable": false,
     "source_name": "NVIDIA Developer Blog",
     "source_url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
   },
   {
-    "id": "c87649611876",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.34.0: v0.34.0",
-    "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "id": "96b198bf9990",
+    "tab": "learn",
+    "headline": "Show HN: On Simulating LLMs on Optical Hardware",
+    "summary": "In this (small) experiment I have tried to encode the SmolLM2 model weights as waveguide lengths in an attempt towards bringing optical computing for language modeling.",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-11-29"
+    "source_name": "Hacker News",
+    "source_url": "https://huggingface.co/spaces/ritabratamaiti/optical-weight-simulator",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "d74e2f5d4c28",
+    "tab": "learn",
+    "headline": "Show HN: Flat fee inference limited by speed, not tokens",
+    "summary": "I feel like inference is in its dial-up era. Everyone charges pay per use, while internet moved out of this. I believe LLMs will also move away from this to an &#x27;intelligence from a tap&#x27;-solution.But for that to happen you can&#x27;t be reselling Claude tokens",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "Hacker News",
+    "source_url": "https://wideband.dev/app?promo=HACKERNEWS",
+    "date": "2026-11-30"
   },
   {
     "id": "109261365670",
@@ -30,29 +41,18 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
   },
   {
-    "id": "3762ff1d2e30",
+    "id": "c87649611876",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.30.0: v0.30.0",
-    "summary": "# v0.30.0 ## Highlights This release features 762 commits from 315 contributors (104 new)! * **New models**: DeepSeek-V4.1-Flash (#56214, #56228, #56208) with the whole KV stored in MXFP8 through the FlashMLA V4.1 record on SM100 (#56893), DeepGEMM Mega-mHC (#56962), and async Engram prefetch with Engram",
+    "headline": "[vllm-project/vllm] Release v0.34.0: v0.34.0",
+    "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.30.0",
-    "date": "2026-11-29"
-  },
-  {
-    "id": "dc584bc7e19d",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #68468: [Bugfix][DeepSeek v4.1] Align with `deepseek",
-    "summary": "**Questions to reviewers:** About special tokens moved to plain text: - `deepseek-recipe==0.2.0` models a rendered prompt as **plain text** plus the byte ranges of explicit special tokens. Encoding runs the plain text with the added vocabulary removed, **so ``, ``, ``, `` and `｜DSML｜`** in",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/68468",
-    "date": "2026-11-29"
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+    "date": "2026-11-30"
   },
   {
     "id": "9668af85ed2e",
@@ -63,62 +63,40 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
   },
   {
-    "id": "83a753b4160c",
+    "id": "3762ff1d2e30",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
-    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
+    "headline": "[vllm-project/vllm] Release v0.30.0: v0.30.0",
+    "summary": "# v0.30.0 ## Highlights This release features 762 commits from 315 contributors (104 new)! * **New models**: DeepSeek-V4.1-Flash (#56214, #56228, #56208) with the whole KV stored in MXFP8 through the FlashMLA V4.1 record on SM100 (#56893), DeepGEMM Mega-mHC (#56962), and async Engram prefetch with Engram",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2026-11-29"
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.30.0",
+    "date": "2026-11-30"
   },
   {
-    "id": "9c73725bcaa9",
-    "tab": "linkedin_idea",
-    "headline": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
-    "summary": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matched budgets (parameters, FLOPs and KV cache). However, the reported gains still confound parameter revisit with",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "id": "3f3478cb55ce",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #64752: [ROCm] Skip RTLD_GLOBAL libtorch_cpu.so prom",
+    "summary": "## Overview Skip the RTLD_GLOBAL promotion of libtorch_cpu.so when HSA_TOOLS_LIB is set, indicating an external HSA profiling tool (e.g. rocm-trace-lite) is active. The RTLD_GLOBAL promotion and external HSA tools are mutually exclusive — only one can be active at a time. When HSA_TOOLS_LIB is not",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2611.34821v1",
-    "date": "2026-11-29"
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/64752",
+    "date": "2026-11-30"
   },
   {
-    "id": "4e346a761840",
-    "tab": "linkedin_idea",
-    "headline": "Deep Reinforcement Learning for Multi-UAV Data Harvesting Under Variable Te",
-    "summary": "Collecting data from wireless sensors can be challenging when limited communication infrastructure prevents them from offloading their measurements. In such settings, unmanned aerial vehicles (UAVs) can exploit their mobility to harvest data locally, while coordinated UAV teams can provide efficient and redundant coverage of remote",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2611.34818v1",
-    "date": "2026-11-29"
-  },
-  {
-    "id": "56d15d67c52d",
-    "tab": "linkedin_idea",
-    "headline": "Routeability Before Routing: Routeability Audit Protocol (RAP) and Routeabi",
-    "summary": "LLM routing aims to choose, for each prompt, which model in a portfolio is most likely to answer correctly. This only makes sense when the benchmark contains enough prompt-specific variation for different models to be best on different inputs. On coarse-scored LLM benchmarks, however, many",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "id": "b5601160ba98",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #65182: [Perf][MRV2][Mamba2] Fuse aligned metadata C",
+    "summary": "## Overview This PR computes prefix-cache state indices for all Mamba groups once, binds compatible persistent group outputs directly as Mamba2 FULL CUDA-graph inputs, and shares one accepted-token graph buffer across speculative Mamba2 groups. This removes repeated metadata kernels and graph-staging copies from the single-request",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2611.34825v1",
-    "date": "2026-11-29"
-  },
-  {
-    "id": "aa95c4b9e7f1",
-    "tab": "linkedin_idea",
-    "headline": "Focus Only on What's Important: Training-Free Focus Maps for Frozen Vision ",
-    "summary": "Vision transformers are strong but costly image encoders for video object segmentation. Training-free token merging cuts compute uniformly across the frame, including on tracked objects. We give a frozen DINOv3 ViT inside a trained Cutie head a training-free focus map: full resolution where the segmenter",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2611.34863v1",
-    "date": "2026-11-29"
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/65182",
+    "date": "2026-11-30"
   },
   {
     "id": "df48ba91d19d",
@@ -129,17 +107,61 @@
     "colab_runnable": true,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2611.34923v1",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
   },
   {
-    "id": "ae848fbdf248",
+    "id": "aa95c4b9e7f1",
     "tab": "linkedin_idea",
-    "headline": "Adaptive Reliability Reserves for Residential Battery Fleets",
-    "summary": "In a Houston 2024 replay, replacing a fixed 20 percent battery reserve with a county-risk threshold raises observed five-hour backup coverage from 75.0 percent to 86.5 percent and adds USD 10.2 in modeled annualized margin per home (paired 95 percent interval: USD +1.7 to USD",
+    "headline": "Focus Only on What's Important: Training-Free Focus Maps for Frozen Vision ",
+    "summary": "Vision transformers are strong but costly image encoders for video object segmentation. Training-free token merging cuts compute uniformly across the frame, including on tracked objects. We give a frozen DINOv3 ViT inside a trained Cutie head a training-free focus map: full resolution where the segmenter",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2611.34863v1",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "9c73725bcaa9",
+    "tab": "linkedin_idea",
+    "headline": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+    "summary": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matched budgets (parameters, FLOPs and KV cache). However, the reported gains still confound parameter revisit with",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2611.34821v1",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "56d15d67c52d",
+    "tab": "linkedin_idea",
+    "headline": "Routeability Before Routing: Routeability Audit Protocol (RAP) and Routeabi",
+    "summary": "LLM routing aims to choose, for each prompt, which model in a portfolio is most likely to answer correctly. This only makes sense when the benchmark contains enough prompt-specific variation for different models to be best on different inputs. On coarse-scored LLM benchmarks, however, many",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2611.34825v1",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "4e346a761840",
+    "tab": "linkedin_idea",
+    "headline": "Deep Reinforcement Learning for Multi-UAV Data Harvesting Under Variable Te",
+    "summary": "Collecting data from wireless sensors can be challenging when limited communication infrastructure prevents them from offloading their measurements. In such settings, unmanned aerial vehicles (UAVs) can exploit their mobility to harvest data locally, while coordinated UAV teams can provide efficient and redundant coverage of remote",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2611.34779v1",
-    "date": "2026-11-29"
+    "source_url": "https://arxiv.org/abs/2611.34818v1",
+    "date": "2026-11-30"
+  },
+  {
+    "id": "c2e5e1cd9255",
+    "tab": "linkedin_idea",
+    "headline": "Transferring Architecture as an Optimization Prior",
+    "summary": "Initialization determines the optimization \"fate\" of a model, going far beyond just setting the scale of its weights. It establishes a fundamental initial geometry over the input data, dictating certain aspects such as which examples are considered close and which representations gradient descent will naturally",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2611.34816v1",
+    "date": "2026-11-30"
   }
 ]
