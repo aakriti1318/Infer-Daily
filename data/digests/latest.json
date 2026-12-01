@@ -1,5 +1,16 @@
 [
   {
+    "id": "dde419891fc1",
+    "tab": "learn",
+    "headline": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
+    "summary": "Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to actionable risk. In practice, safety judges are imperfect, and outputs that satisfy automated criteria for harm can vary",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2611.37917v1",
+    "date": "2026-12-01"
+  },
+  {
     "id": "0c715b98f7c8",
     "tab": "learn",
     "headline": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Re",
@@ -8,18 +19,18 @@
     "colab_runnable": false,
     "source_name": "NVIDIA Developer Blog",
     "source_url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/",
-    "date": "2026-11-30"
+    "date": "2026-12-01"
   },
   {
-    "id": "96b198bf9990",
+    "id": "e0323aa4e94f",
     "tab": "learn",
-    "headline": "Show HN: On Simulating LLMs on Optical Hardware",
-    "summary": "In this (small) experiment I have tried to encode the SmolLM2 model weights as waveguide lengths in an attempt towards bringing optical computing for language modeling.",
+    "headline": "Show HN: Gatecheck – a small LLM eval harness you can read in an afternoon",
+    "summary": "Show HN: Gatecheck – a small LLM eval harness you can read in an afternoon",
     "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
+    "colab_runnable": false,
     "source_name": "Hacker News",
-    "source_url": "https://huggingface.co/spaces/ritabratamaiti/optical-weight-simulator",
-    "date": "2026-11-30"
+    "source_url": "https://github.com/satchmakua/gatecheck",
+    "date": "2026-12-01"
   },
   {
     "id": "d74e2f5d4c28",
@@ -30,18 +41,7 @@
     "colab_runnable": false,
     "source_name": "Hacker News",
     "source_url": "https://wideband.dev/app?promo=HACKERNEWS",
-    "date": "2026-11-30"
-  },
-  {
-    "id": "109261365670",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.33.0rc3: v0.33.0",
-    "summary": "# v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursive Flint (40B MoE, 2.5B active) (#62938), Muse Spark Open (#61879), Step-5 Preview (#61727,",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-11-30"
+    "date": "2026-12-01"
   },
   {
     "id": "c87649611876",
@@ -52,7 +52,18 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-11-30"
+    "date": "2026-12-01"
+  },
+  {
+    "id": "83a753b4160c",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
+    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
+    "date": "2026-12-01"
   },
   {
     "id": "9668af85ed2e",
@@ -63,7 +74,18 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
-    "date": "2026-11-30"
+    "date": "2026-12-01"
+  },
+  {
+    "id": "109261365670",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.33.0rc3: v0.33.0",
+    "summary": "# v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursive Flint (40B MoE, 2.5B active) (#62938), Muse Spark Open (#61879), Step-5 Preview (#61727,",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
+    "date": "2026-12-01"
   },
   {
     "id": "3762ff1d2e30",
@@ -74,94 +96,83 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.30.0",
-    "date": "2026-11-30"
+    "date": "2026-12-01"
   },
   {
-    "id": "3f3478cb55ce",
+    "id": "f5ae82070097",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #64752: [ROCm] Skip RTLD_GLOBAL libtorch_cpu.so prom",
-    "summary": "## Overview Skip the RTLD_GLOBAL promotion of libtorch_cpu.so when HSA_TOOLS_LIB is set, indicating an external HSA profiling tool (e.g. rocm-trace-lite) is active. The RTLD_GLOBAL promotion and external HSA tools are mutually exclusive — only one can be active at a time. When HSA_TOOLS_LIB is not",
+    "headline": "[vllm-project/vllm] PR #70888: [Bugfix][Cohere] Select RMSNorm for EAGLE dr",
+    "summary": "## Overview Fix Cohere EAGLE drafts so their final normalization follows the draft config instead of always constructing `LayerNorm`. ## Claims - Select the EAGLE final norm through the existing `commandr.select_norm_impl` helper. - Use `RMSNorm` and `rms_norm_eps` when present in the draft config. - Preserve",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/64752",
-    "date": "2026-11-30"
+    "source_url": "https://github.com/vllm-project/vllm/pull/70888",
+    "date": "2026-12-01"
   },
   {
-    "id": "b5601160ba98",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #65182: [Perf][MRV2][Mamba2] Fuse aligned metadata C",
-    "summary": "## Overview This PR computes prefix-cache state indices for all Mamba groups once, binds compatible persistent group outputs directly as Mamba2 FULL CUDA-graph inputs, and shares one accepted-token graph buffer across speculative Mamba2 groups. This removes repeated metadata kernels and graph-staging copies from the single-request",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/65182",
-    "date": "2026-11-30"
-  },
-  {
-    "id": "df48ba91d19d",
+    "id": "b08f273e30bc",
     "tab": "linkedin_idea",
-    "headline": "Mixture-of-Loops Transformer",
-    "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce Mixture-of-Loops Transformer (MoLT), whose Mixture-of-Loops Attention (MoLA)",
+    "headline": "Different Parallelism, Same Bits: Bitwise-Consistent LLM Reinforcement Lear",
+    "summary": "Reinforcement learning (RL) of LLMs computes each token's probability twice, once in rollout and once in the trainer, and expects the two to be bitwise consistent. In practice they differ, and this training-inference mismatch (TIM) can make training collapse. TIM mainly comes from parallelism. An",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2611.34923v1",
-    "date": "2026-11-30"
+    "source_url": "https://arxiv.org/abs/2611.37869v1",
+    "date": "2026-12-01"
   },
   {
-    "id": "aa95c4b9e7f1",
+    "id": "51c00065a213",
     "tab": "linkedin_idea",
-    "headline": "Focus Only on What's Important: Training-Free Focus Maps for Frozen Vision ",
-    "summary": "Vision transformers are strong but costly image encoders for video object segmentation. Training-free token merging cuts compute uniformly across the frame, including on tracked objects. We give a frozen DINOv3 ViT inside a trained Cutie head a training-free focus map: full resolution where the segmenter",
+    "headline": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Ge",
+    "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple, general-purpose VLA architecture can go through",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2611.34863v1",
-    "date": "2026-11-30"
+    "source_url": "https://arxiv.org/abs/2611.37948v1",
+    "date": "2026-12-01"
   },
   {
-    "id": "9c73725bcaa9",
+    "id": "108b15a5f379",
     "tab": "linkedin_idea",
-    "headline": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
-    "summary": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matched budgets (parameters, FLOPs and KV cache). However, the reported gains still confound parameter revisit with",
+    "headline": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One R",
+    "summary": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a low-cost,",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2611.34821v1",
-    "date": "2026-11-30"
+    "source_url": "https://arxiv.org/abs/2611.37942v1",
+    "date": "2026-12-01"
   },
   {
-    "id": "56d15d67c52d",
+    "id": "d248d7b70acb",
     "tab": "linkedin_idea",
-    "headline": "Routeability Before Routing: Routeability Audit Protocol (RAP) and Routeabi",
-    "summary": "LLM routing aims to choose, for each prompt, which model in a portfolio is most likely to answer correctly. This only makes sense when the benchmark contains enough prompt-specific variation for different models to be best on different inputs. On coarse-scored LLM benchmarks, however, many",
+    "headline": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
+    "summary": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens of these requirements. We show",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2611.34825v1",
-    "date": "2026-11-30"
+    "source_url": "https://arxiv.org/abs/2611.37953v1",
+    "date": "2026-12-01"
   },
   {
-    "id": "4e346a761840",
+    "id": "c7cc6bb04e36",
     "tab": "linkedin_idea",
-    "headline": "Deep Reinforcement Learning for Multi-UAV Data Harvesting Under Variable Te",
-    "summary": "Collecting data from wireless sensors can be challenging when limited communication infrastructure prevents them from offloading their measurements. In such settings, unmanned aerial vehicles (UAVs) can exploit their mobility to harvest data locally, while coordinated UAV teams can provide efficient and redundant coverage of remote",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2611.34818v1",
-    "date": "2026-11-30"
-  },
-  {
-    "id": "c2e5e1cd9255",
-    "tab": "linkedin_idea",
-    "headline": "Transferring Architecture as an Optimization Prior",
-    "summary": "Initialization determines the optimization \"fate\" of a model, going far beyond just setting the scale of its weights. It establishes a fundamental initial geometry over the input data, dictating certain aspects such as which examples are considered close and which representations gradient descent will naturally",
+    "headline": "Curvature-Matched Exploration: High-Probability $\\widetilde{O}(\\sqrt{dT})$ ",
+    "summary": "We study adversarial linear bandits on the $d$-dimensional Euclidean unit ball with exact scalar feedback, giving an algorithm attaining $\\widetilde{O}(\\sqrt{dT})$ anytime regret against every nonanticipating adaptive adversary, with high probability, and using $O(d)$ time and memory per round. By matching the second moment of the",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2611.34816v1",
-    "date": "2026-11-30"
+    "source_url": "https://arxiv.org/abs/2611.37836v1",
+    "date": "2026-12-01"
+  },
+  {
+    "id": "846be4cf86f5",
+    "tab": "linkedin_idea",
+    "headline": "Learning Privately from Graphs: Privacy Amplification via Structured Subsam",
+    "summary": "Privacy-preserving machine learning on graphs is characterized by a unique privacy-utility trade-off: to make accurate predictions, models must aggregate information across neighborhoods of multiple nodes, but this aggregation allows private features and relations to propagate throughout the graph. This trade-off has precluded the effective use",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2611.37840v1",
+    "date": "2026-12-01"
   }
 ]
