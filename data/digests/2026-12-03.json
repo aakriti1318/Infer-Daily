@@ -1,0 +1,167 @@
+[
+  {
+    "id": "0c715b98f7c8",
+    "tab": "learn",
+    "headline": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Re",
+    "summary": "Attention can be a major bottleneck when serving world foundation models, where long sequences make inference computationally demanding. On NVIDIA Hopper and...",
+    "why_it_matters": "Key development in NVIDIA Developer Blog impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "NVIDIA Developer Blog",
+    "source_url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "05a7ed11c9c7",
+    "tab": "learn",
+    "headline": "Show HN: Resident – another Local LLM app (that tries not to suck)",
+    "summary": "Hey HN!TL;DR: I built an app that puts a real harness around models that run with as little as 1GB of memory that can do real work (like using and loading 70+ tools from MCP servers like Linear and Github)As I&#x27;ve followed the progress of",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "Hacker News",
+    "source_url": "https://getresident.app",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "2bf14ade1f3d",
+    "tab": "learn",
+    "headline": "Show HN: LLM Systems Manager – I built this to tune, manage, monitor local ",
+    "summary": "I mostly built this as a way to improve my knowledge of Python, coding, and running local LLMs, it has since grown into a much larger project and I would appreciate any feedback.Some core features are a dashboard, an OpenAI-compatible routing gateway (with load balancing",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "Hacker News",
+    "source_url": "https://github.com/llmsyscore/llm-systems-manager",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "c87649611876",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.34.0: v0.34.0",
+    "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "83a753b4160c",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
+    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "109261365670",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.33.0rc3: v0.33.0",
+    "summary": "# v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursive Flint (40B MoE, 2.5B active) (#62938), Muse Spark Open (#61879), Step-5 Preview (#61727,",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "9e4efb429b05",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #71227: [CI][XPU][Test] Cap max_num_seqs for the wat",
+    "summary": "### Motivation `test_completion_with_function_calling.py` parametrizes `test_function_tool_use` over a `watermarked_server` fixture that launches `Qwen/Qwen3-0.6B` with `--gpu-memory-utilization 0.4` and `--watermark-config {\"algorithm\":\"gumbel\",...}`. The gumbel watermark sampler allocates per-row, vocab-sized buffers during the profile run, so the profiling peak scales with `max_num_seqs`. On a 24 GB GPU (Intel Arc Pro",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/71227",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "3762ff1d2e30",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.30.0: v0.30.0",
+    "summary": "# v0.30.0 ## Highlights This release features 762 commits from 315 contributors (104 new)! * **New models**: DeepSeek-V4.1-Flash (#56214, #56228, #56208) with the whole KV stored in MXFP8 through the FlashMLA V4.1 record on SM100 (#56893), DeepGEMM Mega-mHC (#56962), and async Engram prefetch with Engram",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.30.0",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "e1688578aa77",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #69978: [Bugfix] Resolve automatic NUMA binding befo",
+    "summary": "Fixes #67851. Split out of #69960 at a maintainer's request. ## Root cause `numa_bind` defaults to `None` (automatic). `MultiprocExecutor._can_start_workers_concurrently` is meant to refuse concurrent worker start when NUMA binding is on, because `configure_subprocess` swaps the process-wide `multiprocessing` spawn executable around each worker's start. But it",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/69978",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "556e055910b6",
+    "tab": "linkedin_idea",
+    "headline": "Characterizing Latent Reasoning Dynamics in LLMs",
+    "summary": "Reasoning in LLMs is typically explained through two distinct mechanisms: the autoregressive generation of discrete tokens, and the looped refinement of a continuous latent state. Both improve performance by increasing inference-time computation, yet the continuous computational dynamics underlying an off-the-shelf, token-based model's reasoning have not",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.02425v1",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "87138e987358",
+    "tab": "linkedin_idea",
+    "headline": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent A",
+    "summary": "Large language models (LLMs) increasingly act as strategic advisers in social and professional settings, creating a safety risk poorly captured by benchmarks focused on direct model-to-user manipulation. We introduce 48LawsBench, which operationalizes Robert Greene's The 48 Laws of Power, a distillation of three millennia of",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.02409v1",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "cc9fd41fa6af",
+    "tab": "linkedin_idea",
+    "headline": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+    "summary": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot be specified with hard-coded rules.",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.02437v1",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "17def3bfe5ec",
+    "tab": "linkedin_idea",
+    "headline": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Lear",
+    "summary": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level, where each step independently subtracts the expected score under the sampler. Sequence-level RL methods instead weight an entire",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.02448v1",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "4523175ec0ad",
+    "tab": "linkedin_idea",
+    "headline": "Long-Term Risks of Risk-Based Allocation",
+    "summary": "Algorithmic risk predictors are increasingly being used to inform resource allocation in healthcare and other high-stakes domains. Common in many such settings, the public decision maker delegates service provision to private organizations and compensates them according to each individual's predicted cost of service. We show",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.02395v1",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "0fc459506ce1",
+    "tab": "linkedin_idea",
+    "headline": "TC-GNN-Flow: Relational Coupling Flows with Calibrated Intervals for Traffi",
+    "summary": "Traffic forecasting over sensor networks requires models that represent temporal evolution and multivariate dependence while keeping inference cost manageable. Neural ODE-based forecasters provide a continuous-time formulation, but their reliance on iterative numerical solvers can make inference expensive in high-dimensional sensor networks. Many graph forecasters also",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.02281v1",
+    "date": "2026-12-03"
+  }
+]
