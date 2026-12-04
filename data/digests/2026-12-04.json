@@ -1,0 +1,167 @@
+[
+  {
+    "id": "ae315d4cc043",
+    "tab": "learn",
+    "headline": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
+    "summary": "Deleting a record read at inference time is important for language model assistants when a user has entered wrong or sensitive information. Softmax attention can drop the keys and values of the record, but linear attention mixes every token into fixed-size recurrent states without per-token",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.04321v1",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "7eb6ddeb3070",
+    "tab": "learn",
+    "headline": "Show HN: LLM-Sonify – Hear a small LLM think",
+    "summary": "This project came about by taking the idea of bio-sonification, translating an organism’s bio-signals into sound or music, and seeing if you could apply it to language models. Here the &quot;bio-signal&quot; is a small language model thinking. Using Qwen3-0.6B, each token the model generates becomes",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "Hacker News",
+    "source_url": "https://sonify.mattdeeds.com/",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "05a7ed11c9c7",
+    "tab": "learn",
+    "headline": "Show HN: Resident – another Local LLM app (that tries not to suck)",
+    "summary": "Hey HN!TL;DR: I built an app that puts a real harness around models that run with as little as 1GB of memory that can do real work (like using and loading 70+ tools from MCP servers like Linear and Github)As I&#x27;ve followed the progress of",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "Hacker News",
+    "source_url": "https://getresident.app",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "109261365670",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.33.0rc3: v0.33.0",
+    "summary": "# v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursive Flint (40B MoE, 2.5B active) (#62938), Muse Spark Open (#61879), Step-5 Preview (#61727,",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "9668af85ed2e",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.31.0: v0.31.0",
+    "summary": "# v0.31.0 ## Highlights This release features 717 commits from 307 contributors (96 new)! * **DeepSeek-V4.1-Flash performance**: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default (#56935); DeepGEMM sparse MQA logits for the indexer (#56254) and Mega-Gate fusing the",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "83a753b4160c",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
+    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "c87649611876",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.34.0: v0.34.0",
+    "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "2d825eddf2dc",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #71677: [ROCm] DSv4.1 mono: merge K2(l) + K1(l+1) at",
+    "summary": "### Motivation #65461 made DeepSeek-V4.1 mono decode (`--monokernel`) on MI355X (gfx950) launch K2 of layer l and K1 of layer l + 1 as one persistent kernel, which saves the launch gap and K1's start-up at each merged layer boundary. That PR was scoped to",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/71677",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "021c38d35820",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #67685: [ROCm][Model] Add Inkling 2 Small support on",
+    "summary": "## Overview ROCm support for Thinking Machines' [Inkling 2 Small](https://huggingface.co/thinkingmachines/Inkling-2-Small) and its DSpark speculator, which #67325 added for NVIDIA. This PR runs both on AMD Instinct MI355X (gfx950) with the all-MXFP8 checkpoint [`thinkingmachines/Inkling-2-Small-MXFP8`](https://huggingface.co/thinkingmachines/Inkling-2-Small-MXFP8). The ROCm implementation lives under `vllm/models/inkling2/amd/`, and package dispatch selects it on",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/67685",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "98e688c58aac",
+    "tab": "linkedin_idea",
+    "headline": "Generative Curriculum Learning",
+    "summary": "Curriculum learning, training on data in a defined order rather than at random, has been frustratingly inconsistent for LLM pretraining despite its intuitive appeal, success in reinforcement learning, and ubiquity in human and animal learning environments. We start by implementing representative curriculum methods to confirm",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.04319v1",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "cfb98c64298d",
+    "tab": "linkedin_idea",
+    "headline": "Lightning Context Parallel",
+    "summary": "Context parallelism (CP) scales attention to long sequences by sharding the sequence across GPUs and exchanging queries, keys, values, or partial outputs between them. Existing implementations keep the attention kernel unchanged and exchange data through separate collectives and layout copies, which leaves the kernel waiting",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.04363v1",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "2295a9256504",
+    "tab": "linkedin_idea",
+    "headline": "Architecture-Agnostic Exascale Star-by-Star Simulation of Our Galaxy",
+    "summary": "Resolving individual stars in simulations of the Milky Way (MW), where we live, is essential to understanding its formation and time evolution. Recent multi-wavelength, multi-modal observations have shown the detailed structures of the MW. Correspondingly, high-resolution simulations that resolve individual stars with multiphysics are required.",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.04351v1",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "c03f84bfde6c",
+    "tab": "linkedin_idea",
+    "headline": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+    "summary": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether autonomous harness evolution, which has",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.04338v1",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "7be871bdb7aa",
+    "tab": "linkedin_idea",
+    "headline": "Preserving Regularity in Finite-Precision Transformer Approximation",
+    "summary": "Quantitative Transformer approximation theory predominantly treats weights as unconstrained real numbers, leaving a gap between theoretical guarantees and the finite-precision representations used in low-bit deployment. Quantization can also increase a model's sensitivity to small input perturbations even when the approximation error remains small. We study",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.04218v1",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "3ee743386c41",
+    "tab": "linkedin_idea",
+    "headline": "Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detectio",
+    "summary": "As AI-assisted development accelerates code churn, log templates and failure modes evolve too quickly for supervised anomaly detectors, which break down on unseen systems. 7B-8B LLM-based detectors transfer better but are too slow and expensive to run on GPUs over high-volume log streams, and existing",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.04258v1",
+    "date": "2026-12-04"
+  }
+]
