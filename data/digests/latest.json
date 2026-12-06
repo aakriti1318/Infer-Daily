@@ -1,5 +1,38 @@
 [
   {
+    "id": "8f721f533728",
+    "tab": "learn",
+    "headline": "HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding",
+    "summary": "Parallel drafters such as DFlash and DSpark generate token blocks efficiently, yet speculative decoding still serializes drafting and verification: the next block cannot be drafted until the current one is verified. In this paper, we introduce HEADSTART, a verifier-guided framework that overlaps these two operations.",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06227v1",
+    "date": "2026-12-06"
+  },
+  {
+    "id": "320ccc148ffa",
+    "tab": "learn",
+    "headline": "Preference-guided Pareto enhancement for complementary low-light object det",
+    "summary": "Low-light image enhancement usually produces single enhanced images, although different enhancement trade-offs may preserve complementary object information. We propose a detector-aware multiobjective framework that formulates a lightweight zero-reference light- and contrast-enhancement (LE-CE) network as a six-objective problem and uses preference-guided Pareto exploration to generate multiple",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06155v1",
+    "date": "2026-12-06"
+  },
+  {
+    "id": "172dd7122802",
+    "tab": "learn",
+    "headline": "RAPID: How to distill models in-domain (fast)",
+    "summary": "Vision foundation models provide strong general-purpose features, but their size and compute requirements make them impractical for many real-world deployments. At the same time, typical application domains often require only a fraction of the foundation model's capabilities. This mismatch makes in-domain distillation attractive: rather than",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06138v1",
+    "date": "2026-12-06"
+  },
+  {
     "id": "eb1ca91dabc0",
     "tab": "learn",
     "headline": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
@@ -8,7 +41,7 @@
     "colab_runnable": false,
     "source_name": "NVIDIA Developer Blog",
     "source_url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   {
     "id": "8e399abcd080",
@@ -19,7 +52,7 @@
     "colab_runnable": false,
     "source_name": "Hacker News",
     "source_url": "https://inferencejungle.com/",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   {
     "id": "c87649611876",
@@ -30,18 +63,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-12-05"
-  },
-  {
-    "id": "9668af85ed2e",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.31.0: v0.31.0",
-    "summary": "# v0.31.0 ## Highlights This release features 717 commits from 307 contributors (96 new)! * **DeepSeek-V4.1-Flash performance**: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default (#56935); DeepGEMM sparse MQA logits for the indexer (#56254) and Mega-Gate fusing the",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   {
     "id": "109261365670",
@@ -52,18 +74,18 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   {
-    "id": "3762ff1d2e30",
+    "id": "9668af85ed2e",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.30.0: v0.30.0",
-    "summary": "# v0.30.0 ## Highlights This release features 762 commits from 315 contributors (104 new)! * **New models**: DeepSeek-V4.1-Flash (#56214, #56228, #56208) with the whole KV stored in MXFP8 through the FlashMLA V4.1 record on SM100 (#56893), DeepGEMM Mega-mHC (#56962), and async Engram prefetch with Engram",
+    "headline": "[vllm-project/vllm] Release v0.31.0: v0.31.0",
+    "summary": "# v0.31.0 ## Highlights This release features 717 commits from 307 contributors (96 new)! * **DeepSeek-V4.1-Flash performance**: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default (#56935); DeepGEMM sparse MQA logits for the indexer (#56254) and Mega-Gate fusing the",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.30.0",
-    "date": "2026-12-05"
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
+    "date": "2026-12-06"
   },
   {
     "id": "83a753b4160c",
@@ -74,72 +96,94 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   {
-    "id": "d50ded8b2e46",
+    "id": "4189d27e0a4c",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #71890: [CI] Spawn LoRA test processes to avoid inhe",
-    "summary": "### Motivation [CI failure](https://buildkite.com/vllm/ci/builds/108112#01a24130-d3fe-4638-8bbb-4969b079e17e): Whisper transcription succeeds, but `VllmRunner` teardown fails when `empty_cache()` touches CUDA allocations inherited from earlier tests through `fork`. `VLLM_WORKER_MULTIPROC_METHOD=spawn` only controls engine workers, not the test process. No duplicate open issue or PR found. Following this failure, the same cached-parent experiment",
+    "headline": "[vllm-project/vllm] PR #69905: [Core][MRV2] Make the step output wait for t",
+    "summary": "## Overview A KV consumer's scheduler returns a request's blocks to the pool as soon as it has the step's output. `update_from_output` advances `processed_step_seq` and drains `deferred_frees` on the premise that \"every GPU write enqueued by this and earlier steps has completed\". The output is",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/71890",
-    "date": "2026-12-05"
+    "source_url": "https://github.com/vllm-project/vllm/pull/69905",
+    "date": "2026-12-06"
   },
   {
-    "id": "ffaaca4a6f99",
-    "tab": "linkedin_idea",
-    "headline": "Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX",
-    "summary": "Designed for low-latency AI inference, the language processing units (LPUs) within NVIDIA Groq 3 LPX offer a new approach to quantum error correction decoding....",
-    "why_it_matters": "Key development in NVIDIA Developer Blog impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "NVIDIA Developer Blog",
-    "source_url": "https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/",
-    "date": "2026-12-05"
-  },
-  {
-    "id": "b71a10c214a5",
-    "tab": "linkedin_idea",
-    "headline": "Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX",
-    "summary": "Agentic AI is now doing real work across business functions, from coding agents that have transformed software engineering to agents that conduct deep research,...",
-    "why_it_matters": "Key development in NVIDIA Developer Blog impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "NVIDIA Developer Blog",
-    "source_url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/",
-    "date": "2026-12-05"
-  },
-  {
-    "id": "ab697d4480c6",
-    "tab": "linkedin_idea",
-    "headline": "Deploying a sealed image mode system on AWS with secure boot",
-    "summary": "A sealed image mode system gives you something unusual: Cryptographic verification of every file on the root filesystem, anchored all the way back to UEFI firmware. If you've followed the bootc sealed images blog series, then you've seen how the chain of trust works and",
-    "why_it_matters": "Key development in Red Hat AI Blog impacting inference serving performance and workflow optimization.",
+    "id": "3762ff1d2e30",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.30.0: v0.30.0",
+    "summary": "# v0.30.0 ## Highlights This release features 762 commits from 315 contributors (104 new)! * **New models**: DeepSeek-V4.1-Flash (#56214, #56228, #56208) with the whole KV stored in MXFP8 through the FlashMLA V4.1 record on SM100 (#56893), DeepGEMM Mega-mHC (#56962), and async Engram prefetch with Engram",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
-    "source_name": "Red Hat AI Blog",
-    "source_url": "https://developers.redhat.com/articles/2026/12/03/deploying-a-sealed-image-mode-system-on-aws-with-secure-boot",
-    "date": "2026-12-05"
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.30.0",
+    "date": "2026-12-06"
   },
   {
-    "id": "26e03485b2ee",
+    "id": "287e5195ad7a",
     "tab": "linkedin_idea",
-    "headline": "tongs: Unified code review for GitHub & GitLab in your terminal",
-    "summary": "It's Monday morning. You have 3 pull requests (PRs) waiting on github.com, 2 merge requests (MRs) on your company's GitLab, and 1 on a self-hosted GitHub Enterprise you'll forget about until someone pings you. That's 3 browser tabs, 3 notification streams, and 3 different ideas",
-    "why_it_matters": "Key development in Red Hat AI Blog impacting inference serving performance and workflow optimization.",
+    "headline": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in ",
+    "summary": "Residual blocks compute x + f(x), the form of one explicit Euler step, but whether trained residual networks behave as integrators of an ordinary differential equation (ODE) is still debated. We probe trained networks at inference without retraining: each block is applied R times with",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
-    "source_name": "Red Hat AI Blog",
-    "source_url": "https://developers.redhat.com/articles/2026/11/30/tongs-unified-code-review-github-gitlab-your-terminal",
-    "date": "2026-12-05"
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06303v1",
+    "date": "2026-12-06"
   },
   {
-    "id": "b5c761bd29c2",
+    "id": "559b5c0c42ee",
     "tab": "linkedin_idea",
-    "headline": "Red Hat OpenShift AI and OpenShift on AWS for sovereign AI agents",
-    "summary": "On June 15, 2026, a 324 KB aircraft lease PDF went through all 11 stages of our agent pipeline on a Red&nbsp;Hat OpenShift Service on AWS (ROSA) cluster: Upload, contract intake, term extraction, obligation mapping, utilization reconciliation, reserve calculation, variance detection, return readiness, evidence pack,",
-    "why_it_matters": "Key development in Red Hat AI Blog impacting inference serving performance and workflow optimization.",
+    "headline": "Self-Reinforcing Creativity in Diffusion Generative Models",
+    "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
-    "source_name": "Red Hat AI Blog",
-    "source_url": "https://developers.redhat.com/articles/2026/11/30/red-hat-openshift-ai-and-openshift-on-aws-for-sovereign-ai-agents",
-    "date": "2026-12-05"
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06302v1",
+    "date": "2026-12-06"
+  },
+  {
+    "id": "1b3ec7093808",
+    "tab": "linkedin_idea",
+    "headline": "Learning to Learn Experiential Knowledge",
+    "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06319v1",
+    "date": "2026-12-06"
+  },
+  {
+    "id": "fab0c1e7fbd6",
+    "tab": "linkedin_idea",
+    "headline": "Multi-circuit learning of a differentiable noise model and its identifiabil",
+    "summary": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06305v1",
+    "date": "2026-12-06"
+  },
+  {
+    "id": "2fbe248c1da0",
+    "tab": "linkedin_idea",
+    "headline": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video ",
+    "summary": "Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation. Compressing this process into a single forward pass is particularly challenging for video, where tens of thousands",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06298v1",
+    "date": "2026-12-06"
+  },
+  {
+    "id": "d811ac9fac00",
+    "tab": "linkedin_idea",
+    "headline": "GlimpseBC: Learning Saccadic Visual Policies from Global View Demonstration",
+    "summary": "Visual policies often process entire camera frames at every step, despite only small regions being relevant to control. In this paper, we study behavioral cloning subject to a hard pixel constraint. We introduce GlimpseBC, a simple learning algorithm in which a model jointly learns where",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06251v1",
+    "date": "2026-12-06"
   }
 ]
