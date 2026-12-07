@@ -8,7 +8,7 @@
     "colab_runnable": false,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.06227v1",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   {
     "id": "320ccc148ffa",
@@ -19,7 +19,7 @@
     "colab_runnable": false,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.06155v1",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   {
     "id": "172dd7122802",
@@ -30,7 +30,7 @@
     "colab_runnable": false,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.06138v1",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   {
     "id": "eb1ca91dabc0",
@@ -41,18 +41,18 @@
     "colab_runnable": false,
     "source_name": "NVIDIA Developer Blog",
     "source_url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   {
-    "id": "8e399abcd080",
+    "id": "c1517bf885df",
     "tab": "learn",
-    "headline": "Show HN: Rent Raspberry Pi 5 and Intel N150 systems with AI accelerators ho",
-    "summary": "Hi HN! I’m Sait, one of the founders of Inference Jungle.I’ve been working with single board computers for 14 years and with NPUs for the past two. New boards and accelerators come out all the time, and buying and testing them to figure out which",
+    "headline": "Show HN: Brood Agent – A code-mode RLM harness built on Elixir",
+    "summary": "Hey all, I just open sourced a TUI harness I&#x27;ve been using as a daily driver for the last few months named Brood Agent. It&#x27;s a code-mode RLM harness built on Elixir, in which agents use a single tool (`elixir_repl`) to do all of their",
     "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "Hacker News",
-    "source_url": "https://inferencejungle.com/",
-    "date": "2026-12-06"
+    "source_url": "https://broodagent.com/",
+    "date": "2026-12-07"
   },
   {
     "id": "c87649611876",
@@ -63,7 +63,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   {
     "id": "109261365670",
@@ -74,18 +74,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-12-06"
-  },
-  {
-    "id": "9668af85ed2e",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.31.0: v0.31.0",
-    "summary": "# v0.31.0 ## Highlights This release features 717 commits from 307 contributors (96 new)! * **DeepSeek-V4.1-Flash performance**: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default (#56935); DeepGEMM sparse MQA logits for the indexer (#56254) and Mega-Gate fusing the",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   {
     "id": "83a753b4160c",
@@ -96,18 +85,18 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   {
-    "id": "4189d27e0a4c",
+    "id": "9668af85ed2e",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #69905: [Core][MRV2] Make the step output wait for t",
-    "summary": "## Overview A KV consumer's scheduler returns a request's blocks to the pool as soon as it has the step's output. `update_from_output` advances `processed_step_seq` and drains `deferred_frees` on the premise that \"every GPU write enqueued by this and earlier steps has completed\". The output is",
+    "headline": "[vllm-project/vllm] Release v0.31.0: v0.31.0",
+    "summary": "# v0.31.0 ## Highlights This release features 717 commits from 307 contributors (96 new)! * **DeepSeek-V4.1-Flash performance**: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default (#56935); DeepGEMM sparse MQA logits for the indexer (#56254) and Mega-Gate fusing the",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/69905",
-    "date": "2026-12-06"
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
+    "date": "2026-12-07"
   },
   {
     "id": "3762ff1d2e30",
@@ -118,40 +107,18 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.30.0",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   {
-    "id": "287e5195ad7a",
-    "tab": "linkedin_idea",
-    "headline": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in ",
-    "summary": "Residual blocks compute x + f(x), the form of one explicit Euler step, but whether trained residual networks behave as integrators of an ordinary differential equation (ODE) is still debated. We probe trained networks at inference without retraining: each block is applied R times with",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.06303v1",
-    "date": "2026-12-06"
-  },
-  {
-    "id": "559b5c0c42ee",
-    "tab": "linkedin_idea",
-    "headline": "Self-Reinforcing Creativity in Diffusion Generative Models",
-    "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.06302v1",
-    "date": "2026-12-06"
-  },
-  {
-    "id": "1b3ec7093808",
-    "tab": "linkedin_idea",
-    "headline": "Learning to Learn Experiential Knowledge",
-    "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "id": "eb3d128ef984",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #71451: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connect",
+    "summary": "Fix (BMG) Qwen3-30B + V1 KV Connector path issue Qwen/Qwen3-30B-A3B-Instruct-2507-FP8 --enforce-eager -tp 2 --max-model-len 8192 python3: can't open file '//examples/basic/offline_inference/generate.py': [Errno 2] No such file or directory",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.06319v1",
-    "date": "2026-12-06"
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/71451",
+    "date": "2026-12-07"
   },
   {
     "id": "fab0c1e7fbd6",
@@ -162,7 +129,29 @@
     "colab_runnable": false,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.06305v1",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
+  },
+  {
+    "id": "559b5c0c42ee",
+    "tab": "linkedin_idea",
+    "headline": "Self-Reinforcing Creativity in Diffusion Generative Models",
+    "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06302v1",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "1b3ec7093808",
+    "tab": "linkedin_idea",
+    "headline": "Learning to Learn Experiential Knowledge",
+    "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06319v1",
+    "date": "2026-12-07"
   },
   {
     "id": "2fbe248c1da0",
@@ -173,17 +162,28 @@
     "colab_runnable": false,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.06298v1",
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   },
   {
-    "id": "d811ac9fac00",
+    "id": "287e5195ad7a",
     "tab": "linkedin_idea",
-    "headline": "GlimpseBC: Learning Saccadic Visual Policies from Global View Demonstration",
-    "summary": "Visual policies often process entire camera frames at every step, despite only small regions being relevant to control. In this paper, we study behavioral cloning subject to a hard pixel constraint. We introduce GlimpseBC, a simple learning algorithm in which a model jointly learns where",
+    "headline": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in ",
+    "summary": "Residual blocks compute x + f(x), the form of one explicit Euler step, but whether trained residual networks behave as integrators of an ordinary differential equation (ODE) is still debated. We probe trained networks at inference without retraining: each block is applied R times with",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.06251v1",
-    "date": "2026-12-06"
+    "source_url": "https://arxiv.org/abs/2612.06303v1",
+    "date": "2026-12-07"
+  },
+  {
+    "id": "d7b4e03fd076",
+    "tab": "linkedin_idea",
+    "headline": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
+    "summary": "Robotic foundation models require post-training for contact-rich manipulation, ideally in one multi-task policy instead of per-task specialists. Yet simply pooling task data often collapses precision skills and leaves positive transfer unrealized. Analyzing how cross-task gradients interact during post-training reveals two properties. First, transfer flips sign",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.06289v1",
+    "date": "2026-12-07"
   }
 ]
