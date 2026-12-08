@@ -1,0 +1,167 @@
+[
+  {
+    "id": "eb1ca91dabc0",
+    "tab": "learn",
+    "headline": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+    "summary": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...",
+    "why_it_matters": "Key development in NVIDIA Developer Blog impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "NVIDIA Developer Blog",
+    "source_url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "aa5f54427920",
+    "tab": "learn",
+    "headline": "Show HN: I turned Qwen into an interactive voice agent",
+    "summary": "Hello HN! I wanted to create a local voice agent that can be both interactive and useful, and this is what I got. In the demo video in the README you can see Qwen4-35B-A3B UD-Q4_K_XL running on Strata (https:&#x2F;&#x2F;github.com&#x2F;niko1221&#x2F;strata) with speech-to-text and text-to-speech models on",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "Hacker News",
+    "source_url": "https://github.com/speakrail/speakrail",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "f2351ee5f81c",
+    "tab": "learn",
+    "headline": "Show HN: Isoboard – Paste screenshots as editable text, tables and images",
+    "summary": "My partner works in medicine and reads a lot of papers and case reports. Whenever she needed to copy a table or a slide with its formatting, she ended up spending lots of time rebuilding it by hand, because the usual copy-paste and OCR tools",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "Hacker News",
+    "source_url": "https://isoboard.app/",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "c87649611876",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.34.0: v0.34.0",
+    "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "109261365670",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.33.0rc3: v0.33.0",
+    "summary": "# v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursive Flint (40B MoE, 2.5B active) (#62938), Muse Spark Open (#61879), Step-5 Preview (#61727,",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "83a753b4160c",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
+    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "9668af85ed2e",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.31.0: v0.31.0",
+    "summary": "# v0.31.0 ## Highlights This release features 717 commits from 307 contributors (96 new)! * **DeepSeek-V4.1-Flash performance**: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default (#56935); DeepGEMM sparse MQA logits for the indexer (#56254) and Mega-Gate fusing the",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "31d177fdaf22",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #72494: [CI Bug] Fix multuple ci `ty` error",
+    "summary": "```bash warning[possibly-missing-submodule]: Submodule `fp8` might not have been imported --> tests/kernels/moe/test_moe_layer.py:216:9 | 216 | vllm.model_executor.layers.quantization.fp8, | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ help: Consider explicitly importing `vllm.model_executor.layers.quantization.fp8` error[missing-attribute]: Function `_flash_attn_fwd_combine` has no attribute `compile_cache` --> tests/v1/attention/test_fa4_dense_warmup.py:54:13 | 54 | cache = _flash_attn_fwd_combine.compile_cache | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ error[invalid-argument-type]: Argument to function `hash_factors` is",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/72494",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "00e6a295ae1b",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #61363: [Bugfix][Frontend] Keep special tokens when ",
+    "summary": "## Overview Fixes #61359. With `truncate_prompt_tokens` and an explicit `truncation_side`, `get_encode_kwargs()` turns tokenizer truncation off and `_token_truncation` slices the token ids from that side, which cuts the special tokens the tokenizer added there (`[CLS]` or `[SEP]`, BOS, EOS). They are now kept, as the tokenizer's",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/61363",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "bbddc3e05bb8",
+    "tab": "linkedin_idea",
+    "headline": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+    "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.07943v1",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "a28c24a044a2",
+    "tab": "linkedin_idea",
+    "headline": "CENT$: Cost-Efficient Token Serving at Scale",
+    "summary": "KV reuse reduces redundant computation in agentic LLM serving, but shifts the economic burden toward retaining and retrieving large amounts of context. DRAM-backed caches provide fast access at high capacity and power costs, while SSD-backed caches offer economical capacity but incur retrieval and host-side I/O",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.07902v1",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "47f7f8bfb1f9",
+    "tab": "linkedin_idea",
+    "headline": "Shoal: Hundreds of docked ligands per second on a single GPU",
+    "summary": "Molecular docking predicts how small molecules bind to proteins and helps prioritize compounds for experimental testing. In ultralarge virtual screening, this calculation is repeated across billions of compounds, making computational time and cost major constraints. Acceleration with graphics processing units (GPUs) has increased docking throughput,",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.07960v1",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "46f47ef1d52d",
+    "tab": "linkedin_idea",
+    "headline": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkins",
+    "summary": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable representations, while biomechanical measurements explicitly describe gait properties relevant to severity assessment. We propose BioGait, which uses these measurements to guide the",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.07929v1",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "dfc4322178a4",
+    "tab": "linkedin_idea",
+    "headline": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+    "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.07984v1",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "511f401eab73",
+    "tab": "linkedin_idea",
+    "headline": "Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demo",
+    "summary": "Demographic inference from handwriting is a challenging and relatively underexplored research direction that extends beyond conventional character recognition. Most existing handwriting datasets are primarily designed for optical character recognition and provide limited demographic information, restricting their utility for studying writer-specific attributes. To address this gap,",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.07856v1",
+    "date": "2026-12-08"
+  }
+]
