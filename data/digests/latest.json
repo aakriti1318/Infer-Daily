@@ -1,5 +1,27 @@
 [
   {
+    "id": "c97d73020ec6",
+    "tab": "learn",
+    "headline": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hyb",
+    "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling,",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.11710v1",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "9f1c4ab64ce1",
+    "tab": "learn",
+    "headline": "Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill",
+    "summary": "In agentic LLM serving, most prefills append new tokens to a long, mostly cached context. Sparse attention bounds the work per query, and an FP8 KV cache holds nearly twice as many tokens as a BF16 cache. To preserve model accuracy, the attention still computes",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.11674v1",
+    "date": "2026-12-09"
+  },
+  {
     "id": "eb1ca91dabc0",
     "tab": "learn",
     "headline": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
@@ -8,29 +30,29 @@
     "colab_runnable": false,
     "source_name": "NVIDIA Developer Blog",
     "source_url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   {
-    "id": "aa5f54427920",
+    "id": "b74d2481e431",
     "tab": "learn",
-    "headline": "Show HN: I turned Qwen into an interactive voice agent",
-    "summary": "Hello HN! I wanted to create a local voice agent that can be both interactive and useful, and this is what I got. In the demo video in the README you can see Qwen4-35B-A3B UD-Q4_K_XL running on Strata (https:&#x2F;&#x2F;github.com&#x2F;niko1221&#x2F;strata) with speech-to-text and text-to-speech models on",
+    "headline": "Show HN: Dooly – LLM Inference Profiling and Simulation with Reusable Profi",
+    "summary": "Show HN: Dooly – LLM Inference Profiling and Simulation with Reusable Profiles",
     "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
+    "colab_runnable": false,
     "source_name": "Hacker News",
-    "source_url": "https://github.com/speakrail/speakrail",
-    "date": "2026-12-08"
+    "source_url": "https://github.com/dooly-project/dooly",
+    "date": "2026-12-09"
   },
   {
-    "id": "f2351ee5f81c",
+    "id": "caafaf2f9f25",
     "tab": "learn",
-    "headline": "Show HN: Isoboard – Paste screenshots as editable text, tables and images",
-    "summary": "My partner works in medicine and reads a lot of papers and case reports. Whenever she needed to copy a table or a slide with its formatting, she ended up spending lots of time rebuilding it by hand, because the usual copy-paste and OCR tools",
+    "headline": "Ask HN: How can new LLM benchmarks be funded?",
+    "summary": "There&#x27;s a lot of talk about new (and more) benchmarks for LLMs being required for better model evaluation, safety testing, etc.Inference for benchmarks is fairly expensive, especially if you&#x27;re just an individual.What funding sources do&#x2F;should exist for this?",
     "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
+    "colab_runnable": false,
     "source_name": "Hacker News",
-    "source_url": "https://isoboard.app/",
-    "date": "2026-12-08"
+    "source_url": "https://news.ycombinator.com/item?id=50807491",
+    "date": "2026-12-09"
   },
   {
     "id": "c87649611876",
@@ -41,18 +63,18 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   {
-    "id": "109261365670",
+    "id": "63cc90e12195",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.33.0rc3: v0.33.0",
-    "summary": "# v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursive Flint (40B MoE, 2.5B active) (#62938), Muse Spark Open (#61879), Step-5 Preview (#61727,",
+    "headline": "[vllm-project/vllm] Release v0.35.0: v0.35.0",
+    "summary": "# v0.35.0 ## Highlights This release features 1709 commits from 571 contributors (193 new)! * **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685, #66027, #68701);",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-12-08"
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "date": "2026-12-09"
   },
   {
     "id": "83a753b4160c",
@@ -63,7 +85,29 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
+  },
+  {
+    "id": "109261365670",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.33.0rc3: v0.33.0",
+    "summary": "# v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursive Flint (40B MoE, 2.5B active) (#62938), Muse Spark Open (#61879), Step-5 Preview (#61727,",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "32d6959c9ba1",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #71425: [Spec Decode] Build LiLiCorr inference buffe",
+    "summary": "### Motivation **Purpose.** This PR makes LiLiCorr drafts and DeepSeek-V4 XPU DSpark drafts load and update correctly when a weight update arrives in several batches. Part of RFC #54477 (tracker row 27). Supersedes the drafts aoshen02/vllm#166 and aoshen02/vllm#167 (by @aoshen02), combined and rebased onto main.",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/71425",
+    "date": "2026-12-09"
   },
   {
     "id": "9668af85ed2e",
@@ -74,94 +118,72 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   },
   {
-    "id": "31d177fdaf22",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #72494: [CI Bug] Fix multuple ci `ty` error",
-    "summary": "```bash warning[possibly-missing-submodule]: Submodule `fp8` might not have been imported --> tests/kernels/moe/test_moe_layer.py:216:9 | 216 | vllm.model_executor.layers.quantization.fp8, | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ help: Consider explicitly importing `vllm.model_executor.layers.quantization.fp8` error[missing-attribute]: Function `_flash_attn_fwd_combine` has no attribute `compile_cache` --> tests/v1/attention/test_fa4_dense_warmup.py:54:13 | 54 | cache = _flash_attn_fwd_combine.compile_cache | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ error[invalid-argument-type]: Argument to function `hash_factors` is",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/72494",
-    "date": "2026-12-08"
-  },
-  {
-    "id": "00e6a295ae1b",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #61363: [Bugfix][Frontend] Keep special tokens when ",
-    "summary": "## Overview Fixes #61359. With `truncate_prompt_tokens` and an explicit `truncation_side`, `get_encode_kwargs()` turns tokenizer truncation off and `_token_truncation` slices the token ids from that side, which cuts the special tokens the tokenizer added there (`[CLS]` or `[SEP]`, BOS, EOS). They are now kept, as the tokenizer's",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/61363",
-    "date": "2026-12-08"
-  },
-  {
-    "id": "bbddc3e05bb8",
+    "id": "b876180075ef",
     "tab": "linkedin_idea",
-    "headline": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
-    "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it",
+    "headline": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monocultur",
+    "summary": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage principle underlying the efficient market hypothesis from finance and economics,",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.07943v1",
-    "date": "2026-12-08"
+    "source_url": "https://arxiv.org/abs/2612.11677v1",
+    "date": "2026-12-09"
   },
   {
-    "id": "a28c24a044a2",
+    "id": "5be722894d78",
     "tab": "linkedin_idea",
-    "headline": "CENT$: Cost-Efficient Token Serving at Scale",
-    "summary": "KV reuse reduces redundant computation in agentic LLM serving, but shifts the economic burden toward retaining and retrieving large amounts of context. DRAM-backed caches provide fast access at high capacity and power costs, while SSD-backed caches offer economical capacity but incur retrieval and host-side I/O",
+    "headline": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+    "summary": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor methods rely on both node attribute and topology modification yet overlook the structural context surrounding the target node,",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.07902v1",
-    "date": "2026-12-08"
+    "source_url": "https://arxiv.org/abs/2612.11681v1",
+    "date": "2026-12-09"
   },
   {
-    "id": "47f7f8bfb1f9",
+    "id": "7adec24a5f67",
     "tab": "linkedin_idea",
-    "headline": "Shoal: Hundreds of docked ligands per second on a single GPU",
-    "summary": "Molecular docking predicts how small molecules bind to proteins and helps prioritize compounds for experimental testing. In ultralarge virtual screening, this calculation is repeated across billions of compounds, making computational time and cost major constraints. Acceleration with graphics processing units (GPUs) has increased docking throughput,",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.07960v1",
-    "date": "2026-12-08"
-  },
-  {
-    "id": "46f47ef1d52d",
-    "tab": "linkedin_idea",
-    "headline": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkins",
-    "summary": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable representations, while biomechanical measurements explicitly describe gait properties relevant to severity assessment. We propose BioGait, which uses these measurements to guide the",
+    "headline": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis w",
+    "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality.",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.07929v1",
-    "date": "2026-12-08"
+    "source_url": "https://arxiv.org/abs/2612.11716v1",
+    "date": "2026-12-09"
   },
   {
-    "id": "dfc4322178a4",
+    "id": "d6fab72c76d9",
     "tab": "linkedin_idea",
-    "headline": "Predicting Final Model Behavior with Function Coordinates is Feasible",
-    "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce",
+    "headline": "StayPut: Activation Offloading on CPU--GPU Superchips Under Write-Out, CPU ",
+    "summary": "CPU-GPU superchips such as GH200 and GB200 connect the GPU to up to 480 GB of LPDDR5X through NVLink-C2C at 450 GB/s per direction, so swapping saved activations to host memory looks free. We test this with an analytical event-driven model of three Transformers at",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.07984v1",
-    "date": "2026-12-08"
+    "source_url": "https://arxiv.org/abs/2612.11707v1",
+    "date": "2026-12-09"
   },
   {
-    "id": "511f401eab73",
+    "id": "2d2fd02a3a7d",
     "tab": "linkedin_idea",
-    "headline": "Beyond Character Recognition: A Multi-Featured Handwriting Dataset for Demo",
-    "summary": "Demographic inference from handwriting is a challenging and relatively underexplored research direction that extends beyond conventional character recognition. Most existing handwriting datasets are primarily designed for optical character recognition and provide limited demographic information, restricting their utility for studying writer-specific attributes. To address this gap,",
+    "headline": "Interpretable Multimodal Data Fusion via Optimal Transport Alignment and Fe",
+    "summary": "Integrating heterogeneous modalities can improve prediction by combining complementary information, but unequal feature dimensions and complex dependencies complicate the construction of informative and interpretable representations. We propose the Optimal Transport Feature Graph Network (OT-FGNet), an interpretable multimodal data fusion framework for prediction from heterogeneous modalities",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.11624v1",
+    "date": "2026-12-09"
+  },
+  {
+    "id": "e29c87872b19",
+    "tab": "linkedin_idea",
+    "headline": "Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignm",
+    "summary": "Group-relative RLVR methods such as GRPO and Dr.GRPO broadcast a single scalar sequence advantage uniformly across every token of a failed rollout. In grounded generation (tool-log reporting, API function calling, retrieval-grounded summarization), most failures are mixed: one unsupported value or distractor-row copy invalidates an otherwise",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.07856v1",
-    "date": "2026-12-08"
+    "source_url": "https://arxiv.org/abs/2612.11646v1",
+    "date": "2026-12-09"
   }
 ]
