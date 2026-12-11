@@ -1,27 +1,5 @@
 [
   {
-    "id": "b11fa51ba0ba",
-    "tab": "learn",
-    "headline": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Ev",
-    "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.13673v1",
-    "date": "2026-12-10"
-  },
-  {
-    "id": "f6f95863a9bd",
-    "tab": "learn",
-    "headline": "The Block Boundary Curse: How Block Diffusion Language Models Bring Back th",
-    "summary": "Block diffusion language models enable KV caching and variable-length generation by replacing full-sequence bidirectional attention with fixed-size blocks that are bidirectional internally but autoregressive across them. We show that this cross-block autoregression brings the reversal curse back when a fact spans two blocks, which we",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.13531v1",
-    "date": "2026-12-10"
-  },
-  {
     "id": "eb1ca91dabc0",
     "tab": "learn",
     "headline": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
@@ -30,29 +8,18 @@
     "colab_runnable": false,
     "source_name": "NVIDIA Developer Blog",
     "source_url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   {
-    "id": "b74d2481e431",
+    "id": "e7e6a6105f3f",
     "tab": "learn",
-    "headline": "Show HN: Dooly – LLM Inference Profiling and Simulation with Reusable Profi",
-    "summary": "Show HN: Dooly – LLM Inference Profiling and Simulation with Reusable Profiles",
+    "headline": "Show HN: Llmutils – Unix Coreutils for LLMs in Rust",
+    "summary": "I saw the same problem being solved about 100x in different languages in different ways but was lacking good and reliable primitives. If you want to store prompts as simple (text&#x2F;json) artefacts, as well as your schemas, documents etc, and compose them to calls to",
     "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "Hacker News",
-    "source_url": "https://github.com/dooly-project/dooly",
-    "date": "2026-12-10"
-  },
-  {
-    "id": "caafaf2f9f25",
-    "tab": "learn",
-    "headline": "Ask HN: How can new LLM benchmarks be funded?",
-    "summary": "There&#x27;s a lot of talk about new (and more) benchmarks for LLMs being required for better model evaluation, safety testing, etc.Inference for benchmarks is fairly expensive, especially if you&#x27;re just an individual.What funding sources do&#x2F;should exist for this?",
-    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "Hacker News",
-    "source_url": "https://news.ycombinator.com/item?id=50807491",
-    "date": "2026-12-10"
+    "source_url": "https://github.com/Fohlen/llmutils",
+    "date": "2026-12-11"
   },
   {
     "id": "63cc90e12195",
@@ -63,7 +30,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   {
     "id": "c87649611876",
@@ -74,7 +41,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   {
     "id": "109261365670",
@@ -85,7 +52,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   {
     "id": "83a753b4160c",
@@ -96,94 +63,94 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
   },
   {
-    "id": "9668af85ed2e",
+    "id": "bdcda506f218",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.31.0: v0.31.0",
-    "summary": "# v0.31.0 ## Highlights This release features 717 commits from 307 contributors (96 new)! * **DeepSeek-V4.1-Flash performance**: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default (#56935); DeepGEMM sparse MQA logits for the indexer (#56254) and Mega-Gate fusing the",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
-    "date": "2026-12-10"
-  },
-  {
-    "id": "4d2bf2b775f4",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #70906: [Core] PP microbatch cap: count waiting requ",
-    "summary": "## Overview Follow-up to #68614. The PP microbatch cap now also counts a waiting request's `num_computed_tokens` as done, so KV connector loads are no longer counted as prefill backlog. A second commit moves the cap's estimate of each waiting request's remaining prefill into a shared",
+    "headline": "[vllm-project/vllm] PR #69406: [Platform] Make accelerator UVA tensor views",
+    "summary": "## Overview The current `get_accelerator_view_from_cpu_tensor()` implementation directly dispatches to CUDA-like and XPU implementations based on platform checks. This makes it difficult for out-of-tree platforms, such as vLLM-Ascend, to provide their own implementations without modifying or patching the core utility. ## Claims - Introduce `Platform.get_accelerator_view_from_cpu_tensor()` as",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/70906",
-    "date": "2026-12-10"
+    "source_url": "https://github.com/vllm-project/vllm/pull/69406",
+    "date": "2026-12-11"
   },
   {
-    "id": "26752b8d2c42",
+    "id": "f6e97ea42cc4",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #72980: [Perf][Model] Ergo: specialized global decod",
+    "summary": "### Motivation In Ergo's specialized decode (one request verifying 9 tokens at TP8), #72751 moved the sliding-window layers to a specialized kernel. The global layers still run stock trtllm-gen attention. At long context that is the largest attention cost: on 1× B300, each global layer's",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/72980",
+    "date": "2026-12-11"
+  },
+  {
+    "id": "0582b5f072fe",
     "tab": "linkedin_idea",
-    "headline": "Streaming Speech Generation over CXL Shared Memory",
-    "summary": "Streaming speech generation on separate hosts requires model stages to exchange intermediate data throughout each request. Our trace-driven experiment shows that initialization objects account for only 2.39% of transfers from the reasoning stage to the audio-code generation stage, yet carry 88.18% of the bytes on",
+    "headline": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-",
+    "summary": "Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language model. In this work, we present an energy efficient, fast and scalable time-domain similarity search engine with three contributions. First,",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.13683v1",
-    "date": "2026-12-10"
+    "source_url": "https://arxiv.org/abs/2612.15449v1",
+    "date": "2026-12-11"
   },
   {
-    "id": "074a8332a985",
+    "id": "2b04ac96d9a2",
     "tab": "linkedin_idea",
-    "headline": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based I",
-    "summary": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines with machine learning treat these as separate problems: training a classifier for signal detection, performing simulation-based inference",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.13657v1",
-    "date": "2026-12-10"
-  },
-  {
-    "id": "144fa2006e30",
-    "tab": "linkedin_idea",
-    "headline": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
-    "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this",
+    "headline": "Can Language Models Learn from Failures Alone at Test Time?",
+    "summary": "Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems. Prior work on problem-specific TTT often operates in hill-climbing settings, where candidate solutions can be evaluated with a fine-grained scalar reward.",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.13667v1",
-    "date": "2026-12-10"
+    "source_url": "https://arxiv.org/abs/2612.15433v1",
+    "date": "2026-12-11"
   },
   {
-    "id": "1ba2fc185183",
+    "id": "eedb0040096f",
     "tab": "linkedin_idea",
-    "headline": "ORBIT: Online Robust Battery-Aware Scheduling for Collaborative VLM Inferen",
-    "summary": "Future Low Earth Orbit (LEO) satellites will pro- cess imagery in orbit to deliver near-real-time analysis without downlinking raw data. Vision-language models (VLMs) provide broad visual recognition through large-scale image-text pretrain- ing, but their quality and resource costs vary across model scales. More capable VLMs",
+    "headline": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+    "summary": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean code that",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.15466v1",
+    "date": "2026-12-11"
+  },
+  {
+    "id": "a9304469ed89",
+    "tab": "linkedin_idea",
+    "headline": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Ge",
+    "summary": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.15470v1",
+    "date": "2026-12-11"
+  },
+  {
+    "id": "e36a6f5ac6bb",
+    "tab": "linkedin_idea",
+    "headline": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-",
+    "summary": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount of computation from the",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.13674v1",
-    "date": "2026-12-10"
+    "source_url": "https://arxiv.org/abs/2612.15467v1",
+    "date": "2026-12-11"
   },
   {
-    "id": "8d8f8ccb0ace",
+    "id": "6a3d482c6ac9",
     "tab": "linkedin_idea",
-    "headline": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in",
-    "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time",
+    "headline": "$π^2$-Flow: Analyzing and Improving $π$-Flow",
+    "summary": "Few-step distillation of diffusion models is widely performed with distribution matching distillation (DMD), which achieves high visual quality at the cost of sample diversity. Recently, $π$-Flow has emerged as a promising alternative that preserves diversity by training a velocity policy to imitate the teacher along",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
+    "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.13645v1",
-    "date": "2026-12-10"
-  },
-  {
-    "id": "48cbe5e4911f",
-    "tab": "linkedin_idea",
-    "headline": "Engineering Markov Blankets for Clinical Triage: Triadic Active Inference A",
-    "summary": "Interactive decision-support systems in safety-critical domains such as Emergency Department (ED) triage are usually evaluated through aggregate throughput metrics. In this paper, we formulate a general computational interaction model for auditing interactive scheduling artifacts as an asymmetric triadic Active Inference system. We couple a Designer",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.13629v1",
-    "date": "2026-12-10"
+    "source_url": "https://arxiv.org/abs/2612.15428v1",
+    "date": "2026-12-11"
   }
 ]
