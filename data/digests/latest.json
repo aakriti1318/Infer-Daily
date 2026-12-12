@@ -8,7 +8,7 @@
     "colab_runnable": false,
     "source_name": "NVIDIA Developer Blog",
     "source_url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   },
   {
     "id": "e7e6a6105f3f",
@@ -19,7 +19,7 @@
     "colab_runnable": false,
     "source_name": "Hacker News",
     "source_url": "https://github.com/Fohlen/llmutils",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   },
   {
     "id": "63cc90e12195",
@@ -30,18 +30,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-    "date": "2026-12-11"
-  },
-  {
-    "id": "c87649611876",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.34.0: v0.34.0",
-    "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   },
   {
     "id": "109261365670",
@@ -52,7 +41,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   },
   {
     "id": "83a753b4160c",
@@ -63,94 +52,105 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   },
   {
-    "id": "bdcda506f218",
+    "id": "c87649611876",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #69406: [Platform] Make accelerator UVA tensor views",
-    "summary": "## Overview The current `get_accelerator_view_from_cpu_tensor()` implementation directly dispatches to CUDA-like and XPU implementations based on platform checks. This makes it difficult for out-of-tree platforms, such as vLLM-Ascend, to provide their own implementations without modifying or patching the core utility. ## Claims - Introduce `Platform.get_accelerator_view_from_cpu_tensor()` as",
+    "headline": "[vllm-project/vllm] Release v0.34.0: v0.34.0",
+    "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
+    "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/69406",
-    "date": "2026-12-11"
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+    "date": "2026-12-12"
   },
   {
-    "id": "f6e97ea42cc4",
+    "id": "9668af85ed2e",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #72980: [Perf][Model] Ergo: specialized global decod",
-    "summary": "### Motivation In Ergo's specialized decode (one request verifying 9 tokens at TP8), #72751 moved the sliding-window layers to a specialized kernel. The global layers still run stock trtllm-gen attention. At long context that is the largest attention cost: on 1× B300, each global layer's",
+    "headline": "[vllm-project/vllm] Release v0.31.0: v0.31.0",
+    "summary": "# v0.31.0 ## Highlights This release features 717 commits from 307 contributors (96 new)! * **DeepSeek-V4.1-Flash performance**: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default (#56935); DeepGEMM sparse MQA logits for the indexer (#56254) and Mega-Gate fusing the",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
+    "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/72980",
-    "date": "2026-12-11"
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
+    "date": "2026-12-12"
   },
   {
-    "id": "0582b5f072fe",
+    "id": "0f4c3f763f92",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #69538: [Perf][Attention] Apply the causal sliding w",
+    "summary": "### Motivation for causal sliding-window layers, `kernel_unified_attention` zeroes out-of-window V with a `tl.where` on every loaded tile. at head size 256 on a100 that keeps a second V tile in shared memory (58.6 KB per windowed kernel, vs 42.2 KB without it) and lowers occupancy.",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/69538",
+    "date": "2026-12-12"
+  },
+  {
+    "id": "2b05e98188ff",
     "tab": "linkedin_idea",
-    "headline": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-",
-    "summary": "Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language model. In this work, we present an energy efficient, fast and scalable time-domain similarity search engine with three contributions. First,",
+    "headline": "Learning Acoustic Scene Decomposition",
+    "summary": "We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each source and the room impulse response (RIR) through which it reaches the listener. Existing methods tackle pieces of this problem in isolation, focusing",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.15449v1",
-    "date": "2026-12-11"
+    "source_url": "https://arxiv.org/abs/2612.17263v1",
+    "date": "2026-12-12"
   },
   {
-    "id": "2b04ac96d9a2",
+    "id": "3f693d103cbf",
     "tab": "linkedin_idea",
-    "headline": "Can Language Models Learn from Failures Alone at Test Time?",
-    "summary": "Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems. Prior work on problem-specific TTT often operates in hill-climbing settings, where candidate solutions can be evaluated with a fine-grained scalar reward.",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.15433v1",
-    "date": "2026-12-11"
-  },
-  {
-    "id": "eedb0040096f",
-    "tab": "linkedin_idea",
-    "headline": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
-    "summary": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean code that",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.15466v1",
-    "date": "2026-12-11"
-  },
-  {
-    "id": "a9304469ed89",
-    "tab": "linkedin_idea",
-    "headline": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Ge",
-    "summary": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.15470v1",
-    "date": "2026-12-11"
-  },
-  {
-    "id": "e36a6f5ac6bb",
-    "tab": "linkedin_idea",
-    "headline": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-",
-    "summary": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount of computation from the",
+    "headline": "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Traini",
+    "summary": "In GPU-rich language-model pretraining, large concurrent batches can improve hardware utilization, but synchronous training combines them into large batches per optimizer update, leaving fewer optimizer updates within a fixed token budget. We show that asynchronous training can improve model quality with smaller update batches at",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.15467v1",
-    "date": "2026-12-11"
+    "source_url": "https://arxiv.org/abs/2612.17260v1",
+    "date": "2026-12-12"
   },
   {
-    "id": "6a3d482c6ac9",
+    "id": "eab495245c9b",
     "tab": "linkedin_idea",
-    "headline": "$π^2$-Flow: Analyzing and Improving $π$-Flow",
-    "summary": "Few-step distillation of diffusion models is widely performed with distribution matching distillation (DMD), which achieves high visual quality at the cost of sample diversity. Recently, $π$-Flow has emerged as a promising alternative that preserves diversity by training a velocity policy to imitate the teacher along",
+    "headline": "Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia D",
+    "summary": "While deep learning algorithms have achieved impressive performance for automatic arrhythmia detection, they typically require significant computational resources, making them infeasible for continuous on-device monitoring. In this work we introduce a neuromorphic architecture, a hierarchically-gated recurrent spiking neural network (HG-RSNN), whose learnable gates allow information",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.15428v1",
-    "date": "2026-12-11"
+    "source_url": "https://arxiv.org/abs/2612.17247v1",
+    "date": "2026-12-12"
+  },
+  {
+    "id": "f25272d00252",
+    "tab": "linkedin_idea",
+    "headline": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Ad",
+    "summary": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherical prototype-based domain routing with parameter-efficient continual adaptation. First, our k-nearest-neighbor Domain Spherical Codebooks (kNN-DSC) identify domains by aggregating",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.17312v1",
+    "date": "2026-12-12"
+  },
+  {
+    "id": "e12c0582f7cf",
+    "tab": "linkedin_idea",
+    "headline": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side ",
+    "summary": "Choosing a model for each role in an LLM workflow requires comparing complete assignments on task quality and deployment cost. Evaluating every assignment becomes expensive as the number of roles and candidate models grows. AgentOpt is a framework-agnostic software package for evaluating and selecting LLM",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.17228v1",
+    "date": "2026-12-12"
+  },
+  {
+    "id": "54db6366c79f",
+    "tab": "linkedin_idea",
+    "headline": "Cauchy-Riemann Regularization for Extrapolation and Structured Representati",
+    "summary": "Out-of-support extrapolation and controllable representation learning are usually treated as separate problems. Both require models to capture the constraints underlying the training distribution rather than only fit its observed support. Existing methods use smoothness, sparsity, orthogonality, or distribution-specific penalties, but their connection to the geometry",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.17177v1",
+    "date": "2026-12-12"
   }
 ]
