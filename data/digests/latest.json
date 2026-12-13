@@ -8,18 +8,40 @@
     "colab_runnable": false,
     "source_name": "NVIDIA Developer Blog",
     "source_url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   {
-    "id": "e7e6a6105f3f",
+    "id": "9609fd230bb2",
     "tab": "learn",
-    "headline": "Show HN: Llmutils – Unix Coreutils for LLMs in Rust",
-    "summary": "I saw the same problem being solved about 100x in different languages in different ways but was lacking good and reliable primitives. If you want to store prompts as simple (text&#x2F;json) artefacts, as well as your schemas, documents etc, and compose them to calls to",
+    "headline": "Show HN: Terminal-native prediction-market game, written in Rust with ratat",
+    "summary": "Hey HN readers!I&#x27;m snipedbywifi (https:&#x2F;&#x2F;gitlab.com&#x2F;snipedbywifi), and the title may seem familiar to y&#x27;all HN lurkers [0] (Second Show HN now!) DISCLOSURE (AI): AI implementation, AI-drafted and human-edited lore.Anyways, Trawminal is a game where you play as a software engineer that was just laid off. Your",
     "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "Hacker News",
-    "source_url": "https://github.com/Fohlen/llmutils",
-    "date": "2026-12-12"
+    "source_url": "https://gitlab.com/snipedbywifi/trawminal",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "e06d7f81c3ac",
+    "tab": "learn",
+    "headline": "Show HN: Zerogravity: An inference stack your agents can program live in Ru",
+    "summary": "Hi everyone. Sharing an new kind of an inference stack I&#x27;ve been working on the past few months, now usable and ready to share.It&#x27;s built from scratch in Rust - that&#x27;s architectured with a first principles approach to each layer of the stack being live",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "Hacker News",
+    "source_url": "https://github.com/abird-ai/zerogravity",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "00e915528f49",
+    "tab": "learn",
+    "headline": "Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels",
+    "summary": "Hi HN, I&#x27;m a final-year undergrad. I wrote Turbo.cpp to understand CPU inference from the bottom up: a GGUF loader, a tokenizer, the Llama forward pass, and quantized Q4_K&#x2F;Q6_K dot-product kernels written by hand with AVX2 intrinsics. It uses no third-party libraries.I benchmarked it against",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "Hacker News",
+    "source_url": "https://github.com/rithvik-708/turbo.cpp",
+    "date": "2026-12-13"
   },
   {
     "id": "63cc90e12195",
@@ -30,7 +52,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   {
     "id": "109261365670",
@@ -41,29 +63,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-12-12"
-  },
-  {
-    "id": "83a753b4160c",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
-    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2026-12-12"
-  },
-  {
-    "id": "c87649611876",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.34.0: v0.34.0",
-    "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   {
     "id": "9668af85ed2e",
@@ -74,40 +74,40 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   {
-    "id": "0f4c3f763f92",
+    "id": "c87649611876",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #69538: [Perf][Attention] Apply the causal sliding w",
-    "summary": "### Motivation for causal sliding-window layers, `kernel_unified_attention` zeroes out-of-window V with a `tl.where` on every loaded tile. at head size 256 on a100 that keeps a second V tile in shared memory (58.6 KB per windowed kernel, vs 42.2 KB without it) and lowers occupancy.",
+    "headline": "[vllm-project/vllm] Release v0.34.0: v0.34.0",
+    "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/69538",
-    "date": "2026-12-12"
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+    "date": "2026-12-13"
   },
   {
-    "id": "2b05e98188ff",
-    "tab": "linkedin_idea",
-    "headline": "Learning Acoustic Scene Decomposition",
-    "summary": "We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each source and the room impulse response (RIR) through which it reaches the listener. Existing methods tackle pieces of this problem in isolation, focusing",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.17263v1",
-    "date": "2026-12-12"
+    "id": "83a753b4160c",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
+    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
+    "date": "2026-12-13"
   },
   {
-    "id": "3f693d103cbf",
-    "tab": "linkedin_idea",
-    "headline": "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Traini",
-    "summary": "In GPU-rich language-model pretraining, large concurrent batches can improve hardware utilization, but synchronous training combines them into large batches per optimizer update, leaving fewer optimizer updates within a fixed token budget. We show that asynchronous training can improve model quality with smaller update batches at",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.17260v1",
-    "date": "2026-12-12"
+    "id": "af0698d34948",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #73517: [Kernel] Remove gptq_gemm and ExllamaLinearK",
+    "summary": "### Motivation `gptq_gemm` is only used by `ExllamaLinearKernel`, which is now only selected for fp16 compressed-tensors W4A16/W8A16 checkpoints with group sizes Marlin doesn't support (16/256/512/1024), or with `--linear-backend exllama`. Humming covers all of these on CUDA with better accuracy and equal or better speed, so",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/73517",
+    "date": "2026-12-13"
   },
   {
     "id": "eab495245c9b",
@@ -118,18 +118,18 @@
     "colab_runnable": true,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.17247v1",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   {
-    "id": "f25272d00252",
+    "id": "2b05e98188ff",
     "tab": "linkedin_idea",
-    "headline": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Ad",
-    "summary": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherical prototype-based domain routing with parameter-efficient continual adaptation. First, our k-nearest-neighbor Domain Spherical Codebooks (kNN-DSC) identify domains by aggregating",
+    "headline": "Learning Acoustic Scene Decomposition",
+    "summary": "We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each source and the room impulse response (RIR) through which it reaches the listener. Existing methods tackle pieces of this problem in isolation, focusing",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
+    "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.17312v1",
-    "date": "2026-12-12"
+    "source_url": "https://arxiv.org/abs/2612.17263v1",
+    "date": "2026-12-13"
   },
   {
     "id": "e12c0582f7cf",
@@ -140,17 +140,39 @@
     "colab_runnable": false,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.17228v1",
-    "date": "2026-12-12"
+    "date": "2026-12-13"
   },
   {
-    "id": "54db6366c79f",
+    "id": "f25272d00252",
     "tab": "linkedin_idea",
-    "headline": "Cauchy-Riemann Regularization for Extrapolation and Structured Representati",
-    "summary": "Out-of-support extrapolation and controllable representation learning are usually treated as separate problems. Both require models to capture the constraints underlying the training distribution rather than only fit its observed support. Existing methods use smoothness, sparsity, orthogonality, or distribution-specific penalties, but their connection to the geometry",
+    "headline": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Ad",
+    "summary": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherical prototype-based domain routing with parameter-efficient continual adaptation. First, our k-nearest-neighbor Domain Spherical Codebooks (kNN-DSC) identify domains by aggregating",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.17177v1",
-    "date": "2026-12-12"
+    "source_url": "https://arxiv.org/abs/2612.17312v1",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "3f693d103cbf",
+    "tab": "linkedin_idea",
+    "headline": "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Traini",
+    "summary": "In GPU-rich language-model pretraining, large concurrent batches can improve hardware utilization, but synchronous training combines them into large batches per optimizer update, leaving fewer optimizer updates within a fixed token budget. We show that asynchronous training can improve model quality with smaller update batches at",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.17260v1",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "22d0762e3319",
+    "tab": "linkedin_idea",
+    "headline": "From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testben",
+    "summary": "Design verification is central to hardware development, where creating sufficient tests and closing design coverage remain key challenges. Existing post-training methods for LLM-based design verification pose testbench generation primarily as a stimulus-generation task optimizing for coverage, leaving functional checking largely unexplored. While stimulus generation can",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.17179v1",
+    "date": "2026-12-13"
   }
 ]
