@@ -1,0 +1,167 @@
+[
+  {
+    "id": "eb1ca91dabc0",
+    "tab": "learn",
+    "headline": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+    "summary": "When a new open model is released, inference teams need to get it into production quickly and efficiently. That means selecting a compatible checkpoint,...",
+    "why_it_matters": "Key development in NVIDIA Developer Blog impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "NVIDIA Developer Blog",
+    "source_url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "e06d7f81c3ac",
+    "tab": "learn",
+    "headline": "Show HN: Zerogravity: An inference stack your agents can program live in Ru",
+    "summary": "Hi everyone. Sharing an new kind of an inference stack I&#x27;ve been working on the past few months, now usable and ready to share.It&#x27;s built from scratch in Rust - that&#x27;s architectured with a first principles approach to each layer of the stack being live",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "Hacker News",
+    "source_url": "https://github.com/abird-ai/zerogravity",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "00e915528f49",
+    "tab": "learn",
+    "headline": "Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels",
+    "summary": "Hi HN, I&#x27;m a final-year undergrad. I wrote Turbo.cpp to understand CPU inference from the bottom up: a GGUF loader, a tokenizer, the Llama forward pass, and quantized Q4_K&#x2F;Q6_K dot-product kernels written by hand with AVX2 intrinsics. It uses no third-party libraries.I benchmarked it against",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "Hacker News",
+    "source_url": "https://github.com/rithvik-708/turbo.cpp",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "83a753b4160c",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
+    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "9668af85ed2e",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.31.0: v0.31.0",
+    "summary": "# v0.31.0 ## Highlights This release features 717 commits from 307 contributors (96 new)! * **DeepSeek-V4.1-Flash performance**: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default (#56935); DeepGEMM sparse MQA logits for the indexer (#56254) and Mega-Gate fusing the",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "109261365670",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.33.0rc3: v0.33.0",
+    "summary": "# v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursive Flint (40B MoE, 2.5B active) (#62938), Muse Spark Open (#61879), Step-5 Preview (#61727,",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "63cc90e12195",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.35.0: v0.35.0",
+    "summary": "# v0.35.0 ## Highlights This release features 1709 commits from 571 contributors (193 new)! * **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685, #66027, #68701);",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "c87649611876",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.34.0: v0.34.0",
+    "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "c27da1ca2fe6",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #68771: [HiSparse] Add hisparse_config.auto_total_ho",
+    "summary": "Related to #68725. ## What changes New option: `hisparse_config.auto_total_host_mem_gib` sets the total host memory for HiSparse and turns it on without writing HiSparse's connectors into `--kv-transfer-config`: ```bash vllm serve RedHatAI/GLM-5.3-NVFP4 -tp 4 --attention-config.hisparse_config.auto_total_host_mem_gib 64 ``` vLLM sets up the connectors itself: - `HiSparseConnector`. - With",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/68771",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "b9b8fce3ddbe",
+    "tab": "linkedin_idea",
+    "headline": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackw",
+    "summary": "Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes. Serving many of these...",
+    "why_it_matters": "Key development in NVIDIA Developer Blog impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "NVIDIA Developer Blog",
+    "source_url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "2204a58aaa5e",
+    "tab": "linkedin_idea",
+    "headline": "Prevent batch latency degradation on Red Hat OpenShift AI GPUs",
+    "summary": "In our previous article, we covered the batch gateway pipeline and it enables batches to survive pod failures. This article explains how batch work stays out of an interactive user's way by providing 3 layers of control: Dispatch gates, router flow control, and per-request priority.",
+    "why_it_matters": "Key development in Red Hat AI Blog impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "Red Hat AI Blog",
+    "source_url": "https://developers.redhat.com/articles/2026/12/10/prevent-batch-latency-degradation-red-hat-openshift-ai-gpus",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "a40061c3b73e",
+    "tab": "linkedin_idea",
+    "headline": "Batch gateway in Red Hat OpenShift AI 3.6",
+    "summary": "Platform engineers know the dilemma well: Watch multimillion-dollar GPU nodes sit idle all night, or launch a large labeling run during business hours, and brace for the inevitable user complaints when interactive latency spikes. The batch gateway in Red&nbsp;Hat&nbsp;OpenShift AI 3.6 resolves that friction by",
+    "why_it_matters": "Key development in Red Hat AI Blog impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "Red Hat AI Blog",
+    "source_url": "https://developers.redhat.com/articles/2026/12/08/batch-gateway-red-hat-openshift-ai-3-6",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "0bcb55082c56",
+    "tab": "linkedin_idea",
+    "headline": "OMLX, Apple-optimized LLM inference",
+    "summary": "OMLX, Apple-optimized LLM inference",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "Hacker News",
+    "source_url": "https://github.com/jundot/omlx",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "5f3472edbf07",
+    "tab": "linkedin_idea",
+    "headline": "Inference Infrastructure",
+    "summary": "Inference Infrastructure",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "Hacker News",
+    "source_url": "https://iop.systems/blog/llm-inference/",
+    "date": "2026-12-14"
+  },
+  {
+    "id": "e6ab9f2d1d09",
+    "tab": "linkedin_idea",
+    "headline": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
+    "summary": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "Hacker News",
+    "source_url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
+    "date": "2026-12-14"
+  }
+]
