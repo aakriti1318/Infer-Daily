@@ -1,14 +1,14 @@
 [
   {
-    "id": "d720e7e52d07",
+    "id": "1eee6ef7cb9d",
     "tab": "learn",
-    "headline": "Show HN: Rsim – Rust CLI for simulating changes to agents quickly (MIT)",
-    "summary": "rsim is built to help you test changes to AI agents by isolating the effect of a particular change in the context window of your LLM calls and then verifying + regression testing it against replayed traces from production. It can also sit between your",
+    "headline": "Show HN: SphereLUT – Zero-multiply LLM runtime, 3x faster JSON than llama.c",
+    "summary": "Show HN: SphereLUT – Zero-multiply LLM runtime, 3x faster JSON than llama.cpp",
     "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "Hacker News",
-    "source_url": "https://github.com/runtypelabs/rsim",
-    "date": "2026-12-15"
+    "source_url": "https://github.com/inSeas0n/SphereLUT",
+    "date": "2026-12-16"
   },
   {
     "id": "83a753b4160c",
@@ -19,29 +19,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2026-12-15"
-  },
-  {
-    "id": "9668af85ed2e",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.31.0: v0.31.0",
-    "summary": "# v0.31.0 ## Highlights This release features 717 commits from 307 contributors (96 new)! * **DeepSeek-V4.1-Flash performance**: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default (#56935); DeepGEMM sparse MQA logits for the indexer (#56254) and Mega-Gate fusing the",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
-    "date": "2026-12-15"
-  },
-  {
-    "id": "63cc90e12195",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.35.0: v0.35.0",
-    "summary": "# v0.35.0 ## Highlights This release features 1709 commits from 571 contributors (193 new)! * **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685, #66027, #68701);",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
   },
   {
     "id": "109261365670",
@@ -52,7 +30,18 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
+  },
+  {
+    "id": "63cc90e12195",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.35.0: v0.35.0",
+    "summary": "# v0.35.0 ## Highlights This release features 1709 commits from 571 contributors (193 new)! * **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685, #66027, #68701);",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "date": "2026-12-16"
   },
   {
     "id": "c87649611876",
@@ -63,83 +52,94 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-12-15"
+    "date": "2026-12-16"
   },
   {
-    "id": "0c9c6d8e19d4",
+    "id": "58f2d42c88bc",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #73950: [Quantization] Support compressed-tensors MX",
-    "summary": "### Motivation Add compressed-tensors MXFP6 (`mxfp6-pack-quantized`) support for MoE experts. Main fails at startup with `Unsupported FusedMoe scheme: num_bits=6 type='float' ...`. Small and well-scoped: - Dense CT MXFP6 is already supported (#61666). - Humming already has MoE kernels for MXFP6 E2M3 weights with BF16 or",
+    "headline": "[vllm-project/vllm] PR #74707: [HiSparse][Qwen4Exp] Support HiSparse with t",
+    "summary": "## Purpose HiSparse rejects Qwen4Exp QSA layers that use an NVFP4 main KV cache: `QSA NVFP4 does not support HiSparse`. That is the default KV cache in the Qwen4-35B-A3B recipe on Hopper and Blackwell. With this change, HiSparse NVFP4 layers run attention through the Triton",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/73950",
-    "date": "2026-12-15"
+    "source_url": "https://github.com/vllm-project/vllm/pull/74707",
+    "date": "2026-12-16"
   },
   {
-    "id": "dcd025e9a812",
-    "tab": "linkedin_idea",
-    "headline": "PINE: Learning Humanoid State Estimation from Collocation Points under Phys",
-    "summary": "Estimating a humanoid robot's orientation, velocity, and position from proprioceptive measurements remains challenging due to accumulated inertial errors and changing contact conditions. Existing learning-based estimators generally require recorded motion data for training, even without ground-truth state supervision. To eliminate this dependency, we propose PINE (Physics-Informed",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "id": "98307b1d19f9",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #73813: [Bugfix][Parser] Record quotes as the argume",
+    "summary": "## Overview Follow-up to #73751, fixing the case @shangrilar reported there. `JsonMemberScan.feed` skips `last_char` for quotes, so a delta that ends on a value's opening quote gets no open-value extender. While the following deltas end in whitespace or a colon, each one re-scans the value.",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.18951v1",
-    "date": "2026-12-15"
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/73813",
+    "date": "2026-12-16"
   },
   {
-    "id": "83bd7f67ec4b",
+    "id": "2eba238ec796",
     "tab": "linkedin_idea",
-    "headline": "Forgetting in Continual Kernel Ridge Regression with a Fixed Coreset",
-    "summary": "In continual learning, a model is trained on a sequence of tasks with the goal of adapting to new tasks while retaining performance on previous ones. When performance on a previous task deteriorates after training on subsequent tasks, this is called catastrophic forgetting --- one",
+    "headline": "Neural Learnability and Verifier Information Efficiency of Substructural Lo",
+    "summary": "Whether transformer language models genuinely acquire substructural invariants -- unrestricted structural use, affine use-at-most-once ownership, and linear use-exactly-once quantum resource conservation -- is typically confounded by uneven pretraining exposure and non-isomorphic benchmarks. We compile canonical stabilizer directed acyclic graphs (ResourceFlowDAG) one-to-one into Structural Python, Affine",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.18964v1",
-    "date": "2026-12-15"
+    "source_url": "https://arxiv.org/abs/2612.22881v1",
+    "date": "2026-12-16"
   },
   {
-    "id": "a792f155d28b",
+    "id": "ad61ac17851a",
     "tab": "linkedin_idea",
-    "headline": "The Scar of RL: Membership Inference Attack for Reasoning Models",
-    "summary": "Reinforcement learning (RL) is a critical post-training stage of frontier reasoning models. However, the prompts used during RL training are rarely disclosed, making it difficult to determine whether benchmark questions used to evaluate post-trained models were included during RL training, which would bias downstream evaluations.",
+    "headline": "FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Opt",
+    "summary": "Molecular editing aims to achieve desired property changes while maintaining a task-appropriate relationship to the source molecule. In medicinal chemistry, this spans conservative analog design and broader scaffold exploration during hit-to-lead and lead optimization, where the appropriate degree of structural freedom can change as knowledge",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.18954v1",
-    "date": "2026-12-15"
+    "source_url": "https://arxiv.org/abs/2612.22775v1",
+    "date": "2026-12-16"
   },
   {
-    "id": "c3b60467c218",
+    "id": "ddc92452eeeb",
     "tab": "linkedin_idea",
-    "headline": "TAME: Training-Free Approximate Multiplier Error Compensation for Transform",
-    "summary": "Approximate multipliers (AxMs) offer a promising way to reduce power consumption and latency in AI accelerators. When AxMs are used in transformer models such as large language models (LLMs) and vision transformers (ViTs), AxM errors accumulate across layers and degrade model accuracy. Existing methods recover",
+    "headline": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
+    "summary": "Long-context LLM inference rapidly exhausts GPU memory capacity as the KV cache grows with sequence length. While KV cache offloading can expand GPU memory capacity using host memory (i.e., hierarchical KV caching), the host-GPU interconnect bandwidth is the bottleneck. To overcome this, existing offloading systems",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.18973v1",
-    "date": "2026-12-15"
+    "source_url": "https://arxiv.org/abs/2612.22688v1",
+    "date": "2026-12-16"
   },
   {
-    "id": "a2049286c38e",
+    "id": "c0db02e78be5",
     "tab": "linkedin_idea",
-    "headline": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-    "summary": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and",
+    "headline": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimat",
+    "summary": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input rejection. Neither method requires an input evolution model or an",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.19018v1",
-    "date": "2026-12-15"
+    "source_url": "https://arxiv.org/abs/2612.22960v1",
+    "date": "2026-12-16"
   },
   {
-    "id": "91544c980952",
+    "id": "087f147ff194",
     "tab": "linkedin_idea",
-    "headline": "cNODE: A Continuous-Time Neural ODE Transformer for Early Sepsis Prediction",
-    "summary": "Early prediction of sepsis from electronic health records is challenging because clinical time series are sparse, irregularly sampled, and heavily affected by missingness. We propose a continuous-time Transformer framework that explicitly models patient trajectories along clinical time. The model integrates missingness-aware token representations with neural",
+    "headline": "SOLID: Slot-Oriented Learning with Instance Denoising for Vehicle Routing P",
+    "summary": "Vehicle Routing Problems (VRPs) arise across many real-world constraint combinations. Recent neural combinatorial optimization approaches perform well on individual variants but often fail to generalize across unseen constraint combinations. We hypothesize that existing neural decoders entangle local feasibility signals (current vehicle state) with global structural",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.18908v1",
-    "date": "2026-12-15"
+    "source_url": "https://arxiv.org/abs/2612.22716v1",
+    "date": "2026-12-16"
+  },
+  {
+    "id": "1ac471d2c5a2",
+    "tab": "linkedin_idea",
+    "headline": "PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-D",
+    "summary": "Device-free human activity recognition (HAR) via Wi-Fi Channel State Information (CSI) is fundamentally restricted by domain shift. Traditional Unsupervised Domain Adaptation (UDA) and state-of-the-art statistical models suffer from a fatal Semantic Feature Stripping flaw: in the aggressive attempt to scrub dominant spatial multipath noise, the",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.22668v1",
+    "date": "2026-12-16"
   }
 ]
