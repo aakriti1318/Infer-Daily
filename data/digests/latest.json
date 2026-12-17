@@ -1,36 +1,14 @@
 [
   {
-    "id": "1eee6ef7cb9d",
+    "id": "9f743501a8d9",
     "tab": "learn",
-    "headline": "Show HN: SphereLUT – Zero-multiply LLM runtime, 3x faster JSON than llama.c",
-    "summary": "Show HN: SphereLUT – Zero-multiply LLM runtime, 3x faster JSON than llama.cpp",
+    "headline": "Show HN: Rust CLI- Hashgentic for coding, motion graphics, pics and files",
+    "summary": "Its HashGentic Agent that runs in your terminal and makes anything from fixing wifi and everyday tasks to coding and motion graphics on your own device with full compatibility to Ollama, other local LLMs connectors and Cloud models too.",
     "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
+    "colab_runnable": true,
     "source_name": "Hacker News",
-    "source_url": "https://github.com/inSeas0n/SphereLUT",
-    "date": "2026-12-16"
-  },
-  {
-    "id": "83a753b4160c",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
-    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2026-12-16"
-  },
-  {
-    "id": "109261365670",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.33.0rc3: v0.33.0",
-    "summary": "# v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursive Flint (40B MoE, 2.5B active) (#62938), Muse Spark Open (#61879), Step-5 Preview (#61727,",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-12-16"
+    "source_url": "https://github.com/Hash-7777/HashGentic-CLI",
+    "date": "2026-12-17"
   },
   {
     "id": "63cc90e12195",
@@ -41,7 +19,51 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-    "date": "2026-12-16"
+    "date": "2026-12-17"
+  },
+  {
+    "id": "109261365670",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.33.0rc3: v0.33.0",
+    "summary": "# v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursive Flint (40B MoE, 2.5B active) (#62938), Muse Spark Open (#61879), Step-5 Preview (#61727,",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "83a753b4160c",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
+    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "b47a8a349d99",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #74575: [XPU] Integrate optional DeepKLOX op binding",
+    "summary": "### Motivation [DeepKLOX](https://github.com/intel/DeepKLOX) is now open-sourced and provides Intel XPU kernels for mHC, sparse MLA, KPool, MXFP4/FP8 indexer MQA logits, and fused norm/RoPE/quantization operations used by DeepSeek-V4 and DeepSeek-V4.1 on Intel GPU D-Series (formerly Crescent Island). This PR integrates optional `deepklox` op bindings into vLLM's",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/74575",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "9668af85ed2e",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.31.0: v0.31.0",
+    "summary": "# v0.31.0 ## Highlights This release features 717 commits from 307 contributors (96 new)! * **DeepSeek-V4.1-Flash performance**: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default (#56935); DeepGEMM sparse MQA logits for the indexer (#56254) and Mega-Gate fusing the",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
+    "date": "2026-12-17"
   },
   {
     "id": "c87649611876",
@@ -52,94 +74,72 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-12-16"
+    "date": "2026-12-17"
   },
   {
-    "id": "58f2d42c88bc",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #74707: [HiSparse][Qwen4Exp] Support HiSparse with t",
-    "summary": "## Purpose HiSparse rejects Qwen4Exp QSA layers that use an NVFP4 main KV cache: `QSA NVFP4 does not support HiSparse`. That is the default KV cache in the Qwen4-35B-A3B recipe on Hopper and Blackwell. With this change, HiSparse NVFP4 layers run attention through the Triton",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/74707",
-    "date": "2026-12-16"
-  },
-  {
-    "id": "98307b1d19f9",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #73813: [Bugfix][Parser] Record quotes as the argume",
-    "summary": "## Overview Follow-up to #73751, fixing the case @shangrilar reported there. `JsonMemberScan.feed` skips `last_char` for quotes, so a delta that ends on a value's opening quote gets no open-value extender. While the following deltas end in whitespace or a colon, each one re-scans the value.",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/73813",
-    "date": "2026-12-16"
-  },
-  {
-    "id": "2eba238ec796",
+    "id": "a9879f327b01",
     "tab": "linkedin_idea",
-    "headline": "Neural Learnability and Verifier Information Efficiency of Substructural Lo",
-    "summary": "Whether transformer language models genuinely acquire substructural invariants -- unrestricted structural use, affine use-at-most-once ownership, and linear use-exactly-once quantum resource conservation -- is typically confounded by uneven pretraining exposure and non-isomorphic benchmarks. We compile canonical stabilizer directed acyclic graphs (ResourceFlowDAG) one-to-one into Structural Python, Affine",
+    "headline": "Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning",
+    "summary": "Alignment training lets vision-language models (VLMs) refuse requests about harmful visual concepts, such as weapons or gore. However, these models can still recognize the concepts, so jailbreak prompts can make them resurface in the model's responses. In this paper, we show that some visual concepts",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.25035v1",
+    "date": "2026-12-17"
+  },
+  {
+    "id": "263f2f9dcc95",
+    "tab": "linkedin_idea",
+    "headline": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Re",
+    "summary": "Understanding which features of biological neural circuits are needed for stable memory storage and pattern completion can guide the design of adaptive and energy-efficient artificial neural networks. The hippocampal CA3 region is believed to support associative memory through recurrent excitation, inhibitory regulation, and synaptic plasticity.",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.22881v1",
-    "date": "2026-12-16"
+    "source_url": "https://arxiv.org/abs/2612.25084v1",
+    "date": "2026-12-17"
   },
   {
-    "id": "ad61ac17851a",
+    "id": "9276c3776cae",
     "tab": "linkedin_idea",
-    "headline": "FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Opt",
-    "summary": "Molecular editing aims to achieve desired property changes while maintaining a task-appropriate relationship to the source molecule. In medicinal chemistry, this spans conservative analog design and broader scaffold exploration during hit-to-lead and lead optimization, where the appropriate degree of structural freedom can change as knowledge",
+    "headline": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+    "summary": "Choosing hardware for serving a large language model (LLM) requires latency estimates for GPUs and models that have not been measured. In this work, we investigate how the error of such estimates changes when the GPU, the model, or the deployment's configuration differs from the",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.22775v1",
-    "date": "2026-12-16"
+    "source_url": "https://arxiv.org/abs/2612.25078v1",
+    "date": "2026-12-17"
   },
   {
-    "id": "ddc92452eeeb",
+    "id": "758857dd8340",
     "tab": "linkedin_idea",
-    "headline": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
-    "summary": "Long-context LLM inference rapidly exhausts GPU memory capacity as the KV cache grows with sequence length. While KV cache offloading can expand GPU memory capacity using host memory (i.e., hierarchical KV caching), the host-GPU interconnect bandwidth is the bottleneck. To overcome this, existing offloading systems",
+    "headline": "NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks",
+    "summary": "Graphs naturally represent a variety of real-world connected data. Many graph problems map to predictive tasks on nodes and edges. Classical algorithmic methods and supervised machine learning models such as graph neural networks have been used to solve such problems. However, they often underperform, are",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.22688v1",
-    "date": "2026-12-16"
+    "source_url": "https://arxiv.org/abs/2612.25112v1",
+    "date": "2026-12-17"
   },
   {
-    "id": "c0db02e78be5",
+    "id": "f754ebd89014",
     "tab": "linkedin_idea",
-    "headline": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimat",
-    "summary": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input rejection. Neither method requires an input evolution model or an",
+    "headline": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
+    "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We propose BanDiT",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.22960v1",
-    "date": "2026-12-16"
+    "source_url": "https://arxiv.org/abs/2612.25139v1",
+    "date": "2026-12-17"
   },
   {
-    "id": "087f147ff194",
+    "id": "cfa5d203e7a7",
     "tab": "linkedin_idea",
-    "headline": "SOLID: Slot-Oriented Learning with Instance Denoising for Vehicle Routing P",
-    "summary": "Vehicle Routing Problems (VRPs) arise across many real-world constraint combinations. Recent neural combinatorial optimization approaches perform well on individual variants but often fail to generalize across unseen constraint combinations. We hypothesize that existing neural decoders entangle local feasibility signals (current vehicle state) with global structural",
+    "headline": "Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram ",
+    "summary": "Delta N-gram (arXiv:2610.31125) showed that a language model can write new facts into a sparse N-gram table with forward passes alone while keeping backbone weights frozen; the challenge is reading a fact back without repeating its write-time phrasing. We close the loop by using autoregressive",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
+    "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.22716v1",
-    "date": "2026-12-16"
-  },
-  {
-    "id": "1ac471d2c5a2",
-    "tab": "linkedin_idea",
-    "headline": "PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-D",
-    "summary": "Device-free human activity recognition (HAR) via Wi-Fi Channel State Information (CSI) is fundamentally restricted by domain shift. Traditional Unsupervised Domain Adaptation (UDA) and state-of-the-art statistical models suffer from a fatal Semantic Feature Stripping flaw: in the aggressive attempt to scrub dominant spatial multipath noise, the",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.22668v1",
-    "date": "2026-12-16"
+    "source_url": "https://arxiv.org/abs/2612.24932v1",
+    "date": "2026-12-17"
   }
 ]
