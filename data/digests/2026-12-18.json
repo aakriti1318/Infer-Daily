@@ -1,0 +1,178 @@
+[
+  {
+    "id": "6e51da9aab79",
+    "tab": "learn",
+    "headline": "Show HN: Peak, autoresearch for your pull requests",
+    "summary": "Hello HN !In the past year or so I&#x27;ve been educating myself and building around &quot;sovereign AI&quot;. What does it even mean? To me, you (person or company) shouldn&#x27;t have to choose between giving up your data and using advanced models.Here&#x27;s my story so far:",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "Hacker News",
+    "source_url": "https://peak.unfoldml.com/",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "6ff01b97ddbe",
+    "tab": "learn",
+    "headline": "Show HN: German 4B Modell Beats Fable/Astra on Perplexity Browsersafe Bench",
+    "summary": "Hey There !Martin gehrken here :) Im a litle LLM developer from a litle company in germany.recently we archived rank one on text and picture prompt injection sefety on perplexitys benchmark&quot;I&#x27;ve just reviewed and approved it, and the updated results should be publicly available shortly.",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "Hacker News",
+    "source_url": "https://browsesafe.perplexity.ai/leaderboard/",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "905328ac1bde",
+    "tab": "learn",
+    "headline": "Show HN: ParfumTracker – Track fragrance prices across the US and pay less",
+    "summary": "hi HN,I built ParfumTracker, a fragrance price tracker website. Since I&#x27;ve lurked here for a long time, I want to preface by saying I don&#x27;t think it&#x27;s as impressive as other stuff I&#x27;ve seen here, like a new OS or database engine. But I am",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "Hacker News",
+    "source_url": "https://parfumtracker.app/en",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "9cf035c07318",
+    "tab": "learn",
+    "headline": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
+    "summary": "Hey HN, we&#x27;re Daniel and Mark. We build distributed systems that deliver market data to funds and trading desks.We built OpenSpans (https:&#x2F;&#x2F;github.com&#x2F;openspans&#x2F;openspans), an open-source router for agent traces. It&#x27;ll send spans with PII redaction, per-destination sampling&#x2F;filtering, and payload&#x2F;schema mapping to 40+ backends (Langfuse, Braintrust, Datadog,",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "Hacker News",
+    "source_url": "https://github.com/openspans/openspans",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "63cc90e12195",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.35.0: v0.35.0",
+    "summary": "# v0.35.0 ## Highlights This release features 1709 commits from 571 contributors (193 new)! * **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685, #66027, #68701);",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "c87649611876",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.34.0: v0.34.0",
+    "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "83a753b4160c",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
+    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "9668af85ed2e",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.31.0: v0.31.0",
+    "summary": "# v0.31.0 ## Highlights This release features 717 commits from 307 contributors (96 new)! * **DeepSeek-V4.1-Flash performance**: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default (#56935); DeepGEMM sparse MQA logits for the indexer (#56254) and Mega-Gate fusing the",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "109261365670",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.33.0rc3: v0.33.0",
+    "summary": "# v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursive Flint (40B MoE, 2.5B active) (#62938), Muse Spark Open (#61879), Step-5 Preview (#61727,",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "84e2e7a66c63",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #75330: [Spec Decode] Log the mean draft length and ",
+    "summary": "### Motivation `draft_early_exit` (#63030) lets autoregressive drafters stop before `num_speculative_tokens`. The counters already report the shortened drafts, but the periodic `SpecDecoding metrics` log line does not print the draft length, and the option is not documented. Operators who enable it cannot easily see whether it",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/75330",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "b0b89f469fa2",
+    "tab": "linkedin_idea",
+    "headline": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimi",
+    "summary": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to stabilize dynamic SGS",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.27198v1",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "5ce060a77da4",
+    "tab": "linkedin_idea",
+    "headline": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+    "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem through",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.27189v1",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "68ef641f16da",
+    "tab": "linkedin_idea",
+    "headline": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Gen",
+    "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.27215v1",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "7c9f11b780a8",
+    "tab": "linkedin_idea",
+    "headline": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Developm",
+    "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.27214v1",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "00d335a75eb9",
+    "tab": "linkedin_idea",
+    "headline": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Lab",
+    "summary": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this process",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.27149v1",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "51d55647cc3d",
+    "tab": "linkedin_idea",
+    "headline": "Sampling Rate Scaling in Automatic Modulation Classification",
+    "summary": "Receiver oversampling increases the number of \\ac{IQ} samples within a fixed observation interval. We compare a Transformer and a bidirectional Mamba for \\ac{AMC} using paired \\ac{OTA} recordings collected over four days. At sampling rates from 0.5 to 20~MS/s, Mamba achieves 56.9--58.4\\% test accuracy, while Transformer",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.27042v1",
+    "date": "2026-12-18"
+  }
+]
