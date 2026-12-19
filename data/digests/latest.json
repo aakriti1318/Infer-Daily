@@ -1,5 +1,27 @@
 [
   {
+    "id": "f0b84d89943b",
+    "tab": "learn",
+    "headline": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speec",
+    "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29415v1",
+    "date": "2026-12-19"
+  },
+  {
+    "id": "3c1f51cc708c",
+    "tab": "learn",
+    "headline": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua",
+    "summary": "Current state: dual-backend transpiler targeting Python and Lua (zero-overhead interop). The idea was to quickly iterate on language semantics and see what felt right; once the spec was finalized I’d begin work on the native compiler.I originally came up with the idea for Sapphire ~10",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "Hacker News",
+    "source_url": "https://sapphire-lang.org/playground/",
+    "date": "2026-12-19"
+  },
+  {
     "id": "6e51da9aab79",
     "tab": "learn",
     "headline": "Show HN: Peak, autoresearch for your pull requests",
@@ -8,29 +30,7 @@
     "colab_runnable": false,
     "source_name": "Hacker News",
     "source_url": "https://peak.unfoldml.com/",
-    "date": "2026-12-18"
-  },
-  {
-    "id": "6ff01b97ddbe",
-    "tab": "learn",
-    "headline": "Show HN: German 4B Modell Beats Fable/Astra on Perplexity Browsersafe Bench",
-    "summary": "Hey There !Martin gehrken here :) Im a litle LLM developer from a litle company in germany.recently we archived rank one on text and picture prompt injection sefety on perplexitys benchmark&quot;I&#x27;ve just reviewed and approved it, and the updated results should be publicly available shortly.",
-    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "Hacker News",
-    "source_url": "https://browsesafe.perplexity.ai/leaderboard/",
-    "date": "2026-12-18"
-  },
-  {
-    "id": "905328ac1bde",
-    "tab": "learn",
-    "headline": "Show HN: ParfumTracker – Track fragrance prices across the US and pay less",
-    "summary": "hi HN,I built ParfumTracker, a fragrance price tracker website. Since I&#x27;ve lurked here for a long time, I want to preface by saying I don&#x27;t think it&#x27;s as impressive as other stuff I&#x27;ve seen here, like a new OS or database engine. But I am",
-    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "Hacker News",
-    "source_url": "https://parfumtracker.app/en",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   {
     "id": "9cf035c07318",
@@ -41,7 +41,7 @@
     "colab_runnable": false,
     "source_name": "Hacker News",
     "source_url": "https://github.com/openspans/openspans",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   {
     "id": "63cc90e12195",
@@ -52,7 +52,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   {
     "id": "c87649611876",
@@ -63,29 +63,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-12-18"
-  },
-  {
-    "id": "83a753b4160c",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
-    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2026-12-18"
-  },
-  {
-    "id": "9668af85ed2e",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.31.0: v0.31.0",
-    "summary": "# v0.31.0 ## Highlights This release features 717 commits from 307 contributors (96 new)! * **DeepSeek-V4.1-Flash performance**: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default (#56935); DeepGEMM sparse MQA logits for the indexer (#56254) and Mega-Gate fusing the",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   {
     "id": "109261365670",
@@ -96,83 +74,105 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-12-18"
+    "date": "2026-12-19"
   },
   {
-    "id": "84e2e7a66c63",
+    "id": "83a753b4160c",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #75330: [Spec Decode] Log the mean draft length and ",
-    "summary": "### Motivation `draft_early_exit` (#63030) lets autoregressive drafters stop before `num_speculative_tokens`. The counters already report the shortened drafts, but the periodic `SpecDecoding metrics` log line does not print the draft length, and the option is not documented. Operators who enable it cannot easily see whether it",
+    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
+    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/75330",
-    "date": "2026-12-18"
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
+    "date": "2026-12-19"
   },
   {
-    "id": "b0b89f469fa2",
-    "tab": "linkedin_idea",
-    "headline": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimi",
-    "summary": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to stabilize dynamic SGS",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.27198v1",
-    "date": "2026-12-18"
+    "id": "9668af85ed2e",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.31.0: v0.31.0",
+    "summary": "# v0.31.0 ## Highlights This release features 717 commits from 307 contributors (96 new)! * **DeepSeek-V4.1-Flash performance**: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default (#56935); DeepGEMM sparse MQA logits for the indexer (#56254) and Mega-Gate fusing the",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
+    "date": "2026-12-19"
   },
   {
-    "id": "5ce060a77da4",
+    "id": "5cb6da3856f2",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #73048: [ROCm][Perf][Qwen4Exp] QSA sparse attention:",
+    "summary": "## Purpose `qsa_sparse_paged_attention` in `vllm/models/qwen4_exp/amd/ops/qsa.py` runs one program for each query row, KV head and split. Each program loops over every tile of its row of `logical_indices`, which is `TOPK` wide (`token_topk + compress_ratio - 1`, 2051 for Qwen4-35B-A3B). A row at position `p <",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/73048",
+    "date": "2026-12-19"
+  },
+  {
+    "id": "227f76d5e3d3",
     "tab": "linkedin_idea",
-    "headline": "Conformal Prediction Under Calibration Data Leakage in Language Models",
-    "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem through",
+    "headline": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Compl",
+    "summary": "Front-door adjustment identifies causal effects from observational data even when the treatment and the outcome share unobserved confounders. Pearl's front-door criterion gives sufficient, but not necessary, graphical conditions for the validity of the front-door formula. Recently, Wu and Robeva proposed a generalized front-door criterion that",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.27189v1",
-    "date": "2026-12-18"
+    "source_url": "https://arxiv.org/abs/2612.29405v1",
+    "date": "2026-12-19"
   },
   {
-    "id": "68ef641f16da",
+    "id": "7cf516c9232d",
     "tab": "linkedin_idea",
-    "headline": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Gen",
-    "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to",
+    "headline": "Joint Discrete Diffusion",
+    "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.27215v1",
-    "date": "2026-12-18"
+    "source_url": "https://arxiv.org/abs/2612.29437v1",
+    "date": "2026-12-19"
   },
   {
-    "id": "7c9f11b780a8",
+    "id": "9a6dc887d1aa",
     "tab": "linkedin_idea",
-    "headline": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Developm",
-    "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices",
+    "headline": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulne",
+    "summary": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and the intervention changes what",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29399v1",
+    "date": "2026-12-19"
+  },
+  {
+    "id": "e41011e36c82",
+    "tab": "linkedin_idea",
+    "headline": "Executable annotations of SAE features",
+    "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.27214v1",
-    "date": "2026-12-18"
+    "source_url": "https://arxiv.org/abs/2612.29416v1",
+    "date": "2026-12-19"
   },
   {
-    "id": "00d335a75eb9",
+    "id": "a08975dd2f59",
     "tab": "linkedin_idea",
-    "headline": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Lab",
-    "summary": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this process",
+    "headline": "CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Ima",
+    "summary": "Understanding clouds and their radiative effects requires knowing their three-dimensional structure, which remains largely unobserved. Passive satellite imagers provide abundant top-view images, while radar and LiDAR sensors reveal cloud properties only along a 1-pixel wide 2D vertical curtain. Reconstructing dense 3D cloud fields from a",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.27149v1",
-    "date": "2026-12-18"
+    "source_url": "https://arxiv.org/abs/2612.29328v1",
+    "date": "2026-12-19"
   },
   {
-    "id": "51d55647cc3d",
+    "id": "2e5a1f26970d",
     "tab": "linkedin_idea",
-    "headline": "Sampling Rate Scaling in Automatic Modulation Classification",
-    "summary": "Receiver oversampling increases the number of \\ac{IQ} samples within a fixed observation interval. We compare a Transformer and a bidirectional Mamba for \\ac{AMC} using paired \\ac{OTA} recordings collected over four days. At sampling rates from 0.5 to 20~MS/s, Mamba achieves 56.9--58.4\\% test accuracy, while Transformer",
+    "headline": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Exe",
+    "summary": "Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as GRPO generate and optimize multiple trajectories sharing the same visual prompts, incurring substantial computational",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.27042v1",
-    "date": "2026-12-18"
+    "source_url": "https://arxiv.org/abs/2612.29397v1",
+    "date": "2026-12-19"
   }
 ]
