@@ -1,0 +1,178 @@
+[
+  {
+    "id": "f0b84d89943b",
+    "tab": "learn",
+    "headline": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speec",
+    "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29415v1",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "9609fd230bb2",
+    "tab": "learn",
+    "headline": "Show HN: A terminal-native lore game (2026 AI), written in Rust+ratatui",
+    "summary": "Hey HN readers!I&#x27;m snipedbywifi (https:&#x2F;&#x2F;gitlab.com&#x2F;snipedbywifi), and the title may seem familiar to y&#x27;all HN lurkers [0] DISCLOSURE (AI): AI implementation, AI-drafted and human-edited lore.Anyways, Trawminal is a game where you play as a software engineer that was just laid off. Your &quot;job&quot; is to earn",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "Hacker News",
+    "source_url": "https://gitlab.com/snipedbywifi/trawminal",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "e4626ec81fc6",
+    "tab": "learn",
+    "headline": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no C",
+    "summary": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia&#x27;s Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw.So you can, let&#x27;s say,",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "Hacker News",
+    "source_url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "3c1f51cc708c",
+    "tab": "learn",
+    "headline": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua",
+    "summary": "Current state: dual-backend transpiler targeting Python and Lua (zero-overhead interop). The idea was to quickly iterate on language semantics and see what felt right; once the spec was finalized I’d begin work on the native compiler.I originally came up with the idea for Sapphire ~10",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "Hacker News",
+    "source_url": "https://sapphire-lang.org/playground/",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "63cc90e12195",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.35.0: v0.35.0",
+    "summary": "# v0.35.0 ## Highlights This release features 1709 commits from 571 contributors (193 new)! * **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685, #66027, #68701);",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "c87649611876",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.34.0: v0.34.0",
+    "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "109261365670",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.33.0rc3: v0.33.0",
+    "summary": "# v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursive Flint (40B MoE, 2.5B active) (#62938), Muse Spark Open (#61879), Step-5 Preview (#61727,",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "9668af85ed2e",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.31.0: v0.31.0",
+    "summary": "# v0.31.0 ## Highlights This release features 717 commits from 307 contributors (96 new)! * **DeepSeek-V4.1-Flash performance**: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default (#56935); DeepGEMM sparse MQA logits for the indexer (#56254) and Mega-Gate fusing the",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "83a753b4160c",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
+    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "13067c96edb8",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #75897: [Recipe] Add meta-models/Muse-Glimmer-1.5-30",
+    "summary": "### Motivation Meta [released](https://research.meta.ai/blog/muse-glimmer-1-5) Muse Glimmer 1.5 on 2026-12-18: a 29.6B dense vision-language model with a 1M-token context, in BF16, NVFP4 and INT4, with DFlash2 drafters for BF16 and NVFP4. #75696 adds its vLLM support, and the fixes from validating it are on [`zixi-qi/vllm:muse-glimmer-1.5-fixes`](https://github.com/zixi-qi/vllm/commits/muse-glimmer-1.5-fixes) ([comment](https://github.com/vllm-project/vllm/pull/75696#issuecomment-7873516831)).",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/75897",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "7cf516c9232d",
+    "tab": "linkedin_idea",
+    "headline": "Joint Discrete Diffusion",
+    "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29437v1",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "9a6dc887d1aa",
+    "tab": "linkedin_idea",
+    "headline": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulne",
+    "summary": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and the intervention changes what",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29399v1",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "e41011e36c82",
+    "tab": "linkedin_idea",
+    "headline": "Executable annotations of SAE features",
+    "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29416v1",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "227f76d5e3d3",
+    "tab": "linkedin_idea",
+    "headline": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Compl",
+    "summary": "Front-door adjustment identifies causal effects from observational data even when the treatment and the outcome share unobserved confounders. Pearl's front-door criterion gives sufficient, but not necessary, graphical conditions for the validity of the front-door formula. Recently, Wu and Robeva proposed a generalized front-door criterion that",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29405v1",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "c4f0a87a74e3",
+    "tab": "linkedin_idea",
+    "headline": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent",
+    "summary": "Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's cache-disabled (all-miss) throughput, steady-state service requires high KV-cache hit rates. On SGLang and vLLM under FCFS scheduling above this rate, a 1-minute surge of 200",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29390v1",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "4dad7370ec7d",
+    "tab": "linkedin_idea",
+    "headline": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
+    "summary": "A sliding-window watermark hashes a secret key with the preceding $L$ tokens to score candidate next tokens: the generator favors high scores, and the detector flags passages whose score alignment yields a $p$-value below $α$. Entropy-calibrated schemes such as OpenAI's textGrain scale their watermark target",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29372v1",
+    "date": "2026-12-20"
+  }
+]

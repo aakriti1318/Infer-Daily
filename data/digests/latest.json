@@ -8,7 +8,29 @@
     "colab_runnable": false,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.29415v1",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
+  },
+  {
+    "id": "9609fd230bb2",
+    "tab": "learn",
+    "headline": "Show HN: A terminal-native lore game (2026 AI), written in Rust+ratatui",
+    "summary": "Hey HN readers!I&#x27;m snipedbywifi (https:&#x2F;&#x2F;gitlab.com&#x2F;snipedbywifi), and the title may seem familiar to y&#x27;all HN lurkers [0] DISCLOSURE (AI): AI implementation, AI-drafted and human-edited lore.Anyways, Trawminal is a game where you play as a software engineer that was just laid off. Your &quot;job&quot; is to earn",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "Hacker News",
+    "source_url": "https://gitlab.com/snipedbywifi/trawminal",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "e4626ec81fc6",
+    "tab": "learn",
+    "headline": "Show HN: Bare-metal Ring-0 Rust LLM engine on Nvidia or B70 (no Linux, no C",
+    "summary": "We built a bare-metal Rust Ring-0 unikernel (chaOS) that talks directly to Nvidia&#x27;s Blackwell GB202 GPUs over VFIO PCIe passthrough without a Linux guest OS, Nvidia kernel module, or CUDA runtime. Made one for the Intel Arc Pro B70 too, btw.So you can, let&#x27;s say,",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "Hacker News",
+    "source_url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
+    "date": "2026-12-20"
   },
   {
     "id": "3c1f51cc708c",
@@ -19,29 +41,7 @@
     "colab_runnable": true,
     "source_name": "Hacker News",
     "source_url": "https://sapphire-lang.org/playground/",
-    "date": "2026-12-19"
-  },
-  {
-    "id": "6e51da9aab79",
-    "tab": "learn",
-    "headline": "Show HN: Peak, autoresearch for your pull requests",
-    "summary": "Hello HN !In the past year or so I&#x27;ve been educating myself and building around &quot;sovereign AI&quot;. What does it even mean? To me, you (person or company) shouldn&#x27;t have to choose between giving up your data and using advanced models.Here&#x27;s my story so far:",
-    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "Hacker News",
-    "source_url": "https://peak.unfoldml.com/",
-    "date": "2026-12-19"
-  },
-  {
-    "id": "9cf035c07318",
-    "tab": "learn",
-    "headline": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
-    "summary": "Hey HN, we&#x27;re Daniel and Mark. We build distributed systems that deliver market data to funds and trading desks.We built OpenSpans (https:&#x2F;&#x2F;github.com&#x2F;openspans&#x2F;openspans), an open-source router for agent traces. It&#x27;ll send spans with PII redaction, per-destination sampling&#x2F;filtering, and payload&#x2F;schema mapping to 40+ backends (Langfuse, Braintrust, Datadog,",
-    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "Hacker News",
-    "source_url": "https://github.com/openspans/openspans",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   {
     "id": "63cc90e12195",
@@ -52,7 +52,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   {
     "id": "c87649611876",
@@ -63,7 +63,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   {
     "id": "109261365670",
@@ -74,18 +74,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-12-19"
-  },
-  {
-    "id": "83a753b4160c",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
-    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   {
     "id": "9668af85ed2e",
@@ -96,29 +85,29 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   {
-    "id": "5cb6da3856f2",
+    "id": "83a753b4160c",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #73048: [ROCm][Perf][Qwen4Exp] QSA sparse attention:",
-    "summary": "## Purpose `qsa_sparse_paged_attention` in `vllm/models/qwen4_exp/amd/ops/qsa.py` runs one program for each query row, KV head and split. Each program loops over every tile of its row of `logical_indices`, which is `TOPK` wide (`token_topk + compress_ratio - 1`, 2051 for Qwen4-35B-A3B). A row at position `p <",
+    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
+    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/73048",
-    "date": "2026-12-19"
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
+    "date": "2026-12-20"
   },
   {
-    "id": "227f76d5e3d3",
-    "tab": "linkedin_idea",
-    "headline": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Compl",
-    "summary": "Front-door adjustment identifies causal effects from observational data even when the treatment and the outcome share unobserved confounders. Pearl's front-door criterion gives sufficient, but not necessary, graphical conditions for the validity of the front-door formula. Recently, Wu and Robeva proposed a generalized front-door criterion that",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "id": "13067c96edb8",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #75897: [Recipe] Add meta-models/Muse-Glimmer-1.5-30",
+    "summary": "### Motivation Meta [released](https://research.meta.ai/blog/muse-glimmer-1-5) Muse Glimmer 1.5 on 2026-12-18: a 29.6B dense vision-language model with a 1M-token context, in BF16, NVFP4 and INT4, with DFlash2 drafters for BF16 and NVFP4. #75696 adds its vLLM support, and the fixes from validating it are on [`zixi-qi/vllm:muse-glimmer-1.5-fixes`](https://github.com/zixi-qi/vllm/commits/muse-glimmer-1.5-fixes) ([comment](https://github.com/vllm-project/vllm/pull/75696#issuecomment-7873516831)).",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29405v1",
-    "date": "2026-12-19"
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/75897",
+    "date": "2026-12-20"
   },
   {
     "id": "7cf516c9232d",
@@ -129,7 +118,7 @@
     "colab_runnable": false,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.29437v1",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   {
     "id": "9a6dc887d1aa",
@@ -140,7 +129,7 @@
     "colab_runnable": false,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.29399v1",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   {
     "id": "e41011e36c82",
@@ -151,28 +140,39 @@
     "colab_runnable": true,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.29416v1",
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   {
-    "id": "a08975dd2f59",
+    "id": "227f76d5e3d3",
     "tab": "linkedin_idea",
-    "headline": "CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Ima",
-    "summary": "Understanding clouds and their radiative effects requires knowing their three-dimensional structure, which remains largely unobserved. Passive satellite imagers provide abundant top-view images, while radar and LiDAR sensors reveal cloud properties only along a 1-pixel wide 2D vertical curtain. Reconstructing dense 3D cloud fields from a",
+    "headline": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Compl",
+    "summary": "Front-door adjustment identifies causal effects from observational data even when the treatment and the outcome share unobserved confounders. Pearl's front-door criterion gives sufficient, but not necessary, graphical conditions for the validity of the front-door formula. Recently, Wu and Robeva proposed a generalized front-door criterion that",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29405v1",
+    "date": "2026-12-20"
+  },
+  {
+    "id": "c4f0a87a74e3",
+    "tab": "linkedin_idea",
+    "headline": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent",
+    "summary": "Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's cache-disabled (all-miss) throughput, steady-state service requires high KV-cache hit rates. On SGLang and vLLM under FCFS scheduling above this rate, a 1-minute surge of 200",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29328v1",
-    "date": "2026-12-19"
+    "source_url": "https://arxiv.org/abs/2612.29390v1",
+    "date": "2026-12-20"
   },
   {
-    "id": "2e5a1f26970d",
+    "id": "4dad7370ec7d",
     "tab": "linkedin_idea",
-    "headline": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Exe",
-    "summary": "Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as GRPO generate and optimize multiple trajectories sharing the same visual prompts, incurring substantial computational",
+    "headline": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
+    "summary": "A sliding-window watermark hashes a secret key with the preceding $L$ tokens to score candidate next tokens: the generator favors high scores, and the detector flags passages whose score alignment yields a $p$-value below $α$. Entropy-calibrated schemes such as OpenAI's textGrain scale their watermark target",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29397v1",
-    "date": "2026-12-19"
+    "source_url": "https://arxiv.org/abs/2612.29372v1",
+    "date": "2026-12-20"
   }
 ]
