@@ -8,18 +8,7 @@
     "colab_runnable": false,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.29415v1",
-    "date": "2026-12-20"
-  },
-  {
-    "id": "9609fd230bb2",
-    "tab": "learn",
-    "headline": "Show HN: A terminal-native lore game (2026 AI), written in Rust+ratatui",
-    "summary": "Hey HN readers!I&#x27;m snipedbywifi (https:&#x2F;&#x2F;gitlab.com&#x2F;snipedbywifi), and the title may seem familiar to y&#x27;all HN lurkers [0] DISCLOSURE (AI): AI implementation, AI-drafted and human-edited lore.Anyways, Trawminal is a game where you play as a software engineer that was just laid off. Your &quot;job&quot; is to earn",
-    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "Hacker News",
-    "source_url": "https://gitlab.com/snipedbywifi/trawminal",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   {
     "id": "e4626ec81fc6",
@@ -30,18 +19,7 @@
     "colab_runnable": true,
     "source_name": "Hacker News",
     "source_url": "https://git.exil.es/chaos/chaOS-sn-mc-blackwell",
-    "date": "2026-12-20"
-  },
-  {
-    "id": "3c1f51cc708c",
-    "tab": "learn",
-    "headline": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua",
-    "summary": "Current state: dual-backend transpiler targeting Python and Lua (zero-overhead interop). The idea was to quickly iterate on language semantics and see what felt right; once the spec was finalized I’d begin work on the native compiler.I originally came up with the idea for Sapphire ~10",
-    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "Hacker News",
-    "source_url": "https://sapphire-lang.org/playground/",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   {
     "id": "63cc90e12195",
@@ -52,7 +30,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   {
     "id": "c87649611876",
@@ -63,7 +41,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   {
     "id": "109261365670",
@@ -74,18 +52,29 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   {
-    "id": "9668af85ed2e",
+    "id": "e0e525e414a9",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.31.0: v0.31.0",
-    "summary": "# v0.31.0 ## Highlights This release features 717 commits from 307 contributors (96 new)! * **DeepSeek-V4.1-Flash performance**: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default (#56935); DeepGEMM sparse MQA logits for the indexer (#56254) and Mega-Gate fusing the",
+    "headline": "[vllm-project/vllm] PR #64504: [Perf][GLM-5.3] Extend GLM low-latency BF16 ",
+    "summary": "## Overview Extends the SM103 (B300) GLM-5.2/5.3 low-latency BF16 GEMM table with the TP4 projections, shared expert gate_up and indexer wk; SM103 had TP8 q_b, qkv_a and eh_proj only. ## Claims - B300, M ≤ 4: 1.11–2.37x over cuBLAS per projection (cold L2). ## Validation",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/64504",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "75960b1db7c6",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #75696: [Model] Add Muse Glimmer 1.5 support",
+    "summary": "- 1.5 vision & video support (muse-glimmer-1.5 projector) - Hybrid INT4 global / FP16 SWA KV cache (--cache-type-k-swa / --cache-type-v-swa)",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
-    "date": "2026-12-20"
+    "source_url": "https://github.com/vllm-project/vllm/pull/75696",
+    "date": "2026-12-21"
   },
   {
     "id": "83a753b4160c",
@@ -96,51 +85,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2026-12-20"
-  },
-  {
-    "id": "13067c96edb8",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #75897: [Recipe] Add meta-models/Muse-Glimmer-1.5-30",
-    "summary": "### Motivation Meta [released](https://research.meta.ai/blog/muse-glimmer-1-5) Muse Glimmer 1.5 on 2026-12-18: a 29.6B dense vision-language model with a 1M-token context, in BF16, NVFP4 and INT4, with DFlash2 drafters for BF16 and NVFP4. #75696 adds its vLLM support, and the fixes from validating it are on [`zixi-qi/vllm:muse-glimmer-1.5-fixes`](https://github.com/zixi-qi/vllm/commits/muse-glimmer-1.5-fixes) ([comment](https://github.com/vllm-project/vllm/pull/75696#issuecomment-7873516831)).",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/75897",
-    "date": "2026-12-20"
-  },
-  {
-    "id": "7cf516c9232d",
-    "tab": "linkedin_idea",
-    "headline": "Joint Discrete Diffusion",
-    "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29437v1",
-    "date": "2026-12-20"
-  },
-  {
-    "id": "9a6dc887d1aa",
-    "tab": "linkedin_idea",
-    "headline": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulne",
-    "summary": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and the intervention changes what",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29399v1",
-    "date": "2026-12-20"
-  },
-  {
-    "id": "e41011e36c82",
-    "tab": "linkedin_idea",
-    "headline": "Executable annotations of SAE features",
-    "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29416v1",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   {
     "id": "227f76d5e3d3",
@@ -151,28 +96,61 @@
     "colab_runnable": true,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.29405v1",
-    "date": "2026-12-20"
+    "date": "2026-12-21"
   },
   {
-    "id": "c4f0a87a74e3",
+    "id": "9a6dc887d1aa",
     "tab": "linkedin_idea",
-    "headline": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent",
-    "summary": "Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's cache-disabled (all-miss) throughput, steady-state service requires high KV-cache hit rates. On SGLang and vLLM under FCFS scheduling above this rate, a 1-minute surge of 200",
+    "headline": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulne",
+    "summary": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and the intervention changes what",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29390v1",
-    "date": "2026-12-20"
+    "source_url": "https://arxiv.org/abs/2612.29399v1",
+    "date": "2026-12-21"
   },
   {
-    "id": "4dad7370ec7d",
+    "id": "7cf516c9232d",
     "tab": "linkedin_idea",
-    "headline": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
-    "summary": "A sliding-window watermark hashes a secret key with the preceding $L$ tokens to score candidate next tokens: the generator favors high scores, and the detector flags passages whose score alignment yields a $p$-value below $α$. Entropy-calibrated schemes such as OpenAI's textGrain scale their watermark target",
+    "headline": "Joint Discrete Diffusion",
+    "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.29372v1",
-    "date": "2026-12-20"
+    "source_url": "https://arxiv.org/abs/2612.29437v1",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "e41011e36c82",
+    "tab": "linkedin_idea",
+    "headline": "Executable annotations of SAE features",
+    "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29416v1",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "2e5a1f26970d",
+    "tab": "linkedin_idea",
+    "headline": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Exe",
+    "summary": "Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. However, group-based RL algorithms such as GRPO generate and optimize multiple trajectories sharing the same visual prompts, incurring substantial computational",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29397v1",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "a08975dd2f59",
+    "tab": "linkedin_idea",
+    "headline": "CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Ima",
+    "summary": "Understanding clouds and their radiative effects requires knowing their three-dimensional structure, which remains largely unobserved. Passive satellite imagers provide abundant top-view images, while radar and LiDAR sensors reveal cloud properties only along a 1-pixel wide 2D vertical curtain. Reconstructing dense 3D cloud fields from a",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.29328v1",
+    "date": "2026-12-21"
   }
 ]
