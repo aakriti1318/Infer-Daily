@@ -1,36 +1,25 @@
 [
   {
-    "id": "099bf05aa9ba",
+    "id": "b15717fe35b9",
     "tab": "learn",
-    "headline": "A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement",
-    "summary": "We introduce and investigate the Multi-Compartment Pickup and Delivery Problem with Time Windows and Alternative Destinations (MCPDP-TWAD). Inspired by omnichannel and multi-retail delivery systems, we consider a fleet of vehicles with compartmentalized capacity serving multiple customer orders simultaneously. Each order consists of products, possibly with",
+    "headline": "Anticipating Domain Shifts via Geometry-Guided Functional Probing",
+    "summary": "Domain generalization (DG) aims to learn a model from multiple source domains that remains reliable on unseen target domains. Recent studies have sought flat minima in the loss landscape to enhance robustness to diverse input variations, thereby mitigating domain shift in classification tasks. However, many",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.31324v1",
-    "date": "2026-12-22"
+    "source_url": "https://arxiv.org/abs/2612.35338v1",
+    "date": "2026-12-23"
   },
   {
-    "id": "653f71419dc4",
+    "id": "21c67150e688",
     "tab": "learn",
-    "headline": "Same Explanations, Opposite Effects: How Data Construction Shapes WebPRM Ju",
-    "summary": "Web process reward models (WebPRMs) can use candidate actions and their rationales to decide what a web agent should do next. If preferred and rejected actions receive explanations generated under different conditions, rationale wording can reveal the training label. Holding the actions, labels and available",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "headline": "Show HN: Recreation of 1992 the Games: Summer Challenge",
+    "summary": "A year or so ago I read https:&#x2F;&#x2F;mrwint.github.io&#x2F;winter&#x2F; - which both rekindled my love for Mindspan&#x27;s &#x2F; Accolade&#x27;s Winter&#x2F;Summer Challenge; as well as prompted some questions of my own. Mainly: can you clear 250cm in the high jump. I had failed to do that in",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.31173v1",
-    "date": "2026-12-22"
-  },
-  {
-    "id": "48a636011fc2",
-    "tab": "learn",
-    "headline": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
-    "summary": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, and which design choices enable effective collaboration. We systematically disentangle communication, workspace, and integration mechanisms across swarms of up to eight",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.31265v1",
-    "date": "2026-12-22"
+    "source_name": "Hacker News",
+    "source_url": "https://summer.janjongboom.com/",
+    "date": "2026-12-23"
   },
   {
     "id": "988e10392b14",
@@ -41,29 +30,7 @@
     "colab_runnable": false,
     "source_name": "Hacker News",
     "source_url": "https://webxtract.taekim.dev/",
-    "date": "2026-12-22"
-  },
-  {
-    "id": "63cc90e12195",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.35.0: v0.35.0",
-    "summary": "# v0.35.0 ## Highlights This release features 1709 commits from 571 contributors (193 new)! * **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685, #66027, #68701);",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-    "date": "2026-12-22"
-  },
-  {
-    "id": "83a753b4160c",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
-    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   {
     "id": "c87649611876",
@@ -74,7 +41,18 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
+  },
+  {
+    "id": "63cc90e12195",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.35.0: v0.35.0",
+    "summary": "# v0.35.0 ## Highlights This release features 1709 commits from 571 contributors (193 new)! * **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685, #66027, #68701);",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "date": "2026-12-23"
   },
   {
     "id": "109261365670",
@@ -85,7 +63,29 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
+  },
+  {
+    "id": "787e0d56270e",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #27701: [Bugfix] properly handle nested json with ll",
+    "summary": "## Purpose This PR updates the regex used in the `Llama3JsonToolParser` and `Llama4JsonToolParser`(`vllm/entrypoints/tool_parsers/llama_json.py`) to correctly capture nested JSON structures when parsing tool calls from model responses. Previously, the regex pattern: ``` r'{[^{}]*(?:{[^{}]*}[^{}]*)*}(?:\\s*;\\s*{[^{}]*(?:{[^{}]*}[^{}]*)*})*' ``` only supported one level of nested braces. When a model output included",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/27701",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "f988002ab12d",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #76945: [Bugfix][Mistral5] Replace B300 MoE tactics ",
+    "summary": "### Motivation The three B300 tables for Mistral 5's MoE experts hold 15 tactics that can hang in FlashInfer The same single calls on GB200 CUDA-graph replay, skewed synthetic routing. Nano TP2 used half of each expert's real weights. | Shape | Tokens | Old,",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/76945",
+    "date": "2026-12-23"
   },
   {
     "id": "9668af85ed2e",
@@ -96,83 +96,72 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   {
-    "id": "c0982e03c361",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #70562: [KV Connector][Mooncake] Make Store configur",
-    "summary": "## Overview Make Mooncake Store's configuration and initialization extensible for plugin backends. A plugin can extend the configuration class and override or patch `_setup_store()` to customize backend initialization while reusing the upstream worker. This is the configuration and initialization portion split from #66271, following [NickLucche's",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/70562",
-    "date": "2026-12-22"
-  },
-  {
-    "id": "355a4fbab803",
+    "id": "c2fc001fe719",
     "tab": "linkedin_idea",
-    "headline": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidatio",
-    "summary": "MassSpecGym evaluates de novo molecular structure elucidation with experimental training and test molecules separated by at least ten bond edits, but simulated augmentation can reintroduce close test analogs. In the original ICEBERG augmentation corpus distributed with FRIGID, 63.8% of test molecules have a training neighbor",
+    "headline": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+    "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.31335v1",
-    "date": "2026-12-22"
+    "source_url": "https://arxiv.org/abs/2612.35519v1",
+    "date": "2026-12-23"
   },
   {
-    "id": "b618ae1be549",
+    "id": "4a3b0cf28f6e",
     "tab": "linkedin_idea",
-    "headline": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accu",
-    "summary": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated gene programs that result in",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.31348v1",
-    "date": "2026-12-22"
-  },
-  {
-    "id": "29f27df7bed4",
-    "tab": "linkedin_idea",
-    "headline": "FrameSig-MMD: an SE(3) signature kernel distributional metric for protein b",
-    "summary": "In response to the need for more principled distributional metrics for protein backbone generative models, we propose FrameSig-MMD. It sees a backbone as a path in SE(3) made of the relative motions between consecutive residues, and compares two sets of backbones by the maximum mean",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.31333v1",
-    "date": "2026-12-22"
-  },
-  {
-    "id": "f0b47123ec8b",
-    "tab": "linkedin_idea",
-    "headline": "Can Misalignment Spiral out of Control in AI Agent Teams?",
-    "summary": "Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and actions by observing actions taken by other agents. A major question in",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.31309v1",
-    "date": "2026-12-22"
-  },
-  {
-    "id": "00641adc4d40",
-    "tab": "linkedin_idea",
-    "headline": "FlashTransducer: Memory-Efficient RNN-T with IO Awareness",
-    "summary": "Transducer models are ubiquitous in streaming and low-latency automatic speech recognition (ASR), but are notoriously memory-hungry. Their joint network materialises hidden activations and vocabulary logits at every cell of the $T \\times U$ alignment lattice, requiring $\\mathcal{O}(BTU(V+H))$ memory, which reaches tens of gigabytes at typical",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.31146v1",
-    "date": "2026-12-22"
-  },
-  {
-    "id": "f559b04aded9",
-    "tab": "linkedin_idea",
-    "headline": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authenticati",
-    "summary": "The rapid growth of Internet of Things (IoT) devices calls for authentication that is private, scalable and decentralized at the same time. Current frameworks often rely on centralized trust, disclose user data, or incur high computation and communication overhead. This paper proposes IoTAuth, a blockchain-enabled",
+    "headline": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Wei",
+    "summary": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.31308v1",
-    "date": "2026-12-22"
+    "source_url": "https://arxiv.org/abs/2612.35476v1",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "f2d2087b3eae",
+    "tab": "linkedin_idea",
+    "headline": "SyncStream: Implicit Two-View Video Streaming",
+    "summary": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a second. One network streams both text-to-two-view generation and video re-angling, which",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35477v1",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "3e57df0c2cb8",
+    "tab": "linkedin_idea",
+    "headline": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of ",
+    "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35527v1",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "418e34727895",
+    "tab": "linkedin_idea",
+    "headline": "Learning Hierarchical Matrix Operators for Spatially-Varying Deconvolution",
+    "summary": "Spatially-varying imaging operators arise naturally in many computational imaging systems, including miniaturized microscopes, metalenses, and atmospheric turbulence, where the point spread function (PSF) varies across the field of view. Accurately modeling such operators is critical for high-quality image reconstruction, yet the full operator is prohibitively",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35469v1",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "fd9e732cdeb6",
+    "tab": "linkedin_idea",
+    "headline": "Simultaneous Estimation and Uncertainty Quantification for Physics-Constrai",
+    "summary": "Physics-constrained machine learning (PCML) models embed physical knowledge into machine learning models to improve data efficiency, generalizability, and consistency. Quantifying the uncertainty of these models is critical for control, experimental design, and process design, but is challenging because such models embed neural networks (NNs) within",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.35431v1",
+    "date": "2026-12-23"
   }
 ]
