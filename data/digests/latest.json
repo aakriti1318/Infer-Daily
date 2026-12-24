@@ -1,47 +1,25 @@
 [
   {
-    "id": "b15717fe35b9",
+    "id": "4e952daa65e5",
     "tab": "learn",
-    "headline": "Anticipating Domain Shifts via Geometry-Guided Functional Probing",
-    "summary": "Domain generalization (DG) aims to learn a model from multiple source domains that remains reliable on unseen target domains. Recent studies have sought flat minima in the loss landscape to enhance robustness to diverse input variations, thereby mitigating domain shift in classification tasks. However, many",
+    "headline": "Which Weights Should Change, and by How Much? Machine Unlearning with Langu",
+    "summary": "How precisely can a language agent control a learned association once it has identified the relevant weights? In weight-space programming (WSP), language agents inspect and directly modify the parameters of neural networks to alter their behavior. While identifying which weights to change is central to",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35338v1",
-    "date": "2026-12-23"
+    "source_url": "https://arxiv.org/abs/2612.37502v1",
+    "date": "2026-12-24"
   },
   {
-    "id": "21c67150e688",
+    "id": "0a0e6ca14fe7",
     "tab": "learn",
-    "headline": "Show HN: Recreation of 1992 the Games: Summer Challenge",
-    "summary": "A year or so ago I read https:&#x2F;&#x2F;mrwint.github.io&#x2F;winter&#x2F; - which both rekindled my love for Mindspan&#x27;s &#x2F; Accolade&#x27;s Winter&#x2F;Summer Challenge; as well as prompted some questions of my own. Mainly: can you clear 250cm in the high jump. I had failed to do that in",
-    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "Hacker News",
-    "source_url": "https://summer.janjongboom.com/",
-    "date": "2026-12-23"
-  },
-  {
-    "id": "988e10392b14",
-    "tab": "learn",
-    "headline": "Show HN: I trained a tiny 99 KB model to extract articles from messy HTML",
-    "summary": "I trained a tiny 99 KB model to extract articles from messy HTML.- 99 KB compressed (70 KB runtime, 29 KB weights)- Runs entirely in JavaScript + CPU, ~4.7 ms latency- Extracts title, author, date and article body- +90% accuracy from my 650-page benchmarkAt my",
-    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "headline": "GroupIndex: Accelerating Sparse Attention via Learned Cross-Query Indexing",
+    "summary": "DeepSeek Sparse Attention (DSA) attends to only a few keys per query, but its indexer still scans the entire prefix for every query. This scan can dominate long-context prefill. Reusing selections across layers or activating fewer indexer heads offers speedups bounded by the number of",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
-    "source_name": "Hacker News",
-    "source_url": "https://webxtract.taekim.dev/",
-    "date": "2026-12-23"
-  },
-  {
-    "id": "c87649611876",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.34.0: v0.34.0",
-    "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-12-23"
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.37542v1",
+    "date": "2026-12-24"
   },
   {
     "id": "63cc90e12195",
@@ -52,7 +30,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
   {
     "id": "109261365670",
@@ -63,29 +41,29 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
   {
-    "id": "787e0d56270e",
+    "id": "c87649611876",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #27701: [Bugfix] properly handle nested json with ll",
-    "summary": "## Purpose This PR updates the regex used in the `Llama3JsonToolParser` and `Llama4JsonToolParser`(`vllm/entrypoints/tool_parsers/llama_json.py`) to correctly capture nested JSON structures when parsing tool calls from model responses. Previously, the regex pattern: ``` r'{[^{}]*(?:{[^{}]*}[^{}]*)*}(?:\\s*;\\s*{[^{}]*(?:{[^{}]*}[^{}]*)*})*' ``` only supported one level of nested braces. When a model output included",
+    "headline": "[vllm-project/vllm] Release v0.34.0: v0.34.0",
+    "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
+    "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/27701",
-    "date": "2026-12-23"
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+    "date": "2026-12-24"
   },
   {
-    "id": "f988002ab12d",
+    "id": "83a753b4160c",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #76945: [Bugfix][Mistral5] Replace B300 MoE tactics ",
-    "summary": "### Motivation The three B300 tables for Mistral 5's MoE experts hold 15 tactics that can hang in FlashInfer The same single calls on GB200 CUDA-graph replay, skewed synthetic routing. Nano TP2 used half of each expert's real weights. | Shape | Tokens | Old,",
+    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
+    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
+    "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/76945",
-    "date": "2026-12-23"
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
+    "date": "2026-12-24"
   },
   {
     "id": "9668af85ed2e",
@@ -96,72 +74,83 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
   },
   {
-    "id": "c2fc001fe719",
+    "id": "7dd963e15d4f",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #76948: [Bugfix][Mistral5] Skip the fused all-reduce",
+    "summary": "### Purpose On SM100 or newer, the Mistral 5 fused all-reduce + wide-residual workspace calls `symm_mem.rendezvous()` on the TP group for TP2 to TP8. It does not check that the ranks share a symmetric-memory fabric, so multi-node TP without one fails while building the model.",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/76948",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "e3acff79fa78",
     "tab": "linkedin_idea",
-    "headline": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-    "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show",
+    "headline": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inferen",
+    "summary": "Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share a model, the sender's key-value (KV) cache can be transferred to avoid redundant prefilling, but the imported cache is context-dependent and may not match the receiver's context. Moreover, the",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35519v1",
-    "date": "2026-12-23"
+    "source_url": "https://arxiv.org/abs/2612.37607v1",
+    "date": "2026-12-24"
   },
   {
-    "id": "4a3b0cf28f6e",
+    "id": "d0b16de04ed7",
     "tab": "linkedin_idea",
-    "headline": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Wei",
-    "summary": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility",
+    "headline": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrain",
+    "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35476v1",
-    "date": "2026-12-23"
+    "source_url": "https://arxiv.org/abs/2612.37744v1",
+    "date": "2026-12-24"
   },
   {
-    "id": "f2d2087b3eae",
+    "id": "a1091f8b9f07",
     "tab": "linkedin_idea",
-    "headline": "SyncStream: Implicit Two-View Video Streaming",
-    "summary": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a second. One network streams both text-to-two-view generation and video re-angling, which",
+    "headline": "ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Sol",
+    "summary": "Prediction serving systems must return timely, accurate predictions, although workers may straggle or return erroneous predictions from hardware faults or malicious behavior. Replication tolerates $S$ stragglers and $E$ such Byzantine workers with $S+2E+1$ copies of each of $K$ queries. Coded inference saves workers by sending",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35477v1",
-    "date": "2026-12-23"
+    "source_url": "https://arxiv.org/abs/2612.37644v1",
+    "date": "2026-12-24"
   },
   {
-    "id": "3e57df0c2cb8",
+    "id": "f4cbd3cbaceb",
     "tab": "linkedin_idea",
-    "headline": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of ",
-    "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study",
+    "headline": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Acr",
+    "summary": "Task vectors encode task-specific adaptations as layer-wise differences between fine-tuned and pre-trained model weights. Existing re-basin methods transfer task vectors from a source to a target architecture by aligning layer representations, but rely on predefined layer correspondences when model depths differ. To relax this constraint,",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.37670v1",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "3da1fcd707b0",
+    "tab": "linkedin_idea",
+    "headline": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient S",
+    "summary": "Standard speculative decoding methods typically rely on lightweight auxiliary drafters whose limited capacity can constrain proposal quality. We introduce FuseSpec, a speculative decoding framework that uses the target model itself to verify the current proposal and draft next-round proposals in a single forward pass. Our",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35527v1",
-    "date": "2026-12-23"
+    "source_url": "https://arxiv.org/abs/2612.37709v1",
+    "date": "2026-12-24"
   },
   {
-    "id": "418e34727895",
+    "id": "ba0ddf653f1a",
     "tab": "linkedin_idea",
-    "headline": "Learning Hierarchical Matrix Operators for Spatially-Varying Deconvolution",
-    "summary": "Spatially-varying imaging operators arise naturally in many computational imaging systems, including miniaturized microscopes, metalenses, and atmospheric turbulence, where the point spread function (PSF) varies across the field of view. Accurately modeling such operators is critical for high-quality image reconstruction, yet the full operator is prohibitively",
+    "headline": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learni",
+    "summary": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identify two sources of mismatch between this trajectory-level advantage",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
+    "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35469v1",
-    "date": "2026-12-23"
-  },
-  {
-    "id": "fd9e732cdeb6",
-    "tab": "linkedin_idea",
-    "headline": "Simultaneous Estimation and Uncertainty Quantification for Physics-Constrai",
-    "summary": "Physics-constrained machine learning (PCML) models embed physical knowledge into machine learning models to improve data efficiency, generalizability, and consistency. Quantifying the uncertainty of these models is critical for control, experimental design, and process design, but is challenging because such models embed neural networks (NNs) within",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.35431v1",
-    "date": "2026-12-23"
+    "source_url": "https://arxiv.org/abs/2612.37570v1",
+    "date": "2026-12-24"
   }
 ]
