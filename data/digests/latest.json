@@ -1,36 +1,25 @@
 [
   {
-    "id": "4e952daa65e5",
+    "id": "2df8b58458c1",
     "tab": "learn",
-    "headline": "Which Weights Should Change, and by How Much? Machine Unlearning with Langu",
-    "summary": "How precisely can a language agent control a learned association once it has identified the relevant weights? In weight-space programming (WSP), language agents inspect and directly modify the parameters of neural networks to alter their behavior. While identifying which weights to change is central to",
+    "headline": "Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Lo",
+    "summary": "In Transformer- and Conformer-based speech recognition models, each encoder block processes the output of the preceding block. When a speaker is far from the microphone, or speaking in a noisy environment, subtle acoustic features are important for recognizing the speech. We show that these frame-level",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.37502v1",
-    "date": "2026-12-24"
-  },
-  {
-    "id": "0a0e6ca14fe7",
-    "tab": "learn",
-    "headline": "GroupIndex: Accelerating Sparse Attention via Learned Cross-Query Indexing",
-    "summary": "DeepSeek Sparse Attention (DSA) attends to only a few keys per query, but its indexer still scans the entire prefix for every query. This scan can dominate long-context prefill. Reusing selections across layers or activating fewer indexer heads offers speedups bounded by the number of",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.37542v1",
-    "date": "2026-12-24"
-  },
-  {
-    "id": "63cc90e12195",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.35.0: v0.35.0",
-    "summary": "# v0.35.0 ## Highlights This release features 1709 commits from 571 contributors (193 new)! * **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685, #66027, #68701);",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-    "date": "2026-12-24"
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.39586v1",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "f8257146028a",
+    "tab": "learn",
+    "headline": "Show HN: Stylus – agentic vector graphics editor",
+    "summary": "Hey HN, I&#x27;m Chris, developer of Stylus (https:&#x2F;&#x2F;stylus.dev&#x2F;), an agentic vector graphics editor.Stylus is an vector graphics editor with MCP and an agent client built in. Think Cursor for graphic design. You can ask an agent to work on the design on a shared canvas,",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "Hacker News",
+    "source_url": "https://stylus.dev/",
+    "date": "2026-12-25"
   },
   {
     "id": "109261365670",
@@ -41,18 +30,18 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
   },
   {
-    "id": "c87649611876",
+    "id": "63cc90e12195",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.34.0: v0.34.0",
-    "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most",
+    "headline": "[vllm-project/vllm] Release v0.35.0: v0.35.0",
+    "summary": "# v0.35.0 ## Highlights This release features 1709 commits from 571 contributors (193 new)! * **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685, #66027, #68701);",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-12-24"
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "date": "2026-12-25"
   },
   {
     "id": "83a753b4160c",
@@ -63,7 +52,18 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
+  },
+  {
+    "id": "c87649611876",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.34.0: v0.34.0",
+    "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+    "date": "2026-12-25"
   },
   {
     "id": "9668af85ed2e",
@@ -74,83 +74,83 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
-    "date": "2026-12-24"
+    "date": "2026-12-25"
   },
   {
-    "id": "7dd963e15d4f",
+    "id": "82c5729c8ee1",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #76948: [Bugfix][Mistral5] Skip the fused all-reduce",
-    "summary": "### Purpose On SM100 or newer, the Mistral 5 fused all-reduce + wide-residual workspace calls `symm_mem.rendezvous()` on the TP group for TP2 to TP8. It does not check that the ranks share a symmetric-memory fabric, so multi-node TP without one fails while building the model.",
+    "headline": "[vllm-project/vllm] PR #69788: [XPU] add e2e spec decode test for XPU",
+    "summary": "## Overview enable spec decode UTs under `tests/v1/e2e/spec_decode/` and add new test file for XPU since configuration can't directly leverage existing ones. | Test File | Passed | Failed | Skipped | Error | Case Duration（Second） | |---|---:|---:|---:|---:|---:| | [tests/v1/e2e/spec_decode/acceptance_rates/dflash/test_dflash_xpu.py](tests/v1/e2e/spec_decode/acceptance_rates/dflash/test_dflash_xpu.py) | 4 | 0 |",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
+    "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/76948",
-    "date": "2026-12-24"
+    "source_url": "https://github.com/vllm-project/vllm/pull/69788",
+    "date": "2026-12-25"
   },
   {
-    "id": "e3acff79fa78",
+    "id": "44db430605cc",
     "tab": "linkedin_idea",
-    "headline": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inferen",
-    "summary": "Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share a model, the sender's key-value (KV) cache can be transferred to avoid redundant prefilling, but the imported cache is context-dependent and may not match the receiver's context. Moreover, the",
+    "headline": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracr",
+    "summary": "Intracranial EEG (iEEG) provides high-resolution measurements of human brain activity, but building models that transfer across subjects and tasks is complicated by irregular electrode placement and by downstream tasks that rely on within-channel temporal dynamics and cross-channel population activity to different degrees. Existing iEEG foundation",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.37607v1",
-    "date": "2026-12-24"
+    "source_url": "https://arxiv.org/abs/2612.39699v1",
+    "date": "2026-12-25"
   },
   {
-    "id": "d0b16de04ed7",
+    "id": "ea07045ceb60",
     "tab": "linkedin_idea",
-    "headline": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrain",
-    "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.37744v1",
-    "date": "2026-12-24"
-  },
-  {
-    "id": "a1091f8b9f07",
-    "tab": "linkedin_idea",
-    "headline": "ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Sol",
-    "summary": "Prediction serving systems must return timely, accurate predictions, although workers may straggle or return erroneous predictions from hardware faults or malicious behavior. Replication tolerates $S$ stragglers and $E$ such Byzantine workers with $S+2E+1$ copies of each of $K$ queries. Coded inference saves workers by sending",
+    "headline": "Interpretable Speaker Verification via a Structured Speaker World Model",
+    "summary": "Speaker verification (SV) typically compresses an utterance into a discriminative embedding, providing limited access to the speech factors and temporal structure underlying the representation. We instead formulate SV through a structured speaker world model, where frozen self-supervised speech observations are mapped to speaker-, content-, and",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.37644v1",
-    "date": "2026-12-24"
+    "source_url": "https://arxiv.org/abs/2612.39660v1",
+    "date": "2026-12-25"
   },
   {
-    "id": "f4cbd3cbaceb",
+    "id": "38a69bae7803",
     "tab": "linkedin_idea",
-    "headline": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Acr",
-    "summary": "Task vectors encode task-specific adaptations as layer-wise differences between fine-tuned and pre-trained model weights. Existing re-basin methods transfer task vectors from a source to a target architecture by aligning layer representations, but rely on predefined layer correspondences when model depths differ. To relax this constraint,",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.37670v1",
-    "date": "2026-12-24"
-  },
-  {
-    "id": "3da1fcd707b0",
-    "tab": "linkedin_idea",
-    "headline": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient S",
-    "summary": "Standard speculative decoding methods typically rely on lightweight auxiliary drafters whose limited capacity can constrain proposal quality. We introduce FuseSpec, a speculative decoding framework that uses the target model itself to verify the current proposal and draft next-round proposals in a single forward pass. Our",
+    "headline": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+    "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR)",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.37709v1",
-    "date": "2026-12-24"
+    "source_url": "https://arxiv.org/abs/2612.39741v1",
+    "date": "2026-12-25"
   },
   {
-    "id": "ba0ddf653f1a",
+    "id": "82f39acf1ef8",
     "tab": "linkedin_idea",
-    "headline": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learni",
-    "summary": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, despite their different contributions to task success. Through a policy-gradient analysis, we identify two sources of mismatch between this trajectory-level advantage",
+    "headline": "ResearchTree: Measuring the Research Horizon of Language Models",
+    "summary": "How capable are language models at research? We measure how much of existing human research a model can reconstruct on its own, from a single step up to a whole paper. We introduce ResearchTree, which turns a research paper into a tree of self-contained problems,",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.37570v1",
-    "date": "2026-12-24"
+    "source_url": "https://arxiv.org/abs/2612.39702v1",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "219ab7a0ad73",
+    "tab": "linkedin_idea",
+    "headline": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
+    "summary": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurrent computation and communication. Diagnosing these anomalies is challenging because interference spans chiplet boundaries and depends on transfer",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.39729v1",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "4906a94ba58e",
+    "tab": "linkedin_idea",
+    "headline": "The Geometry of Action-Induced Change in World Models",
+    "summary": "World models (WMs) for visual planning must retain rich state information to distinguish physical configurations while predicting the effects of thousands of candidate actions efficiently. We show that these two requirements need not share the same dimensionality. Counterfactual simulator probes across four visual control benchmarks",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.39633v1",
+    "date": "2026-12-25"
   }
 ]
