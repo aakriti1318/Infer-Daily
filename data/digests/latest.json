@@ -1,36 +1,47 @@
 [
   {
-    "id": "2df8b58458c1",
+    "id": "73b3d9c2da1d",
     "tab": "learn",
-    "headline": "Improving Speech Recognition with Deep Cross-Layer Attention and Encoder Lo",
-    "summary": "In Transformer- and Conformer-based speech recognition models, each encoder block processes the output of the preceding block. When a speaker is far from the microphone, or speaking in a noisy environment, subtle acoustic features are important for recognizing the speech. We show that these frame-level",
+    "headline": "Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic Sta",
+    "summary": "Comprehensive traffic state awareness is essential for modern transportation management, yet full sensor coverage across urban transportation systems remains impractical due to cost constraints. To bridge this gap, this study targets zero-shot urban traffic state inference for unseen nodes lacking detector deployment by proposing a",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.41272v1",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "f3abd9dfeaff",
+    "tab": "learn",
+    "headline": "SAT: A SOM-Attention Transformer for Topology-Preserving and Interpretable ",
+    "summary": "Accurate prediction of student academic orientations is key to effective academic advising and individualized academic counseling. This requires models that are not only highly predictive but also produce interpretable, population-level representations of student profiles. Kohonen Self Organizing Maps (SOMs) do preserve the topology of the",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.39586v1",
-    "date": "2026-12-25"
+    "source_url": "https://arxiv.org/abs/2612.41157v1",
+    "date": "2026-12-26"
   },
   {
-    "id": "f8257146028a",
+    "id": "e8b5f79ed381",
     "tab": "learn",
-    "headline": "Show HN: Stylus – agentic vector graphics editor",
-    "summary": "Hey HN, I&#x27;m Chris, developer of Stylus (https:&#x2F;&#x2F;stylus.dev&#x2F;), an agentic vector graphics editor.Stylus is an vector graphics editor with MCP and an agent client built in. Think Cursor for graphic design. You can ask an agent to work on the design on a shared canvas,",
-    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "headline": "How Transformers Learn the Semantic Structure of Language: Compositionality",
+    "summary": "We establish conditions under which a causal transformer, trained to predict the next token, reproduces in its computations the hierarchy of semantic operations of a language. The same semantic unit may enter into various patterns of higher order; in the network, this relation corresponds to",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
-    "source_name": "Hacker News",
-    "source_url": "https://stylus.dev/",
-    "date": "2026-12-25"
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.41131v1",
+    "date": "2026-12-26"
   },
   {
-    "id": "109261365670",
+    "id": "c65fdced01ab",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.33.0rc3: v0.33.0",
-    "summary": "# v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursive Flint (40B MoE, 2.5B active) (#62938), Muse Spark Open (#61879), Step-5 Preview (#61727,",
+    "headline": "[vllm-project/vllm] Release v0.36.0: v0.36.0",
+    "summary": "# v0.36.0 ## Highlights This release features 1,055 commits from 427 contributors (107 new)! * **New models & multimodal support**: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes (#71659, #71866, #60650, #74366); Amazon-FMR Ergo on NVIDIA and",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-12-25"
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+    "date": "2026-12-26"
   },
   {
     "id": "63cc90e12195",
@@ -41,7 +52,18 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
+  },
+  {
+    "id": "109261365670",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.33.0rc3: v0.33.0",
+    "summary": "# v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursive Flint (40B MoE, 2.5B active) (#62938), Muse Spark Open (#61879), Step-5 Preview (#61727,",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
+    "date": "2026-12-26"
   },
   {
     "id": "83a753b4160c",
@@ -52,7 +74,18 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
+  },
+  {
+    "id": "fcee0155a18e",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #77839: [CI][ROCm] Run the ShardQ builder route test",
+    "summary": "### Motivation The ShardQ Metadata step in `.buildkite/test_areas/attention.yaml` has no ROCm mirror. Its first command runs `test_builder_selects_mqa_after_shardq_split` in `tests/v1/attention/test_shardq.py`, which builds a real `MLAAttention` layer and its metadata builder on 2 ranks, with and without HiSparse. The test skips outside FlashMLA, so the ShardQ support",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/77839",
+    "date": "2026-12-26"
   },
   {
     "id": "c87649611876",
@@ -63,94 +96,72 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-12-25"
+    "date": "2026-12-26"
   },
   {
-    "id": "9668af85ed2e",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.31.0: v0.31.0",
-    "summary": "# v0.31.0 ## Highlights This release features 717 commits from 307 contributors (96 new)! * **DeepSeek-V4.1-Flash performance**: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default (#56935); DeepGEMM sparse MQA logits for the indexer (#56254) and Mega-Gate fusing the",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
-    "date": "2026-12-25"
-  },
-  {
-    "id": "82c5729c8ee1",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #69788: [XPU] add e2e spec decode test for XPU",
-    "summary": "## Overview enable spec decode UTs under `tests/v1/e2e/spec_decode/` and add new test file for XPU since configuration can't directly leverage existing ones. | Test File | Passed | Failed | Skipped | Error | Case Duration（Second） | |---|---:|---:|---:|---:|---:| | [tests/v1/e2e/spec_decode/acceptance_rates/dflash/test_dflash_xpu.py](tests/v1/e2e/spec_decode/acceptance_rates/dflash/test_dflash_xpu.py) | 4 | 0 |",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/69788",
-    "date": "2026-12-25"
-  },
-  {
-    "id": "44db430605cc",
+    "id": "f2d3beb8f80b",
     "tab": "linkedin_idea",
-    "headline": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracr",
-    "summary": "Intracranial EEG (iEEG) provides high-resolution measurements of human brain activity, but building models that transfer across subjects and tasks is complicated by irregular electrode placement and by downstream tasks that rely on within-channel temporal dynamics and cross-channel population activity to different degrees. Existing iEEG foundation",
+    "headline": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+    "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.39699v1",
-    "date": "2026-12-25"
+    "source_url": "https://arxiv.org/abs/2612.41428v1",
+    "date": "2026-12-26"
   },
   {
-    "id": "ea07045ceb60",
+    "id": "50296406c24c",
     "tab": "linkedin_idea",
-    "headline": "Interpretable Speaker Verification via a Structured Speaker World Model",
-    "summary": "Speaker verification (SV) typically compresses an utterance into a discriminative embedding, providing limited access to the speech factors and temporal structure underlying the representation. We instead formulate SV through a structured speaker world model, where frozen self-supervised speech observations are mapped to speaker-, content-, and",
+    "headline": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand",
+    "summary": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. At inference time, a sampler turns the model's predictions into text, typically by simulating a probability-flow ODE. However, even accurate integration can produce incompatible combinations of individually plausible tokens",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.39660v1",
-    "date": "2026-12-25"
+    "source_url": "https://arxiv.org/abs/2612.41338v1",
+    "date": "2026-12-26"
   },
   {
-    "id": "38a69bae7803",
+    "id": "6faca7e59f3b",
     "tab": "linkedin_idea",
-    "headline": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
-    "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR)",
+    "headline": "Improved Analysis of Stein Variational Gradient Descent",
+    "summary": "Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting updates. Existing convergence analyses of SVGD can broadly be divided into two regimes: Mean-Field SVGD, which studies the population (infinite-particle) limit",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.39741v1",
-    "date": "2026-12-25"
+    "source_url": "https://arxiv.org/abs/2612.41400v1",
+    "date": "2026-12-26"
   },
   {
-    "id": "82f39acf1ef8",
+    "id": "05e15f00eda1",
     "tab": "linkedin_idea",
-    "headline": "ResearchTree: Measuring the Research Horizon of Language Models",
-    "summary": "How capable are language models at research? We measure how much of existing human research a model can reconstruct on its own, from a single step up to a whole paper. We introduce ResearchTree, which turns a research paper into a tree of self-contained problems,",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.39702v1",
-    "date": "2026-12-25"
-  },
-  {
-    "id": "219ab7a0ad73",
-    "tab": "linkedin_idea",
-    "headline": "Characterizing and Optimizing LLM Serving on Chiplet GPUs",
-    "summary": "The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurrent computation and communication. Diagnosing these anomalies is challenging because interference spans chiplet boundaries and depends on transfer",
+    "headline": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstenti",
+    "summary": "An AI agent may plan offline without current authority to invoke tools. We study sound authorization under stale policy state using timebounded, authority-enforced predicate commitments (policy leases), not cached verdicts. Budgeted lease selection maximizes weighted certifiable ALLOW and DENY decisions under a flexibility floor; this",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.39729v1",
-    "date": "2026-12-25"
+    "source_url": "https://arxiv.org/abs/2612.41317v1",
+    "date": "2026-12-26"
   },
   {
-    "id": "4906a94ba58e",
+    "id": "909e60b1a5c9",
     "tab": "linkedin_idea",
-    "headline": "The Geometry of Action-Induced Change in World Models",
-    "summary": "World models (WMs) for visual planning must retain rich state information to distinguish physical configurations while predicting the effects of thousands of candidate actions efficiently. We show that these two requirements need not share the same dimensionality. Counterfactual simulator probes across four visual control benchmarks",
+    "headline": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU S",
+    "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.39633v1",
-    "date": "2026-12-25"
+    "source_url": "https://arxiv.org/abs/2612.41334v1",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "e7c1e88f0895",
+    "tab": "linkedin_idea",
+    "headline": "Text-assisted conformal causal inference for randomized trials with missing",
+    "summary": "Unstructured text is increasingly available in randomized trials but is rarely used in standard analyses, largely because it cannot be directly incorporated into conventional regression models. Motivated by the Brighten Study, which collected baseline text on study motivations, we develop a conformal causal inference framework",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.41200v1",
+    "date": "2026-12-26"
   }
 ]
