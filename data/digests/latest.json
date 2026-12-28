@@ -1,16 +1,5 @@
 [
   {
-    "id": "f3abd9dfeaff",
-    "tab": "learn",
-    "headline": "SAT: A SOM-Attention Transformer for Topology-Preserving and Interpretable ",
-    "summary": "Accurate prediction of student academic orientations is key to effective academic advising and individualized academic counseling. This requires models that are not only highly predictive but also produce interpretable, population-level representations of student profiles. Kohonen Self Organizing Maps (SOMs) do preserve the topology of the",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41157v1",
-    "date": "2026-12-27"
-  },
-  {
     "id": "73b3d9c2da1d",
     "tab": "learn",
     "headline": "Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic Sta",
@@ -19,7 +8,18 @@
     "colab_runnable": false,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.41272v1",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
+  },
+  {
+    "id": "f3abd9dfeaff",
+    "tab": "learn",
+    "headline": "SAT: A SOM-Attention Transformer for Topology-Preserving and Interpretable ",
+    "summary": "Accurate prediction of student academic orientations is key to effective academic advising and individualized academic counseling. This requires models that are not only highly predictive but also produce interpretable, population-level representations of student profiles. Kohonen Self Organizing Maps (SOMs) do preserve the topology of the",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.41157v1",
+    "date": "2026-12-28"
   },
   {
     "id": "e8b5f79ed381",
@@ -30,7 +30,18 @@
     "colab_runnable": true,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.41131v1",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
+  },
+  {
+    "id": "876f1f75f980",
+    "tab": "learn",
+    "headline": "Show HN: Stoker – open-source LLM inference engine optimized for AMD RDNA3 ",
+    "summary": "Show HN: Stoker – open-source LLM inference engine optimized for AMD RDNA3 GPUs",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "Hacker News",
+    "source_url": "https://github.com/TimGasch/stoker",
+    "date": "2026-12-28"
   },
   {
     "id": "c65fdced01ab",
@@ -41,7 +52,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
   },
   {
     "id": "63cc90e12195",
@@ -52,18 +63,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-    "date": "2026-12-27"
-  },
-  {
-    "id": "83a753b4160c",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
-    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
   },
   {
     "id": "109261365670",
@@ -74,7 +74,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
   },
   {
     "id": "c87649611876",
@@ -85,18 +85,29 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
   },
   {
-    "id": "edc891f65132",
+    "id": "77bb3e6a0d25",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #76448: [Rust Frontend] Match Python's log stream, c",
-    "summary": "### Motivation Three differences in the Rust frontend's logs stand out next to the Python frontend's, found by running both frontends side by side on the same workload: - **Stream:** the Rust frontend always logs to stderr and ignores `VLLM_LOGGING_STREAM` and `VLLM_LOGGING_PREFIX`. Python logs to",
+    "headline": "[vllm-project/vllm] PR #77648: [Build] Bump humming-kernels to 0.1.22",
+    "summary": "### Motivation Bump `humming-kernels` from 0.1.21.post1 to [0.1.22](https://github.com/vllm-project/humming/releases/tag/v0.1.22). It fixes wrong results and load failures, and #76583 (prefer Humming over Marlin) needs it. - **FP16 overflow:** with FP16 outputs, 8-bit weights and per-channel scales, Humming narrowed the unscaled accumulator to FP16 before applying the scale,",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/76448",
-    "date": "2026-12-27"
+    "source_url": "https://github.com/vllm-project/vllm/pull/77648",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "83a753b4160c",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
+    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
+    "date": "2026-12-28"
   },
   {
     "id": "f2d3beb8f80b",
@@ -107,40 +118,7 @@
     "colab_runnable": false,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.41428v1",
-    "date": "2026-12-27"
-  },
-  {
-    "id": "909e60b1a5c9",
-    "tab": "linkedin_idea",
-    "headline": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU S",
-    "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41334v1",
-    "date": "2026-12-27"
-  },
-  {
-    "id": "50296406c24c",
-    "tab": "linkedin_idea",
-    "headline": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand",
-    "summary": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. At inference time, a sampler turns the model's predictions into text, typically by simulating a probability-flow ODE. However, even accurate integration can produce incompatible combinations of individually plausible tokens",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41338v1",
-    "date": "2026-12-27"
-  },
-  {
-    "id": "05e15f00eda1",
-    "tab": "linkedin_idea",
-    "headline": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstenti",
-    "summary": "An AI agent may plan offline without current authority to invoke tools. We study sound authorization under stale policy state using timebounded, authority-enforced predicate commitments (policy leases), not cached verdicts. Budgeted lease selection maximizes weighted certifiable ALLOW and DENY decisions under a flexibility floor; this",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41317v1",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
   },
   {
     "id": "6faca7e59f3b",
@@ -151,17 +129,50 @@
     "colab_runnable": false,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.41400v1",
-    "date": "2026-12-27"
+    "date": "2026-12-28"
   },
   {
-    "id": "5b2ccfa473a2",
+    "id": "909e60b1a5c9",
     "tab": "linkedin_idea",
-    "headline": "Improving Plasticity in Continual Reinforcement Learning via Orthogonal Equ",
-    "summary": "In continual reinforcement learning (CRL), an agent's ability to learn new tasks can gradually decline as training progresses, a phenomenon known as loss of plasticity. Recent studies have explored orthogonal regularization to mitigate this decline. However, our analysis of several such methods reveals a trade-off",
+    "headline": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU S",
+    "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41191v1",
-    "date": "2026-12-27"
+    "source_url": "https://arxiv.org/abs/2612.41334v1",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "05e15f00eda1",
+    "tab": "linkedin_idea",
+    "headline": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstenti",
+    "summary": "An AI agent may plan offline without current authority to invoke tools. We study sound authorization under stale policy state using timebounded, authority-enforced predicate commitments (policy leases), not cached verdicts. Budgeted lease selection maximizes weighted certifiable ALLOW and DENY decisions under a flexibility floor; this",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.41317v1",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "50296406c24c",
+    "tab": "linkedin_idea",
+    "headline": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand",
+    "summary": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. At inference time, a sampler turns the model's predictions into text, typically by simulating a probability-flow ODE. However, even accurate integration can produce incompatible combinations of individually plausible tokens",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.41338v1",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "2f3e7c8dffc5",
+    "tab": "linkedin_idea",
+    "headline": "Expanders meet expressivity -- universal approximation and depth separation",
+    "summary": "How sparse can a subnetwork be while preserving universal approximation at the minimum width of a dense ReLU network? Expanders are natural candidates for designing such sparse architectures because they allow every input to reach every output in logarithmic depth, even at constant degree. We",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.41170v1",
+    "date": "2026-12-28"
   }
 ]
