@@ -8,7 +8,7 @@
     "colab_runnable": false,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.41272v1",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   {
     "id": "f3abd9dfeaff",
@@ -19,7 +19,7 @@
     "colab_runnable": true,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.41157v1",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   {
     "id": "e8b5f79ed381",
@@ -30,7 +30,7 @@
     "colab_runnable": true,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.41131v1",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   {
     "id": "876f1f75f980",
@@ -41,7 +41,7 @@
     "colab_runnable": false,
     "source_name": "Hacker News",
     "source_url": "https://github.com/TimGasch/stoker",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   {
     "id": "c65fdced01ab",
@@ -52,7 +52,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   {
     "id": "63cc90e12195",
@@ -63,40 +63,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-    "date": "2026-12-28"
-  },
-  {
-    "id": "109261365670",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.33.0rc3: v0.33.0",
-    "summary": "# v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursive Flint (40B MoE, 2.5B active) (#62938), Muse Spark Open (#61879), Step-5 Preview (#61727,",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-12-28"
-  },
-  {
-    "id": "c87649611876",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.34.0: v0.34.0",
-    "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-12-28"
-  },
-  {
-    "id": "77bb3e6a0d25",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #77648: [Build] Bump humming-kernels to 0.1.22",
-    "summary": "### Motivation Bump `humming-kernels` from 0.1.21.post1 to [0.1.22](https://github.com/vllm-project/humming/releases/tag/v0.1.22). It fixes wrong results and load failures, and #76583 (prefer Humming over Marlin) needs it. - **FP16 overflow:** with FP16 outputs, 8-bit weights and per-channel scales, Humming narrowed the unscaled accumulator to FP16 before applying the scale,",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/77648",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   {
     "id": "83a753b4160c",
@@ -107,29 +74,40 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   {
-    "id": "f2d3beb8f80b",
-    "tab": "linkedin_idea",
-    "headline": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
-    "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41428v1",
-    "date": "2026-12-28"
+    "id": "109261365670",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.33.0rc3: v0.33.0",
+    "summary": "# v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursive Flint (40B MoE, 2.5B active) (#62938), Muse Spark Open (#61879), Step-5 Preview (#61727,",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
+    "date": "2026-12-29"
   },
   {
-    "id": "6faca7e59f3b",
-    "tab": "linkedin_idea",
-    "headline": "Improved Analysis of Stein Variational Gradient Descent",
-    "summary": "Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting updates. Existing convergence analyses of SVGD can broadly be divided into two regimes: Mean-Field SVGD, which studies the population (infinite-particle) limit",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "id": "c87649611876",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.34.0: v0.34.0",
+    "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "64f5f9044a53",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #71836: [Feature][AuxOutput] Return routed experts w",
+    "summary": "**Title:** [Feature][AuxOutput] Return routed experts with prefill context parallelism ## Overview Allow `--enable-return-routed-experts` / `AuxOutputConfig` with prefill context parallelism (PCP > 1) in Model Runner V2, for DP = 1 and DP > 1, with and without expert parallelism, and for both inline and object",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41400v1",
-    "date": "2026-12-28"
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/71836",
+    "date": "2026-12-29"
   },
   {
     "id": "909e60b1a5c9",
@@ -140,7 +118,29 @@
     "colab_runnable": false,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.41334v1",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
+  },
+  {
+    "id": "f2d3beb8f80b",
+    "tab": "linkedin_idea",
+    "headline": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+    "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.41428v1",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "6faca7e59f3b",
+    "tab": "linkedin_idea",
+    "headline": "Improved Analysis of Stein Variational Gradient Descent",
+    "summary": "Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting updates. Existing convergence analyses of SVGD can broadly be divided into two regimes: Mean-Field SVGD, which studies the population (infinite-particle) limit",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.41400v1",
+    "date": "2026-12-29"
   },
   {
     "id": "05e15f00eda1",
@@ -151,7 +151,7 @@
     "colab_runnable": false,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.41317v1",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   {
     "id": "50296406c24c",
@@ -162,17 +162,17 @@
     "colab_runnable": false,
     "source_name": "arXiv",
     "source_url": "https://arxiv.org/abs/2612.41338v1",
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   {
-    "id": "2f3e7c8dffc5",
+    "id": "5b2ccfa473a2",
     "tab": "linkedin_idea",
-    "headline": "Expanders meet expressivity -- universal approximation and depth separation",
-    "summary": "How sparse can a subnetwork be while preserving universal approximation at the minimum width of a dense ReLU network? Expanders are natural candidates for designing such sparse architectures because they allow every input to reach every output in logarithmic depth, even at constant degree. We",
+    "headline": "Improving Plasticity in Continual Reinforcement Learning via Orthogonal Equ",
+    "summary": "In continual reinforcement learning (CRL), an agent's ability to learn new tasks can gradually decline as training progresses, a phenomenon known as loss of plasticity. Recent studies have explored orthogonal regularization to mitigate this decline. However, our analysis of several such methods reveals a trade-off",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41170v1",
-    "date": "2026-12-28"
+    "source_url": "https://arxiv.org/abs/2612.41191v1",
+    "date": "2026-12-29"
   }
 ]
