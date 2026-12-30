@@ -1,58 +1,25 @@
 [
   {
-    "id": "73b3d9c2da1d",
+    "id": "ea88e2ea2272",
     "tab": "learn",
-    "headline": "Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic Sta",
-    "summary": "Comprehensive traffic state awareness is essential for modern transportation management, yet full sensor coverage across urban transportation systems remains impractical due to cost constraints. To bridge this gap, this study targets zero-shot urban traffic state inference for unseen nodes lacking detector deployment by proposing a",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41272v1",
-    "date": "2026-12-29"
-  },
-  {
-    "id": "f3abd9dfeaff",
-    "tab": "learn",
-    "headline": "SAT: A SOM-Attention Transformer for Topology-Preserving and Interpretable ",
-    "summary": "Accurate prediction of student academic orientations is key to effective academic advising and individualized academic counseling. This requires models that are not only highly predictive but also produce interpretable, population-level representations of student profiles. Kohonen Self Organizing Maps (SOMs) do preserve the topology of the",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41157v1",
-    "date": "2026-12-29"
-  },
-  {
-    "id": "e8b5f79ed381",
-    "tab": "learn",
-    "headline": "How Transformers Learn the Semantic Structure of Language: Compositionality",
-    "summary": "We establish conditions under which a causal transformer, trained to predict the next token, reproduces in its computations the hierarchy of semantic operations of a language. The same semantic unit may enter into various patterns of higher order; in the network, this relation corresponds to",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41131v1",
-    "date": "2026-12-29"
-  },
-  {
-    "id": "876f1f75f980",
-    "tab": "learn",
-    "headline": "Show HN: Stoker – open-source LLM inference engine optimized for AMD RDNA3 ",
-    "summary": "Show HN: Stoker – open-source LLM inference engine optimized for AMD RDNA3 GPUs",
+    "headline": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
+    "summary": "Hey Hacker News! We wanted to share a project we&#x27;ve been working on for the past few months that we recently officially open-sourced (AGPL-3.0).My colleague and I kept finding ourselves in the same couple of conversations regarding AI visibility, governance and cost-control: so we started",
     "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "Hacker News",
-    "source_url": "https://github.com/TimGasch/stoker",
-    "date": "2026-12-29"
+    "source_url": "https://github.com/Ixway-Labs/ixway",
+    "date": "2026-12-30"
   },
   {
-    "id": "c65fdced01ab",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.36.0: v0.36.0",
-    "summary": "# v0.36.0 ## Highlights This release features 1,055 commits from 427 contributors (107 new)! * **New models & multimodal support**: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes (#71659, #71866, #60650, #74366); Amazon-FMR Ergo on NVIDIA and",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
-    "date": "2026-12-29"
+    "id": "ef50abda422b",
+    "tab": "learn",
+    "headline": "Show HN: Nimblechonk-Mistral 5 Nano, lossless 150/3k TPS d/p, 5070 Ti, 32GB",
+    "summary": "Hi guys! I built nimblechonk, an inference engine which can hit (up to!) 200 tps and 3,400 tps on decode and prefill respectively on my poor consumer hardware consisting of a meager 5070 Ti and 32GB of DDR5. Well, an NVMe SSD and a 9900X",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "Hacker News",
+    "source_url": "https://github.com/hamb1y/nimblechonk",
+    "date": "2026-12-30"
   },
   {
     "id": "63cc90e12195",
@@ -63,29 +30,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-    "date": "2026-12-29"
-  },
-  {
-    "id": "83a753b4160c",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
-    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2026-12-29"
-  },
-  {
-    "id": "109261365670",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.33.0rc3: v0.33.0",
-    "summary": "# v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursive Flint (40B MoE, 2.5B active) (#62938), Muse Spark Open (#61879), Step-5 Preview (#61727,",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
     "id": "c87649611876",
@@ -96,83 +41,116 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
-    "id": "64f5f9044a53",
+    "id": "c65fdced01ab",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #71836: [Feature][AuxOutput] Return routed experts w",
-    "summary": "**Title:** [Feature][AuxOutput] Return routed experts with prefill context parallelism ## Overview Allow `--enable-return-routed-experts` / `AuxOutputConfig` with prefill context parallelism (PCP > 1) in Model Runner V2, for DP = 1 and DP > 1, with and without expert parallelism, and for both inline and object",
+    "headline": "[vllm-project/vllm] Release v0.36.0: v0.36.0",
+    "summary": "# v0.36.0 ## Highlights This release features 1,055 commits from 427 contributors (107 new)! * **New models & multimodal support**: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes (#71659, #71866, #60650, #74366); Amazon-FMR Ergo on NVIDIA and",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "109261365670",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.33.0rc3: v0.33.0",
+    "summary": "# v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursive Flint (40B MoE, 2.5B active) (#62938), Muse Spark Open (#61879), Step-5 Preview (#61727,",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "83a753b4160c",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.32.0: v0.32.0",
+    "summary": "# v0.32.0 ## Highlights This release features 814 commits from 363 contributors (121 new)! * **Structured decisions and generic parsers**: the new `POST /v1/systemone` endpoint answers `choice`, `noul` and `score` questions over a structured state (#59299), is served by default (#60677, #60696), and also runs",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "ec529d8b5b75",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #77746: [Model][DSv4.1] Remove dead Hopper and Amper",
+    "summary": "### Motivation This PR simply removes the dead kernels introduced by #66497. The equivalent part has been accepted by #71811 and these kernels duplicate [FlashMLA#31](https://github.com/vllm-project/FlashMLA/pull/31). ### Modifications Simply removing dead code. No new feature for this PR. The tests are copied from #71811. ### Result",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/71836",
-    "date": "2026-12-29"
+    "source_url": "https://github.com/vllm-project/vllm/pull/77746",
+    "date": "2026-12-30"
   },
   {
-    "id": "909e60b1a5c9",
+    "id": "69e2804a2667",
     "tab": "linkedin_idea",
-    "headline": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU S",
-    "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when",
+    "headline": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+    "summary": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, running",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41334v1",
-    "date": "2026-12-29"
+    "source_url": "https://arxiv.org/abs/2612.45343v1",
+    "date": "2026-12-30"
   },
   {
-    "id": "f2d3beb8f80b",
+    "id": "643af2c2111e",
     "tab": "linkedin_idea",
-    "headline": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
-    "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while",
+    "headline": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+    "summary": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41428v1",
-    "date": "2026-12-29"
+    "source_url": "https://arxiv.org/abs/2612.45373v1",
+    "date": "2026-12-30"
   },
   {
-    "id": "6faca7e59f3b",
+    "id": "2be130c344a9",
     "tab": "linkedin_idea",
-    "headline": "Improved Analysis of Stein Variational Gradient Descent",
-    "summary": "Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting updates. Existing convergence analyses of SVGD can broadly be divided into two regimes: Mean-Field SVGD, which studies the population (infinite-particle) limit",
+    "headline": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Spa",
+    "summary": "Machine-learned force fields (MLFFs) have substantially reduced the cost of predicting quantum-mechanical forces, yet molecular dynamics remains limited by the need for sequential femtosecond integration steps. Here, we show that the same static datasets used to train general-purpose MLFFs suffice to train a transferable, large-timestep",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41400v1",
-    "date": "2026-12-29"
+    "source_url": "https://arxiv.org/abs/2612.45361v1",
+    "date": "2026-12-30"
   },
   {
-    "id": "05e15f00eda1",
+    "id": "e26ba66c86db",
     "tab": "linkedin_idea",
-    "headline": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstenti",
-    "summary": "An AI agent may plan offline without current authority to invoke tools. We study sound authorization under stale policy state using timebounded, authority-enforced predicate commitments (policy leases), not cached verdicts. Budgeted lease selection maximizes weighted certifiable ALLOW and DENY decisions under a flexibility floor; this",
+    "headline": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
+    "summary": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restricting the drafter to a local window bounds both costs but",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.45354v1",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "7dfecd6a52f2",
+    "tab": "linkedin_idea",
+    "headline": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Mu",
+    "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41317v1",
-    "date": "2026-12-29"
+    "source_url": "https://arxiv.org/abs/2612.45387v1",
+    "date": "2026-12-30"
   },
   {
-    "id": "50296406c24c",
+    "id": "6a67bce972a3",
     "tab": "linkedin_idea",
-    "headline": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand",
-    "summary": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. At inference time, a sampler turns the model's predictions into text, typically by simulating a probability-flow ODE. However, even accurate integration can produce incompatible combinations of individually plausible tokens",
+    "headline": "The Bit Complexity of Leader Election on Oriented Rings",
+    "summary": "How many bits are needed to elect a leader deterministically on an asynchronous oriented ring? For a ring of $n$ processes with distinct identifiers from $\\{1,\\ldots,M\\}$, the classical algorithm of Hirschberg and Sinclair (Communications of the ACM 1980) uses $O(n\\log n\\log M)$ bits. Dinitz, Moran,",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41338v1",
-    "date": "2026-12-29"
-  },
-  {
-    "id": "5b2ccfa473a2",
-    "tab": "linkedin_idea",
-    "headline": "Improving Plasticity in Continual Reinforcement Learning via Orthogonal Equ",
-    "summary": "In continual reinforcement learning (CRL), an agent's ability to learn new tasks can gradually decline as training progresses, a phenomenon known as loss of plasticity. Recent studies have explored orthogonal regularization to mitigate this decline. However, our analysis of several such methods reveals a trade-off",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.41191v1",
-    "date": "2026-12-29"
+    "source_url": "https://arxiv.org/abs/2612.45251v1",
+    "date": "2026-12-30"
   }
 ]
