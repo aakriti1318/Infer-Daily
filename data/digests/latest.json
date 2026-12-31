@@ -1,5 +1,16 @@
 [
   {
+    "id": "03dcf5ffd5cd",
+    "tab": "learn",
+    "headline": "Show HN: LLM Inference on a VAX",
+    "summary": "I&#x27;d been wondering how far back in computer history it would have been plausible for someone to invent the LLM concept, given available hardware. Over the Thanksgiving holiday I resurrected my VAX (a little one: Vaxstation 4000) and gave Claude a VMS login. It was",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "Hacker News",
+    "source_url": "https://github.com/dboreham/vaxllm",
+    "date": "2026-12-31"
+  },
+  {
     "id": "ea88e2ea2272",
     "tab": "learn",
     "headline": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
@@ -8,40 +19,7 @@
     "colab_runnable": false,
     "source_name": "Hacker News",
     "source_url": "https://github.com/Ixway-Labs/ixway",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "ef50abda422b",
-    "tab": "learn",
-    "headline": "Show HN: Nimblechonk-Mistral 5 Nano, lossless 150/3k TPS d/p, 5070 Ti, 32GB",
-    "summary": "Hi guys! I built nimblechonk, an inference engine which can hit (up to!) 200 tps and 3,400 tps on decode and prefill respectively on my poor consumer hardware consisting of a meager 5070 Ti and 32GB of DDR5. Well, an NVMe SSD and a 9900X",
-    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "Hacker News",
-    "source_url": "https://github.com/hamb1y/nimblechonk",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "63cc90e12195",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.35.0: v0.35.0",
-    "summary": "# v0.35.0 ## Highlights This release features 1709 commits from 571 contributors (193 new)! * **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685, #66027, #68701);",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "c87649611876",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.34.0: v0.34.0",
-    "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   {
     "id": "c65fdced01ab",
@@ -52,7 +30,29 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
+  },
+  {
+    "id": "c87649611876",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.34.0: v0.34.0",
+    "summary": "# v0.34.0 **1,061 commits from 412 contributors (120 new).** Thank you! ## TL;DR - **10 new models** (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) - **Extensible KV cache is on by default:** vLLM sizes the KV cache from memory actually free after warmup, so most",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "63cc90e12195",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.35.0: v0.35.0",
+    "summary": "# v0.35.0 ## Highlights This release features 1709 commits from 571 contributors (193 new)! * **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685, #66027, #68701);",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "date": "2026-12-31"
   },
   {
     "id": "109261365670",
@@ -63,7 +63,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   {
     "id": "83a753b4160c",
@@ -74,83 +74,83 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   },
   {
-    "id": "ec529d8b5b75",
+    "id": "e667ac631381",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #77746: [Model][DSv4.1] Remove dead Hopper and Amper",
-    "summary": "### Motivation This PR simply removes the dead kernels introduced by #66497. The equivalent part has been accepted by #71811 and these kernels duplicate [FlashMLA#31](https://github.com/vllm-project/FlashMLA/pull/31). ### Modifications Simply removing dead code. No new feature for this PR. The tests are copied from #71811. ### Result",
+    "headline": "[vllm-project/vllm] PR #75182: [Bugfix][Model] Load Qwen3.5 pooling checkpo",
+    "summary": "### Motivation Fixes #74900. Two things stop Qwen3.5 classification and embedding checkpoints saved by Transformers from loading: 1. Transformers names the text-only classes `Qwen3_5TextModel` and `Qwen3_5TextForSequenceClassification`, but vLLM registers the text-only model as `Qwen3_5ForCausalLM`. `_normalize_arch` finds no base to convert from, so they fall back",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
+    "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/77746",
-    "date": "2026-12-30"
+    "source_url": "https://github.com/vllm-project/vllm/pull/75182",
+    "date": "2026-12-31"
   },
   {
-    "id": "69e2804a2667",
+    "id": "7917f86fd15a",
     "tab": "linkedin_idea",
-    "headline": "Constant Share: Compute-Optimal Recursive Self-Improvement",
-    "summary": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, running",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.45343v1",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "643af2c2111e",
-    "tab": "linkedin_idea",
-    "headline": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
-    "summary": "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.45373v1",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "2be130c344a9",
-    "tab": "linkedin_idea",
-    "headline": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Spa",
-    "summary": "Machine-learned force fields (MLFFs) have substantially reduced the cost of predicting quantum-mechanical forces, yet molecular dynamics remains limited by the need for sequential femtosecond integration steps. Here, we show that the same static datasets used to train general-purpose MLFFs suffice to train a transferable, large-timestep",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.45361v1",
-    "date": "2026-12-30"
-  },
-  {
-    "id": "e26ba66c86db",
-    "tab": "linkedin_idea",
-    "headline": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
-    "summary": "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restricting the drafter to a local window bounds both costs but",
+    "headline": "Trojan Workers in Decentralized LLM Inference",
+    "summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.45354v1",
-    "date": "2026-12-30"
+    "source_url": "https://arxiv.org/abs/2612.47153v1",
+    "date": "2026-12-31"
   },
   {
-    "id": "7dfecd6a52f2",
+    "id": "80637f8511df",
     "tab": "linkedin_idea",
-    "headline": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Mu",
-    "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint",
+    "headline": "Democratizing AI Safety Training: A Framework for Federated Inference Guard",
+    "summary": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained centrally",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.45387v1",
-    "date": "2026-12-30"
+    "source_url": "https://arxiv.org/abs/2612.47121v1",
+    "date": "2026-12-31"
   },
   {
-    "id": "6a67bce972a3",
+    "id": "bfcb9b7d5894",
     "tab": "linkedin_idea",
-    "headline": "The Bit Complexity of Leader Election on Oriented Rings",
-    "summary": "How many bits are needed to elect a leader deterministically on an asynchronous oriented ring? For a ring of $n$ processes with distinct identifiers from $\\{1,\\ldots,M\\}$, the classical algorithm of Hirschberg and Sinclair (Communications of the ACM 1980) uses $O(n\\log n\\log M)$ bits. Dinitz, Moran,",
+    "headline": "Neural networks in contact geometry",
+    "summary": "This article introduces contact neural nets (ContNN) and proves they satisfy the universal approximation theorem in the space of (co-orientation preserving) contactomorphisms of $\\R^{2n+1}.$ It suffices to use two types of contact layers, each with a single hidden neuron (a fixed nonaffine single-variable function between",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.47119v1",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "07ec2fd3820b",
+    "tab": "linkedin_idea",
+    "headline": "Toner: Improving Muon and AdamW with Input Geometry",
+    "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.45251v1",
-    "date": "2026-12-30"
+    "source_url": "https://arxiv.org/abs/2612.47176v1",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "b1ee01e09c4c",
+    "tab": "linkedin_idea",
+    "headline": "ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration",
+    "summary": "The AI-RAN paradigm envisions shared \\gpu infrastructure concurrently serving \\gls{ran} and \\gls{ai} workloads, unlocking new revenue streams and improving resource utilization. However, unregulated \\gpu sharing can compromise \\gls{ran} reliability, while strict partitioning wastes resources. To address this challenge, we present \\name, a full-stack resource management",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.47152v1",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "d87900492703",
+    "tab": "linkedin_idea",
+    "headline": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing i",
+    "summary": "This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments. In the proposed architecture, selected users act as edge servers (SEs)",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.47113v1",
+    "date": "2026-12-31"
   }
 ]
