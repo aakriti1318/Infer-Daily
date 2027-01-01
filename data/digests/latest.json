@@ -1,5 +1,16 @@
 [
   {
+    "id": "86bd023b0c73",
+    "tab": "learn",
+    "headline": "Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated",
+    "summary": "Hi HN,I&#x27;ve released version 0.4.0 of my 3D modeler which I discussed last time in https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47638498.There are two main desktop platforms supported - macOS and Windows, with tentative support for Ubuntu Linux (Ubuntu 26.04 LTS for x64).If you&#x27;d skip the homepage the download can be",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "Hacker News",
+    "source_url": "https://www.adashape.com",
+    "date": "2027-01-01"
+  },
+  {
     "id": "03dcf5ffd5cd",
     "tab": "learn",
     "headline": "Show HN: LLM Inference on a VAX",
@@ -8,18 +19,7 @@
     "colab_runnable": false,
     "source_name": "Hacker News",
     "source_url": "https://github.com/dboreham/vaxllm",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "ea88e2ea2272",
-    "tab": "learn",
-    "headline": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
-    "summary": "Hey Hacker News! We wanted to share a project we&#x27;ve been working on for the past few months that we recently officially open-sourced (AGPL-3.0).My colleague and I kept finding ourselves in the same couple of conversations regarding AI visibility, governance and cost-control: so we started",
-    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "Hacker News",
-    "source_url": "https://github.com/Ixway-Labs/ixway",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
   },
   {
     "id": "c65fdced01ab",
@@ -30,7 +30,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
   },
   {
     "id": "c87649611876",
@@ -41,7 +41,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
   },
   {
     "id": "63cc90e12195",
@@ -52,7 +52,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
   },
   {
     "id": "109261365670",
@@ -63,7 +63,18 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
+  },
+  {
+    "id": "aeff1aae0f88",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #57506: [Test][KV Offload] Keep CPU rows alive after",
+    "summary": "### Motivation The original bug in this PR is gone on current `main`. Store and load handlers used to share one mutable `cpu_tensors` list, so shutting down one handler could drop the other handler's tensor references. `#72818` moved CPU tensor ownership to `LocalCPUEndpoint`: handlers now",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/57506",
+    "date": "2027-01-01"
   },
   {
     "id": "83a753b4160c",
@@ -74,83 +85,72 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2026-12-31"
+    "date": "2027-01-01"
   },
   {
-    "id": "e667ac631381",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #75182: [Bugfix][Model] Load Qwen3.5 pooling checkpo",
-    "summary": "### Motivation Fixes #74900. Two things stop Qwen3.5 classification and embedding checkpoints saved by Transformers from loading: 1. Transformers names the text-only classes `Qwen3_5TextModel` and `Qwen3_5TextForSequenceClassification`, but vLLM registers the text-only model as `Qwen3_5ForCausalLM`. `_normalize_arch` finds no base to convert from, so they fall back",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/75182",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "7917f86fd15a",
+    "id": "6656becb948e",
     "tab": "linkedin_idea",
-    "headline": "Trojan Workers in Decentralized LLM Inference",
-    "summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker",
+    "headline": "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of S",
+    "summary": "Top-1 mixture-of-experts routers are commonly regularized by the Switch auxiliary loss $L_{\\rm sw}=N\\sum_i f_iP_i$, which couples hard expert frequencies $f$ with mean soft routing probabilities $P$. It is widely believed that the loss attains its minimum value of 1 under uniform routing. We show that",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.47153v1",
-    "date": "2026-12-31"
+    "source_url": "https://arxiv.org/abs/2612.49105v1",
+    "date": "2027-01-01"
   },
   {
-    "id": "80637f8511df",
+    "id": "b93c76506da9",
     "tab": "linkedin_idea",
-    "headline": "Democratizing AI Safety Training: A Framework for Federated Inference Guard",
-    "summary": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained centrally",
+    "headline": "Loocas: a skillful small looped neural network for global weather forecasti",
+    "summary": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.47121v1",
-    "date": "2026-12-31"
+    "source_url": "https://arxiv.org/abs/2612.49145v1",
+    "date": "2027-01-01"
   },
   {
-    "id": "bfcb9b7d5894",
+    "id": "a3dfea8308bd",
     "tab": "linkedin_idea",
-    "headline": "Neural networks in contact geometry",
-    "summary": "This article introduces contact neural nets (ContNN) and proves they satisfy the universal approximation theorem in the space of (co-orientation preserving) contactomorphisms of $\\R^{2n+1}.$ It suffices to use two types of contact layers, each with a single hidden neuron (a fixed nonaffine single-variable function between",
+    "headline": "Learning When to Forget at Long Contexts",
+    "summary": "Decay-based position encodings such as ALiBi and FoX favor nearby tokens by down-weighting distant ones. This recency bias aids language modeling and extrapolation beyond the training length, where rotation-based encodings such as RoPE fail. However, this bias also makes the model forget distant information, hurting",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.49109v1",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "bcf6472083d8",
+    "tab": "linkedin_idea",
+    "headline": "In-context calibration enables universal motor decoding across individuals,",
+    "summary": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes. Here",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.49156v1",
+    "date": "2027-01-01"
+  },
+  {
+    "id": "e028686bbd94",
+    "tab": "linkedin_idea",
+    "headline": "Boosting FP64 Linear Algebra on Intel Xeon with AMX via the Ozaki-II Scheme",
+    "summary": "Dense linear algebra on Intel Xeon processors has long relied on AVX-512 for double-precision (FP64) arithmetic. A dual-socket server with two 32-core Xeon Gold 6548Y+ processors peaks at 5.12 TFLOPS at the base clock, of which oneMKL sustains 4.05 TFLOPS at order 16k. Since Sapphire",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.47119v1",
-    "date": "2026-12-31"
+    "source_url": "https://arxiv.org/abs/2612.49098v1",
+    "date": "2027-01-01"
   },
   {
-    "id": "07ec2fd3820b",
+    "id": "2798ef1740f5",
     "tab": "linkedin_idea",
-    "headline": "Toner: Improving Muon and AdamW with Input Geometry",
-    "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that",
+    "headline": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diff",
+    "summary": "Continuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement. However, in blockwise generation, waiting for each block to finish all $T$ refinement steps before starting the next limits decoding speed, while shortcuts that skip steps or",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.47176v1",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "b1ee01e09c4c",
-    "tab": "linkedin_idea",
-    "headline": "ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration",
-    "summary": "The AI-RAN paradigm envisions shared \\gpu infrastructure concurrently serving \\gls{ran} and \\gls{ai} workloads, unlocking new revenue streams and improving resource utilization. However, unregulated \\gpu sharing can compromise \\gls{ran} reliability, while strict partitioning wastes resources. To address this challenge, we present \\name, a full-stack resource management",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.47152v1",
-    "date": "2026-12-31"
-  },
-  {
-    "id": "d87900492703",
-    "tab": "linkedin_idea",
-    "headline": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing i",
-    "summary": "This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments. In the proposed architecture, selected users act as edge servers (SEs)",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.47113v1",
-    "date": "2026-12-31"
+    "source_url": "https://arxiv.org/abs/2612.49068v1",
+    "date": "2027-01-01"
   }
 ]
