@@ -1,5 +1,60 @@
 [
   {
+    "id": "858fda9de577",
+    "tab": "learn",
+    "headline": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Suf",
+    "summary": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.51117v1",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "9cc8f3f6c3ee",
+    "tab": "learn",
+    "headline": "Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Dis",
+    "summary": "Attention-FFN disaggregation (AFD) serves mixture-of-experts (MoE) models by partitioning attention and feed-forward network (FFN) execution onto separate GPU pools. In every MoE layer, activations traverse the network to the FFN pool, and expert outputs return. Most prior activation-compression schemes either compress only the forward path",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.50965v1",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "aec83d532f2d",
+    "tab": "learn",
+    "headline": "Understanding the Principles and Techniques of Efficient LLM Inference",
+    "summary": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.51084v1",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "fc6a5538f610",
+    "tab": "learn",
+    "headline": "Show HN: I made an improved octave clone using OSS projects for TDD",
+    "summary": "A few weeks ago someone asked me about porting some scientific library from matlab to python.I ended up porting a matlab clone to the library instead.Starting with EigenLab, a header-only C++ octave-ish&#x2F;matlab-ish expression parser for libeigen - https:&#x2F;&#x2F;libeigen.gitlab.io&#x2F;, I just started by getting test cases",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "Hacker News",
+    "source_url": "https://michaeltesch.com/blog/eigenkleid/",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "dbe56cd072f0",
+    "tab": "learn",
+    "headline": "How Hungry Is AI? Benchmarking Energy, Water, Carbon Footprint of LLM Infer",
+    "summary": "How Hungry Is AI? Benchmarking Energy, Water, Carbon Footprint of LLM Inference",
+    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
+    "colab_runnable": false,
+    "source_name": "Hacker News",
+    "source_url": "https://cacm.acm.org/research/how-hungry-is-ai-benchmarking-energy-water-and-carbon-footprint-of-llm-inference/",
+    "date": "2027-01-02"
+  },
+  {
     "id": "86bd023b0c73",
     "tab": "learn",
     "headline": "Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated",
@@ -8,29 +63,7 @@
     "colab_runnable": true,
     "source_name": "Hacker News",
     "source_url": "https://www.adashape.com",
-    "date": "2027-01-01"
-  },
-  {
-    "id": "03dcf5ffd5cd",
-    "tab": "learn",
-    "headline": "Show HN: LLM Inference on a VAX",
-    "summary": "I&#x27;d been wondering how far back in computer history it would have been plausible for someone to invent the LLM concept, given available hardware. Over the Thanksgiving holiday I resurrected my VAX (a little one: Vaxstation 4000) and gave Claude a VMS login. It was",
-    "why_it_matters": "Key development in Hacker News impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "Hacker News",
-    "source_url": "https://github.com/dboreham/vaxllm",
-    "date": "2027-01-01"
-  },
-  {
-    "id": "c65fdced01ab",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.36.0: v0.36.0",
-    "summary": "# v0.36.0 ## Highlights This release features 1,055 commits from 427 contributors (107 new)! * **New models & multimodal support**: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes (#71659, #71866, #60650, #74366); Amazon-FMR Ergo on NVIDIA and",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": true,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   {
     "id": "c87649611876",
@@ -41,7 +74,7 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   {
     "id": "63cc90e12195",
@@ -52,29 +85,18 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   {
-    "id": "109261365670",
+    "id": "c65fdced01ab",
     "tab": "trending",
-    "headline": "[vllm-project/vllm] Release v0.33.0rc3: v0.33.0",
-    "summary": "# v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursive Flint (40B MoE, 2.5B active) (#62938), Muse Spark Open (#61879), Step-5 Preview (#61727,",
+    "headline": "[vllm-project/vllm] Release v0.36.0: v0.36.0",
+    "summary": "# v0.36.0 ## Highlights This release features 1,055 commits from 427 contributors (107 new)! * **New models & multimodal support**: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes (#71659, #71866, #60650, #74366); Amazon-FMR Ergo on NVIDIA and",
     "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
-    "date": "2027-01-01"
-  },
-  {
-    "id": "aeff1aae0f88",
-    "tab": "trending",
-    "headline": "[vllm-project/vllm] PR #57506: [Test][KV Offload] Keep CPU rows alive after",
-    "summary": "### Motivation The original bug in this PR is gone on current `main`. Store and load handlers used to share one mutable `cpu_tensors` list, so shutting down one handler could drop the other handler's tensor references. `#72818` moved CPU tensor ownership to `LocalCPUEndpoint`: handlers now",
-    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "GitHub: vllm-project/vllm",
-    "source_url": "https://github.com/vllm-project/vllm/pull/57506",
-    "date": "2027-01-01"
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+    "date": "2027-01-02"
   },
   {
     "id": "83a753b4160c",
@@ -85,72 +107,94 @@
     "colab_runnable": true,
     "source_name": "GitHub: vllm-project/vllm",
     "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.32.0",
-    "date": "2027-01-01"
+    "date": "2027-01-02"
   },
   {
-    "id": "6656becb948e",
+    "id": "109261365670",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] Release v0.33.0rc3: v0.33.0",
+    "summary": "# v0.33.0 ## Highlights This release features 927 commits from 389 contributors (122 new)! * **New models**: Reflection Beam-1.0 (501B MoE, 23B active) with its DFlash2 drafter (#62074), Yandex AliceAI-Foundation-80B-A3B (#57963), Recursive Flint (40B MoE, 2.5B active) (#62938), Muse Spark Open (#61879), Step-5 Preview (#61727,",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "781720045c46",
+    "tab": "trending",
+    "headline": "[vllm-project/vllm] PR #77406: [Bugfix][Core] Skip the decode step in admis",
+    "summary": "### Motivation With speculative decoding, full-sequence admission (`scheduler_reserve_full_isl`, on by default) counts the first decode step after the prefill: `1 + num_spec_tokens + num_lookahead_tokens` slots (#75724). A request whose prefill samples its last token (`max_tokens=1`, or a resumed request with one token left) never runs",
+    "why_it_matters": "Key development in GitHub: vllm-project/vllm impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "GitHub: vllm-project/vllm",
+    "source_url": "https://github.com/vllm-project/vllm/pull/77406",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "23aa2e6d35d8",
     "tab": "linkedin_idea",
-    "headline": "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of S",
-    "summary": "Top-1 mixture-of-experts routers are commonly regularized by the Switch auxiliary loss $L_{\\rm sw}=N\\sum_i f_iP_i$, which couples hard expert frequencies $f$ with mean soft routing probabilities $P$. It is widely believed that the loss attains its minimum value of 1 under uniform routing. We show that",
+    "headline": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Con",
+    "summary": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two intertwined contributions. First, we prove the Zero-Reward-Free-Bias",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.49105v1",
-    "date": "2027-01-01"
+    "source_url": "https://arxiv.org/abs/2612.51113v1",
+    "date": "2027-01-02"
   },
   {
-    "id": "b93c76506da9",
+    "id": "43e43c293d47",
     "tab": "linkedin_idea",
-    "headline": "Loocas: a skillful small looped neural network for global weather forecasti",
-    "summary": "A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of",
+    "headline": "High-dimensional Bayesian Inversion with Black-box Simulators",
+    "summary": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-the-art derivative-based Bayesian inference techniques such as advanced MCMC methods,",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.49145v1",
-    "date": "2027-01-01"
+    "source_url": "https://arxiv.org/abs/2612.51164v1",
+    "date": "2027-01-02"
   },
   {
-    "id": "a3dfea8308bd",
+    "id": "66ca2bff0f9d",
     "tab": "linkedin_idea",
-    "headline": "Learning When to Forget at Long Contexts",
-    "summary": "Decay-based position encodings such as ALiBi and FoX favor nearby tokens by down-weighting distant ones. This recency bias aids language modeling and extrapolation beyond the training length, where rotation-based encodings such as RoPE fail. However, this bias also makes the model forget distant information, hurting",
+    "headline": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Sque",
+    "summary": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops.",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": false,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.49109v1",
-    "date": "2027-01-01"
+    "source_url": "https://arxiv.org/abs/2612.51096v1",
+    "date": "2027-01-02"
   },
   {
-    "id": "bcf6472083d8",
+    "id": "3c40c1d5be6a",
     "tab": "linkedin_idea",
-    "headline": "In-context calibration enables universal motor decoding across individuals,",
-    "summary": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes. Here",
-    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
-    "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.49156v1",
-    "date": "2027-01-01"
-  },
-  {
-    "id": "e028686bbd94",
-    "tab": "linkedin_idea",
-    "headline": "Boosting FP64 Linear Algebra on Intel Xeon with AMX via the Ozaki-II Scheme",
-    "summary": "Dense linear algebra on Intel Xeon processors has long relied on AVX-512 for double-precision (FP64) arithmetic. A dual-socket server with two 32-core Xeon Gold 6548Y+ processors peaks at 5.12 TFLOPS at the base clock, of which oneMKL sustains 4.05 TFLOPS at order 16k. Since Sapphire",
+    "headline": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, fro",
+    "summary": "A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed,",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
     "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.49098v1",
-    "date": "2027-01-01"
+    "source_url": "https://arxiv.org/abs/2612.51103v1",
+    "date": "2027-01-02"
   },
   {
-    "id": "2798ef1740f5",
+    "id": "cf01f0aab8e0",
     "tab": "linkedin_idea",
-    "headline": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diff",
-    "summary": "Continuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement. However, in blockwise generation, waiting for each block to finish all $T$ refinement steps before starting the next limits decoding speed, while shortcuts that skip steps or",
+    "headline": "Learning While Preserving Old Predictions",
+    "summary": "Which weights should a model change while preserving its scores on selected old examples? We compare two update spaces at equal weight displacement. On handwritten digits, replacing one of eight protected images reverses the optimal new training loss ranking in 2,337 of 8,960 comparisons at",
     "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
-    "colab_runnable": false,
+    "colab_runnable": true,
     "source_name": "arXiv",
-    "source_url": "https://arxiv.org/abs/2612.49068v1",
-    "date": "2027-01-01"
+    "source_url": "https://arxiv.org/abs/2612.50977v1",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "9318cafa9198",
+    "tab": "linkedin_idea",
+    "headline": "Cut without warning: long inputs erase safety rules in local language model",
+    "summary": "Developers who run language models locally put their safety rules in the system prompt, at the start of the input. When the input is longer than the context window, some programs cut the start off and answer anyway. We test what six local programs do",
+    "why_it_matters": "Key development in arXiv impacting inference serving performance and workflow optimization.",
+    "colab_runnable": true,
+    "source_name": "arXiv",
+    "source_url": "https://arxiv.org/abs/2612.50961v1",
+    "date": "2027-01-02"
   }
 ]
